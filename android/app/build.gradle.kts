@@ -14,6 +14,17 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
+    // Los plugins traen librerías x86 aunque no se compile para x86: sin
+    // libapp.so, un equipo x86 instalaría el APK y se cerraría al abrirlo.
+    // Flutter llama "android-x64" a x86_64. Sin la propiedad no se excluye nada.
+    val targets = (project.findProperty("target-platform") as String?)?.split(",")
+    if (targets != null && "android-x64" !in targets) {
+        packaging.jniLibs.excludes += "lib/x86_64/**"
+    }
+    if (targets != null && "android-x86" !in targets) {
+        packaging.jniLibs.excludes += "lib/x86/**"
+    }
+
     namespace = "com.barnabas.absorb"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
