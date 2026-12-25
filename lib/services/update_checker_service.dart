@@ -72,6 +72,21 @@ class UpdateCheckerService {
   /// La última comprobación no pudo consultarse (sin red, GitHub caído).
   static bool lastCheckFailed = false;
 
+  /// Las notas de la release [tag], o null si no se pueden leer.
+  static Future<String?> releaseNotesFor(String tag) async {
+    try {
+      final response = await http.get(
+        Uri.parse('https://api.github.com/repos/$_repo/releases/tags/${Uri.encodeComponent(tag)}'),
+        headers: {'Accept': 'application/vnd.github.v3+json'},
+      ).timeout(const Duration(seconds: 10));
+      if (response.statusCode != 200) return null;
+      return (jsonDecode(response.body) as Map<String, dynamic>)['body'] as String?;
+    } catch (e) {
+      debugPrint('[UpdateChecker] Notes failed: $e');
+      return null;
+    }
+  }
+
   /// El idioma elegido en la app; si no hay, el del teléfono.
   static Future<String> appLanguageCode() async {
     final chosen = await PlayerSettings.getLanguage();

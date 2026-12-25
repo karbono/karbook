@@ -29,6 +29,7 @@ import '../build_info.dart';
 import '../services/update_checker_service.dart';
 import '../services/window_backdrop.dart';
 import '../services/audiobookshelf_update_service.dart';
+import '../widgets/whats_new_prompt.dart';
 import '../widgets/adaptive_modal.dart';
 import '../widgets/update_dialog.dart';
 import '../widgets/nav_hold_options.dart';
@@ -651,6 +652,8 @@ class SettingsScreenState extends State<SettingsScreen> {
   }
 
 
+  bool _whatsNewOn = true;
+
   @override
   void initState() {
     super.initState();
@@ -662,6 +665,9 @@ class SettingsScreenState extends State<SettingsScreen> {
       // It can also be switched off in Windows while the app is open.
       _startAtLoginWatch = AppLifecycleListener(onResume: _readStartAtLogin);
     }
+    WhatsNewPrompt.isEnabled().then((on) {
+      if (mounted) setState(() => _whatsNewOn = on);
+    });
     PlayerSettings.getDeleteFinishedElsewhere().then((on) {
       if (mounted) setState(() => _deleteFinishedElsewhere = on);
     });
@@ -5488,6 +5494,16 @@ class SettingsScreenState extends State<SettingsScreen> {
               // Re-trigger the welcome dialog without an app
               // restart. resetAll() already cleared the flag.
               WelcomeSheet.showIfNeeded(context);
+            },
+          ),
+          SettingsSwitchTile(
+            icon: Icons.new_releases_outlined,
+            title: l.settingsWhatsNew,
+            subtitle: l.settingsWhatsNewSubtitle,
+            value: _whatsNewOn,
+            onChanged: (v) {
+              setState(() => _whatsNewOn = v);
+              WhatsNewPrompt.setEnabled(v);
             },
           ),
         ],

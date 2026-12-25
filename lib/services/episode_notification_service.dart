@@ -324,7 +324,7 @@ Future<void> _notifyUpdate() async {
   final language = await UpdateCheckerService.appLanguageCode();
   final spanish = language == 'es';
   final notes = localizedNotes(info.releaseNotes, language);
-  final version = info.latestVersion.split('+').first;
+  final version = info.latestVersion.split('+').first.replaceFirst(RegExp('^v'), '');
   final plugin = FlutterLocalNotificationsPlugin();
   await plugin.initialize(const InitializationSettings(
       android: AndroidInitializationSettings('drawable/ic_notification')));

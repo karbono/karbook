@@ -6,6 +6,8 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../build_info.dart';
 import '../l10n/app_localizations.dart';
+import '../services/release_notes.dart';
+import '../services/update_checker_service.dart';
 import 'welcome_sheet.dart';
 
 /// After an update, offers the GitHub release notes for the new build.
@@ -38,8 +40,9 @@ class WhatsNewPrompt {
     if (prefs.getBool(_enabledKey) == false) return;
 
     final beta = betaNumberFor(info.version);
-    final tag = beta == null ? 'v${info.version}' : 'v${info.version}-$build';
-    final url = Uri.parse('https://github.com/karbono/karbook/releases/tag/$tag');
+    // Las releases de Karbook se etiquetan «v1.16.0+build».
+    final tag = 'v${info.version}+$build';
+    final url = Uri.parse('https://github.com/karbono/karbook/releases/tag/${Uri.encodeComponent(tag)}');
 
     // Let launch settle so this doesn't land on top of the first frames.
     await Future.delayed(const Duration(milliseconds: 1200));
@@ -84,8 +87,22 @@ class WhatsNewPrompt {
         ],
       ),
     );
-    if (open == true) {
+    if (open != true) return;
+    // Las novedades se leen aquí y en el idioma de la app; la web es el plan B.
+    final body = await UpdateCheckerService.releaseNotesFor(tag);
+    final notes = body == null ? '' : localizedNotes(body, await UpdateCheckerService.appLanguageCode());
+    if (notes.isEmpty) {
       await launchUrl(url, mode: LaunchMode.externalApplication);
+      return;
     }
+    if (!context.mounted) return;
+    await showDialog<void>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: Text(l.updateNotesTitle),
+        content: SingleChildScrollView(child: Text(notes)),
+        actions: [TextButton(onPressed: () => Navigator.pop(ctx), child: Text(l.ok))],
+      ),
+    );
   }
 }
