@@ -843,7 +843,7 @@ class _UserDetailScreenState extends State<_UserDetailScreen> {
     final serverUrl = urlCtrl.text.trim();
     if (serverUrl.isEmpty) return;
 
-    final key = await api.createApiKey(name: 'Absorb setup: $username', userId: userId);
+    final key = await api.createApiKey(name: 'Karbook setup: $username', userId: userId);
     final token = key?['apiKey'] as String?;
     if (token == null || token.isEmpty) {
       if (mounted) {

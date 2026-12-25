@@ -104,7 +104,7 @@ class _TvLoginScreenState extends State<TvLoginScreen> {
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('Absorb', style: tt.titleLarge?.copyWith(color: cs.primary, fontWeight: FontWeight.w700)),
+                Text('Karbook', style: tt.titleLarge?.copyWith(color: cs.primary, fontWeight: FontWeight.w700)),
                 const SizedBox(height: 8),
                 Text(l.tvLoginTitle, style: tt.headlineMedium?.copyWith(fontWeight: FontWeight.w600)),
                 const SizedBox(height: 28),

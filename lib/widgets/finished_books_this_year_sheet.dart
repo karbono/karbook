@@ -418,11 +418,7 @@ class _FinishedBooksThisYearSheetState
 
   String _fmtDate(int ms) {
     final d = DateTime.fromMillisecondsSinceEpoch(ms);
-    const months = [
-      'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
-      'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec',
-    ];
-    return '${months[d.month - 1]} ${d.day}, ${d.year}';
+    return AppLocalizations.of(context)!.backupDateFormat(d.month, d.day, d.year);
   }
 
   Widget _finishedBadge(bool isDownloaded) => Positioned(

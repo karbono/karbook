@@ -406,7 +406,7 @@ class YearReviewCard extends StatelessWidget {
           if (options.showMark)
             Padding(
               padding: const EdgeInsetsDirectional.only(start: 10),
-              child: Text('Absorb',
+              child: Text('Karbook',
                   style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: k.cs.onSurfaceVariant)),
             ),
         ]),

@@ -79,7 +79,7 @@ class LogService {
     if (shouldClear || !_logFile!.existsSync() || !createdAtFile.existsSync()) {
       // Start fresh - write device/server info header
       final header = StringBuffer()
-        ..writeln('=== Absorb Log ===')
+        ..writeln('=== Karbook Log ===')
         ..writeln('App Version: ${versionWithBeta(ApiService.appVersionFull)}')
         ..writeln('Device: ${ApiService.deviceManufacturer} ${ApiService.deviceModel}')
         ..writeln('OS: ${Platform.operatingSystem} ${Platform.operatingSystemVersion}')
@@ -162,7 +162,7 @@ class LogService {
         ? 'Web browser'
         : '${Platform.operatingSystem} ${Platform.operatingSystemVersion}';
     return (StringBuffer()
-          ..writeln('=== Absorb Log ===')
+          ..writeln('=== Karbook Log ===')
           ..writeln('App Version: ${ApiService.appVersionFull}')
           ..writeln(
             'Device: ${ApiService.deviceManufacturer} ${ApiService.deviceModel}',
@@ -222,7 +222,7 @@ class LogService {
       // Write a fresh header immediately so logs shared in the same session
       // still have device info (don't wait for next init/restart).
       final header = StringBuffer()
-        ..writeln('=== Absorb Log ===')
+        ..writeln('=== Karbook Log ===')
         ..writeln('App Version: ${versionWithBeta(ApiService.appVersionFull)}')
         ..writeln('Device: ${ApiService.deviceManufacturer} ${ApiService.deviceModel}')
         ..writeln('OS: ${Platform.operatingSystem} ${Platform.operatingSystemVersion}')
@@ -357,7 +357,7 @@ class LogService {
       final logs = _webLogEntries.join();
       final content = logs.isNotEmpty
           ? '${_sanitizeUrls(logs)}\n=== Report Info ===\n$info'
-          : '=== Absorb Log Report ===\n$info\n(No log data found — is logging enabled?)\n';
+          : '=== Karbook Log Report ===\n$info\n(No log data found — is logging enabled?)\n';
       await downloadTextFile(fileName: 'absorb_logs.txt', content: content);
       return;
     }
@@ -370,7 +370,7 @@ class LogService {
           : '';
       final content = logs.isNotEmpty
           ? '${_sanitizeUrls(logs)}\n=== Report Info ===\n$info'
-          : '=== Absorb Log Report ===\n$info\n(No log data found - is logging enabled?)\n';
+          : '=== Karbook Log Report ===\n$info\n(No log data found - is logging enabled?)\n';
       await downloadTextFile(fileName: 'absorb_logs.txt', content: content);
       return;
     }
@@ -389,14 +389,14 @@ class LogService {
 
       await Share.shareXFiles(
         [XFile(sanitizedFile.path)],
-        subject: 'Absorb Log Report',
+        subject: 'Karbook Log Report',
         text: 'Send to: $supportEmail\n\n$info',
         sharePositionOrigin: sharePositionOrigin,
       );
     } else {
       await Share.share(
         'Send to: $supportEmail\n\n$info\n(No log file found — is logging enabled?)',
-        subject: 'Absorb Log Report',
+        subject: 'Karbook Log Report',
         sharePositionOrigin: sharePositionOrigin,
       );
     }
@@ -436,7 +436,7 @@ class LogService {
     final uri = Uri(
       scheme: 'mailto',
       path: supportEmail,
-      query: _encodeMailtoQuery({'subject': 'Absorb Feedback', 'body': info}),
+      query: _encodeMailtoQuery({'subject': 'Karbook Feedback', 'body': info}),
     );
     await launchUrl(uri);
   }

@@ -25,7 +25,8 @@ class WhatsNewPrompt {
   /// Call before [WelcomeSheet.showIfNeeded]: a fresh install hasn't seen the
   /// welcome yet, and that's how it's told apart from an update.
   static Future<void> showIfUpdated(BuildContext context) async {
-    if (kIsWeb || _isDevBuild) return;
+    // With an own update feed there are no upstream release notes to link to.
+    if (kIsWeb || _isDevBuild || const String.fromEnvironment('UPDATE_FEED') != '') return;
     final prefs = await SharedPreferences.getInstance();
     final freshInstall = prefs.getBool(WelcomeSheet.prefKey) != true;
     final info = await PackageInfo.fromPlatform();
@@ -38,7 +39,7 @@ class WhatsNewPrompt {
 
     final beta = betaNumberFor(info.version);
     final tag = beta == null ? 'v${info.version}' : 'v${info.version}-$build';
-    final url = Uri.parse('https://github.com/pounat/absorb/releases/tag/$tag');
+    final url = Uri.parse('https://github.com/karbono/karbook/releases/tag/$tag');
 
     // Let launch settle so this doesn't land on top of the first frames.
     await Future.delayed(const Duration(milliseconds: 1200));

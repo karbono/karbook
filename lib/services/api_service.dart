@@ -1,6 +1,8 @@
+import 'book_upload.dart';
 import 'dart:async';
 import 'dart:convert';
 import 'dart:math' as math;
+import 'dart:typed_data';
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
@@ -36,6 +38,8 @@ import 'android_auto_service.dart';
 import '../utils/server_url.dart';
 import '../utils/percent_escapes.dart';
 import 'year_review.dart';
+import 'linked_formats.dart';
+import 'download_service.dart';
 
 part 'bookorbit_api_service.dart';
 part 'bookorbit_admin_api.dart';
@@ -408,6 +412,20 @@ class ApiService {
   /// Image of comic page [index] (from 0), when [comicPageCount] answered.
   String? comicPageUrl(String fileId, int index) => null;
 
+  /// The next book of this book's series that the comic reader opens, as
+  /// {id, fileId, format, title}; null when there is none or no way to ask.
+  Future<Map<String, String>?> nextComicInSeries(String itemId) async => null;
+
+  /// Saved comic reader settings for a file (empty when it has none of its
+  /// own) and for every comic (empty when none). Null when they can't be had.
+  Future<Map<String, dynamic>?> comicReaderSettings(String fileId) async => null;
+  Future<Map<String, dynamic>?> comicReaderDefaults() async => null;
+
+  /// Each answers whether the server took it.
+  Future<bool> saveComicReaderSettings(String fileId, Map<String, String> changes) async => false;
+  Future<bool> saveComicReaderDefaults(Map<String, String> changes) async => false;
+  Future<bool> resetComicReaderSettings(String fileId) async => false;
+
   /// The server's ebook bookmarks for an item, as {id, cfi, title, note},
   /// or null when the server keeps none (Audiobookshelf) or can't be reached.
   Future<List<Map<String, dynamic>>?> ebookBookmarks(String itemId) async => null;
@@ -421,6 +439,16 @@ class ApiService {
   /// Saves an ebook bookmark at [cfi] on the server. Returns its server id,
   /// or null when the server keeps none or the save failed.
   Future<String?> addEbookBookmark(String itemId, {required String cfi, required String title}) async => null;
+
+  /// The server's page bookmarks for one PDF file, as {id, page} with pages
+  /// from 1, or null when the server keeps none or can't be reached.
+  Future<List<Map<String, dynamic>>?> pdfBookmarks(String itemId, String fileId) async => null;
+
+  /// Saves a PDF page bookmark ([page] from 1). Returns its server id, or
+  /// null when the server keeps none or the save failed.
+  Future<String?> addPdfBookmark(String itemId, String fileId,
+          {required int page, required String title}) async =>
+      null;
 
   /// Removes a server ebook bookmark. True when it's gone (or never existed).
   Future<bool> deleteEbookBookmark(String itemId, String bookmarkId) async => false;
@@ -464,6 +492,21 @@ class ApiService {
 
   /// A private note on a book, or null to remove it. Only BookOrbit has this.
   Future<bool> setPersonalNote(String itemId, String? note) async => false;
+
+  /// The account's own stars for a book, 0.5 to 5 in halves, or null to
+  /// remove them. Only BookOrbit has this.
+  Future<bool> setPersonalRating(String itemId, double? rating) async => false;
+
+  /// The id of the book carrying any of these ISBNs, or null when none does.
+  /// Throws when the server can't be asked. Only BookOrbit has this.
+  Future<String?> findBookByIsbn(List<String> isbns) async =>
+      throw UnsupportedError('ISBN search');
+
+  /// Where this account may upload book files; null when it may not. Only
+  /// BookOrbit has this.
+  Future<UploadInfo?> bookUploadInfo() async => null;
+
+  UploadTransport? get bookUploadTransport => null;
 
   /// The metadata providers the server has turned on, as {key, label}, when
   /// it can say. Null means the app's own list applies.
@@ -668,7 +711,7 @@ class ApiService {
   bool get hasRefreshToken => _refreshToken?.isNotEmpty == true;
   bool get isLegacyToken => _isLegacyToken;
 
-  static String get userAgent => 'Absorb/$appVersionFull';
+  static String get userAgent => 'Karbook/$appVersionFull';
 
   Map<String, String> get _headers => {
         ...customHeaders,
@@ -2288,12 +2331,12 @@ class ApiService {
   /// the way the watch sends "Absorb Wear", so session lists can show which
   /// one played.
   static String get clientName {
-    if (AppPlatform.isTv) return 'Absorb TV';
-    if (AppPlatform.isWeb) return 'Absorb Web';
-    if (AppPlatform.isWindows) return 'Absorb Windows';
-    if (AppPlatform.isMacOS) return 'Absorb Mac';
-    if (AppPlatform.isLinux) return 'Absorb Linux';
-    return 'Absorb';
+    if (AppPlatform.isTv) return 'Karbook TV';
+    if (AppPlatform.isWeb) return 'Karbook Web';
+    if (AppPlatform.isWindows) return 'Karbook Windows';
+    if (AppPlatform.isMacOS) return 'Karbook Mac';
+    if (AppPlatform.isLinux) return 'Karbook Linux';
+    return 'Karbook';
   }
 
   /// The player sessions are marked with on the server. Only a label there:
@@ -2316,7 +2359,7 @@ class ApiService {
   /// device id and would otherwise rename this phone's listening too.
   Map<String, dynamic> get _readingDeviceInfo => {
         ..._deviceInfo,
-        'clientName': 'Absorb (ebook)',
+        'clientName': 'Karbook (ebook)',
         'deviceId': '$deviceId-ebook',
       };
 

@@ -221,7 +221,7 @@ class _TvPairScreenState extends State<TvPairScreen> {
                       mainAxisSize: MainAxisSize.min,
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text('Absorb', style: tt.titleLarge?.copyWith(color: cs.primary, fontWeight: FontWeight.w700)),
+                        Text('Karbook', style: tt.titleLarge?.copyWith(color: cs.primary, fontWeight: FontWeight.w700)),
                         const SizedBox(height: 12),
                         Text(l.tvSignInTitle, style: tt.displaySmall?.copyWith(fontWeight: FontWeight.w600)),
                         const SizedBox(height: 28),

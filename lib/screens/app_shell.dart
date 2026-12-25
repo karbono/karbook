@@ -100,6 +100,7 @@ import '../widgets/whats_new_prompt.dart';
 import '../services/review_service.dart';
 import '../services/settings_sync_service.dart';
 import '../services/update_checker_service.dart';
+import '../services/episode_notification_service.dart';
 import '../services/watch_update_service.dart';
 import '../widgets/update_dialog.dart';
 import '../widgets/overlay_toast.dart';
@@ -237,7 +238,7 @@ class _AppShellState extends State<AppShell>
   static const _desktopSidebarPinnedKey = 'desktop_sidebar_pinned';
 
   // Tabs: 0=Home, 1=Library, 2=Absorbing (default), 3=Stats, 4=Settings
-  int _currentIndex = 2; // overridden by user preference in initState
+  int _currentIndex = 0; // overridden by user preference in initState
 
   // Dedicated Podcasts tab (optional 6th destination, display order Home,
   // Library, Podcasts, Absorbing, Stats, Settings). Stack pages keep their
@@ -1040,6 +1041,7 @@ class _AppShellState extends State<AppShell>
 
   void _checkForUpdate() async {
     if (!UpdateCheckerService.updatesFromGitHub) return;
+    unawaited(registerUpdateCheck());
     final includePreReleases = await PlayerSettings.getIncludePreReleases();
     final watch = WatchUpdateService.sync();
     final info = await UpdateCheckerService.check(

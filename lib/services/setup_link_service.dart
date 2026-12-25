@@ -109,7 +109,7 @@ class SetupLinkService {
 
   static SetupLinkData parseLink(Uri uri) {
     if (!isSetupLink(uri) || uri.pathSegments.length != 1) {
-      throw const SetupLinkException('Not an Absorb setup link');
+      throw const SetupLinkException('Not a Karbook setup link');
     }
 
     final encoded = uri.pathSegments.single;

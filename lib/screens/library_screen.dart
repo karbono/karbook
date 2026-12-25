@@ -26,6 +26,7 @@ import '../main.dart' show flatNotifier;
 import '../widgets/library_sort_filter_sheet.dart';
 import '../widgets/desktop_batch_actions.dart';
 import '../widgets/desktop_cover_size_control.dart';
+import '../widgets/book_detail_sheet.dart';
 import '../widgets/overlay_toast.dart';
 import '../widgets/library_books_tab.dart';
 import '../utils/app_platform.dart';
@@ -39,6 +40,9 @@ import '../widgets/playlist_detail_sheet.dart';
 import 'admin_podcasts_screen.dart';
 import 'app_shell.dart';
 import 'book_requests_screen.dart';
+import 'book_upload_screen.dart';
+import 'isbn_scan_screen.dart';
+import '../services/book_upload.dart';
 import 'upcoming_releases_screen.dart';
 import '../widgets/audible_series_sheet.dart' show showAudibleRegionPicker;
 import '../widgets/books_sheet_shared.dart'
@@ -612,6 +616,7 @@ class LibraryScreenState extends State<LibraryScreen>
   // Raw items received for the current view; page*limit offsets are computed
   // from it so the growing page sizes stay aligned.
   int _loadedCount = 0;
+  int _hiddenFormats = 0;
 
   final _scrollController = ScrollController();
 
@@ -743,7 +748,7 @@ class LibraryScreenState extends State<LibraryScreen>
       l.libraryTabSeries,
       l.libraryTabAuthors,
       l.libraryTabNarrators,
-      'Lists',
+      l.tvLists,
     ];
     final tint = cs.primary.toARGB32();
     final dark = cs.brightness == Brightness.dark;
@@ -800,6 +805,7 @@ class LibraryScreenState extends State<LibraryScreen>
     });
     _loadRmabConfigured();
     _loadBookRequests();
+    _loadUploadInfo();
     SocketService().addAuthorsChangedListener(_onAuthorsChanged);
     SocketService().addItemRemovedListener(_onItemRemoved);
   }
@@ -870,6 +876,58 @@ class LibraryScreenState extends State<LibraryScreen>
     BookRequestsScreen.open(context, query: q);
   }
 
+  // Whether this account may upload book files.
+  UploadInfo? _uploadInfo;
+
+  Future<void> _loadUploadInfo() async {
+    final api = context.read<AuthProvider>().apiService;
+    UploadInfo? info;
+    try {
+      info = api == null ? null : await api.bookUploadInfo();
+    } catch (e) {
+      debugPrint('[Library] upload info: $e');
+    }
+    if (mounted) setState(() => _uploadInfo = info);
+  }
+
+  Widget _buildAddMenu(BuildContext context, AppLocalizations l) {
+    final canUpload = _uploadInfo?.libraries.isNotEmpty == true;
+    return PopupMenuButton<String>(
+      tooltip: l.libxAddBooks,
+      icon: const Icon(Icons.add_circle_outline_rounded),
+      onSelected: (value) => value == 'scan' ? _scanIsbn() : _uploadBook(),
+      itemBuilder: (_) => [
+        PopupMenuItem(
+          value: 'scan',
+          child: ListTile(leading: const Icon(Icons.qr_code_scanner_rounded), title: Text(l.libxScanTitle)),
+        ),
+        if (canUpload)
+          PopupMenuItem(
+            value: 'upload',
+            child: ListTile(leading: const Icon(Icons.upload_file_rounded), title: Text(l.libxUploadTitle)),
+          ),
+      ],
+    );
+  }
+
+  Future<void> _scanIsbn() async {
+    final result = await IsbnScanScreen.open(context);
+    if (result == null || !mounted) return;
+    final bookId = result.bookId;
+    if (bookId != null) {
+      showBookDetailSheet(context, bookId);
+      return;
+    }
+    showOverlayToast(context, AppLocalizations.of(context)!.libxIsbnNotFound(result.requestIsbn!),
+        icon: Icons.search_off_rounded);
+    await BookRequestsScreen.open(context, isbn: result.requestIsbn);
+  }
+
+  void _uploadBook() {
+    final info = _uploadInfo;
+    if (info != null) BookUploadScreen.open(context, info);
+  }
+
   Future<void> _loadRmabConfigured() async {
     final base = await ScopedPrefs.getString(kRmabBaseUrlKey);
     final token = await ScopedPrefs.getString(kRmabApiTokenKey);
@@ -924,6 +982,7 @@ class LibraryScreenState extends State<LibraryScreen>
       _lastLibraryId = lib.selectedLibraryId;
       _loadGeneration++;
       _loadBookRequests();
+      _loadUploadInfo();
       // Cover shape and subtitles can differ per library.
       PlayerSettings.getBookshelfCoverSize().then((v) {
         if (mounted && v != _bookshelfCoverSize) setState(() => _bookshelfCoverSize = v);
@@ -1517,6 +1576,7 @@ class LibraryScreenState extends State<LibraryScreen>
       const fetchLimit = 500;
       int fetchPage = 0;
       int total = 0;
+      _hiddenFormats = 0;
       while (mounted && gen == _loadGeneration) {
         final result = await api.getLibraryItems(
           lib.selectedLibraryId!,
@@ -1535,6 +1595,7 @@ class LibraryScreenState extends State<LibraryScreen>
         if (result == null || !mounted || gen != _loadGeneration) break;
         final results = (result['results'] as List<dynamic>?) ?? [];
         total = (result['total'] as int?) ?? 0;
+        _hiddenFormats += (result['hiddenFormats'] as int?) ?? 0;
         for (final r in results) {
           if (r is Map<String, dynamic>) {
             final id = r['id'] as String?;
@@ -1562,14 +1623,17 @@ class LibraryScreenState extends State<LibraryScreen>
       }
       if (mounted && gen == _loadGeneration) {
         setState(() {
-          _totalItems = useClientFilter ? _items.length : total;
+          _totalItems = useClientFilter ? _items.length : total - _hiddenFormats;
           if (_sort == LibrarySort.random) _items.shuffle(Random(_randomSeed));
           _hasMore = false;
           _isLoadingPage = false;
         });
       }
     } else {
-      if (_page == 0) _loadedCount = 0;
+      if (_page == 0) {
+        _loadedCount = 0;
+        _hiddenFormats = 0;
+      }
       // Each size divides the count loaded so far (20, 40, 80, 160, ...),
       // which is what a page*limit offset needs.
       final limit =
@@ -1590,8 +1654,10 @@ class LibraryScreenState extends State<LibraryScreen>
       if (result != null && mounted && gen == _loadGeneration) {
         final results = (result['results'] as List<dynamic>?) ?? [];
         final total = (result['total'] as int?) ?? 0;
+        final hidden = (result['hiddenFormats'] as int?) ?? 0;
         setState(() {
-          _totalItems = total;
+          _hiddenFormats += hidden;
+          _totalItems = total - _hiddenFormats;
           for (final r in results) {
             if (r is Map<String, dynamic>) {
               final id = r['id'] as String?;
@@ -1611,12 +1677,12 @@ class LibraryScreenState extends State<LibraryScreen>
               _items.add(r);
             }
           }
-          _loadedCount += results.length;
+          _loadedCount += results.length + hidden;
           _page++;
           // Compare raw server results to page size, not filtered _items to total.
           // Client-side filters (e.g. hide-ebook-only) reduce _items below total,
           // which would leave _hasMore permanently true and the loader spinning.
-          _hasMore = results.length >= limit;
+          _hasMore = results.length + hidden >= limit;
           // Alpha: memory next to the page count, for the dense-grid OOM
           // kills (no [CRASH] line, log just stops). rss is the whole
           // process; imgCache is Flutter's decoded-cover cache (count/MB, and
@@ -1629,6 +1695,13 @@ class LibraryScreenState extends State<LibraryScreen>
           );
           _isLoadingPage = false;
         });
+        // Una página entera de formatos repetidos no es una biblioteca vacía:
+        // se pide la siguiente.
+        if (results.isEmpty && hidden > 0 && _hasMore) {
+          WidgetsBinding.instance.addPostFrameCallback((_) {
+            if (mounted && gen == _loadGeneration) _loadPage();
+          });
+        }
       } else if (mounted && gen == _loadGeneration) {
         // Timed out or errored. Show a retry in the loader slot instead of a
         // spinner, and stop the fill loop refetching on every rebuild - on a
@@ -3392,6 +3465,12 @@ class LibraryScreenState extends State<LibraryScreen>
       },
     );
     final actions = <Widget>[
+      // Ways to add to a BookOrbit library.
+      if (context.read<AuthProvider>().isBookOrbit &&
+          !lib.isOffline &&
+          !lib.isPodcastLibrary &&
+          !_selectionMode)
+        _buildAddMenu(context, l),
       if (hasMultipleLibraries)
         GestureDetector(
           onTap: () => showLibraryPickerSheet(context, lib),
@@ -3764,7 +3843,7 @@ class LibraryScreenState extends State<LibraryScreen>
       l.libraryTabSeries,
       l.libraryTabAuthors,
       l.libraryTabNarrators,
-      'Lists',
+      l.tvLists,
     ];
     if (!floating) {
       return Container(

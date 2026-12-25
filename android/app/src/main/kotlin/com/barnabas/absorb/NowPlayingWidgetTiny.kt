@@ -420,7 +420,7 @@ class NowPlayingWidgetTiny : AppWidgetProvider() {
                 // Title shows as soon as the panel does, even at a 1-row
                 // height (same as the compact widget) - just smaller and
                 // alone. Author needs the extra vertical room from showInfo.
-                views.setTextViewText(R.id.widget_title, if (title.isNullOrEmpty()) "Absorb" else title)
+                views.setTextViewText(R.id.widget_title, if (title.isNullOrEmpty()) context.getString(R.string.app_name) else title)
                 views.setViewVisibility(R.id.widget_title, View.VISIBLE)
                 if (showInfo) {
                     views.setTextViewTextSize(R.id.widget_title, TypedValue.COMPLEX_UNIT_SP, 15f)

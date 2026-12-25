@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appTitle": "A B S O R B",
+  "appTitle": "K A R B O O K",
   "online": "Online",
   "offline": "Offline",
   "stillOffline": "Still offline. Tap to try again.",
@@ -8,10 +8,10 @@
   "listsNone": "No collections or playlists",
   "listsNoneHint": "Collections and playlists are made on your Audiobookshelf server, and show up here.",
   "listsLoadFailed": "Couldn't load your lists",
-  "listsLoadFailedHint": "Absorb couldn't reach your server for collections and playlists.",
+  "listsLoadFailedHint": "Karbook couldn't reach your server for collections and playlists.",
   "listsNoneBookOrbit": "No collections or Smart Scopes",
   "listsNoneHintBookOrbit": "Collections and Smart Scopes are made on your BookOrbit server, and show up here.",
-  "listsLoadFailedHintBookOrbit": "Absorb couldn't reach your server for collections and Smart Scopes.",
+  "listsLoadFailedHintBookOrbit": "Karbook couldn't reach your server for collections and Smart Scopes.",
   "cancel": "Cancel",
   "delete": "Delete",
   "remove": "Remove",
@@ -25,7 +25,7 @@
   "off": "Off",
   "disabled": "Disabled",
   "later": "Later",
-  "whatsNewTitle": "Absorb was updated",
+  "whatsNewTitle": "Karbook was updated",
   "whatsNewContent": "You're now on {version}.",
   "@whatsNewContent": {
     "placeholders": {
@@ -36,10 +36,10 @@
   "whatsNewKeepShowing": "Show this after every update",
   "whatsNewKeepShowingHint": "You can turn it back on in Settings",
   "settingsWhatsNew": "Show what's new after updates",
-  "settingsWhatsNewSubtitle": "After Absorb updates, a popup links to the release notes",
+  "settingsWhatsNewSubtitle": "After Karbook updates, a popup links to the release notes",
   "gotIt": "Got it",
   "betaLoggingTitle": "Logs are on",
-  "betaLoggingContent": "Since this is a beta, Absorb now keeps logs to help track down problems. They stay on this device unless you share them.\n\nYou can send them or turn them off in Settings, under Issues & Support. If you turn them off, later betas leave them off.",
+  "betaLoggingContent": "Since this is a beta, Karbook now keeps logs to help track down problems. They stay on this device unless you share them.\n\nYou can send them or turn them off in Settings, under Issues & Support. If you turn them off, later betas leave them off.",
   "preview": "Preview",
   "or": "or",
   "file": "File",
@@ -95,7 +95,7 @@
     "placeholders": { "username": { "type": "String" } }
   },
   "adminCreateSetupFile": "Share sign-in",
-  "adminSetupFileDescription": "Creates a private sign-in link for {username} that only works in the Absorb app.",
+  "adminSetupFileDescription": "Creates a private sign-in link for {username} that only works in the Karbook app.",
   "@adminSetupFileDescription": {
     "placeholders": { "username": { "type": "String" } }
   },
@@ -127,7 +127,7 @@
   "setupLinkCopied": "Sign-in link copied",
   "setupLinkSaveFile": "Save setup file",
   "setupLinkQrError": "This setup link is too large for a QR code. Share the link instead.",
-  "setupLinkShareSubject": "Absorb sign-in for {username}",
+  "setupLinkShareSubject": "Karbook sign-in for {username}",
   "@setupLinkShareSubject": {
     "placeholders": { "username": { "type": "String" } }
   },
@@ -327,7 +327,7 @@
   "miniPlayer": "Mini player",
   "fullScreenWindow": "Full screen",
   "fullScreenLeave": "Leave full screen",
-  "miniPlayerBack": "Back to Absorb",
+  "miniPlayerBack": "Back to Karbook",
   "desktopAbsorbingQueueHint": "Use Add to Absorbing on a book or episode to put it here. Items play in this order.",
   "desktopUnknownAuthor": "Unknown author",
   "desktopMute": "Mute",
@@ -608,14 +608,14 @@
   "statsBooksThisYear": "Books this year",
   "statsEpisodesThisYear": "Episodes this year",
   "statsRemoveFromYearTitle": "Remove from this year",
-  "statsRemoveFromYearWithDate": "The finished date will still be {date} on the server. This only removes \"{title}\" from your Absorb books-this-year list.",
+  "statsRemoveFromYearWithDate": "The finished date will still be {date} on the server. This only removes \"{title}\" from your Karbook books-this-year list.",
   "@statsRemoveFromYearWithDate": {
     "placeholders": {
       "date": { "type": "String" },
       "title": { "type": "String" }
     }
   },
-  "statsRemoveFromYearNoDate": "The finished date stays on the server. This only removes \"{title}\" from your Absorb books-this-year list.",
+  "statsRemoveFromYearNoDate": "The finished date stays on the server. This only removes \"{title}\" from your Karbook books-this-year list.",
   "@statsRemoveFromYearNoDate": {
     "placeholders": {
       "title": { "type": "String" }
@@ -623,7 +623,7 @@
   },
   "statsRemovedFromYear": "Removed from this year",
   "statsAddBackToYearTitle": "Add back to this year",
-  "statsAddBackToYearBody": "Add \"{title}\" back to your Absorb books-this-year list?",
+  "statsAddBackToYearBody": "Add \"{title}\" back to your Karbook books-this-year list?",
   "@statsAddBackToYearBody": {
     "placeholders": {
       "title": { "type": "String" }
@@ -756,10 +756,10 @@
   "appIconYellow": "Yellow",
   "appIconGreen": "Green",
   "appIconFailed": "Couldn't change the app icon",
-  "appIconAndroidNote": "Your launcher can take a moment to show the new icon, and an Absorb shortcut on the home screen may need adding back.",
+  "appIconAndroidNote": "Your launcher can take a moment to show the new icon, and a Karbook shortcut on the home screen may need adding back.",
   "languageLabel": "Language",
   "languageSystemDefault": "System default",
-  "languageHelpTranslateInvite": "Want to help translate Absorb into your language?",
+  "languageHelpTranslateInvite": "Want to help translate Karbook into your language?",
   "themeLabel": "Theme",
   "themeDark": "Dark",
   "themeOled": "OLED",
@@ -801,7 +801,7 @@
   "startScreenSubtitle": "Which tab to open when the app launches",
   "startScreenHome": "Home",
   "startScreenLibrary": "Library",
-  "startScreenAbsorb": "Absorb",
+  "startScreenAbsorb": "Reading",
   "startScreenStats": "Stats",
   "animationsLabel": "Animations",
   "animationsDefault": "Default",
@@ -1405,7 +1405,7 @@
   "yirLightBackground": "Light background",
   "yirShow": "Show",
   "yirShowSplit": "Listening and reading split",
-  "yirShowMark": "Absorb name",
+  "yirShowMark": "Karbook name",
   "yirCount": "Count",
   "yirCountAll": "Everything",
   "yirCountListening": "Listening",
@@ -1980,7 +1980,7 @@
   "keepNextInfoContent": "The number of items to keep downloaded, including the one you're currently listening to. For example, \"Keep next 3\" means the current book plus the next 2 in that series, podcast, playlist or collection will stay downloaded. This applies to every auto-download you turn on.",
   "deleteAbsorbedDownloads": "Delete absorbed downloads",
   "deleteAbsorbedDownloadsInfoTitle": "Delete Absorbed Downloads",
-  "deleteAbsorbedDownloadsInfoContent": "When enabled, downloaded books or episodes are automatically deleted from this device after you finish them in Absorb. Finishing an item on the web or another device won’t delete its download here, unless Also when finished elsewhere is turned on.",
+  "deleteAbsorbedDownloadsInfoContent": "When enabled, downloaded books or episodes are automatically deleted from this device after you finish them in Karbook. Finishing an item on the web or another device won’t delete its download here, unless Also when finished elsewhere is turned on.",
   "deleteAbsorbedOnSubtitle": "Finished items are removed to save space",
   "deleteAbsorbedOffSubtitle": "Off - finished downloads kept",
   "downloadLocation": "Download location",
@@ -2069,7 +2069,7 @@
   "sectionAdvanced": "Advanced",
   "localServer": "Local server",
   "localServerInfoTitle": "Local Server",
-  "localServerInfoContent": "If you run your Audiobookshelf server at home, you can set a local/LAN URL here. Absorb will automatically switch to the faster local connection when it detects you're on your home network, and fall back to your remote URL when you're away.",
+  "localServerInfoContent": "If you run your Audiobookshelf server at home, you can set a local/LAN URL here. Karbook will automatically switch to the faster local connection when it detects you're on your home network, and fall back to your remote URL when you're away.",
   "localServerOnConnectedSubtitle": "Connected via local server",
   "localServerOnRemoteSubtitle": "Enabled - using remote server",
   "localServerOffSubtitle": "Auto-switch to a LAN server on your home WiFi",
@@ -2078,9 +2078,9 @@
   "localServerUrlSetSnackbar": "Local server URL set - will connect automatically when on your home network",
   "disableAudioFocus": "Disable audio focus",
   "disableAudioFocusInfoTitle": "Audio Focus",
-  "disableAudioFocusInfoContent": "By default, Android gives audio \"focus\" to one app at a time - when Absorb plays, other audio (music, videos) will pause. Disabling audio focus lets Absorb play alongside other apps. Phone calls will still pause playback regardless of this setting.",
+  "disableAudioFocusInfoContent": "By default, Android gives audio \"focus\" to one app at a time - when Karbook plays, other audio (music, videos) will pause. Disabling audio focus lets Karbook play alongside other apps. Phone calls will still pause playback regardless of this setting.",
   "disableAudioFocusOnSubtitle": "On - plays alongside other audio (still pauses for calls)",
-  "disableAudioFocusOffSubtitle": "Off - other audio pauses when Absorb plays",
+  "disableAudioFocusOffSubtitle": "Off - other audio pauses when Karbook plays",
   "restartRequired": "Restart Required",
   "restartRequiredContent": "Audio focus change requires a full restart to take effect. Close the app now?",
   "closeApp": "Close App",
@@ -2091,12 +2091,12 @@
   "mp3IndexSeekingInfoContent": "Only enable this if you have MP3 files that don't seek to the right position. Inaccurate seeking usually comes from variable bitrate (VBR) MP3s. Index seeking builds an exact time map as the file is read, so jumping near the end of a large MP3 can take a moment - especially when streaming, since the file has to be read up to that point. Takes effect the next time a book or podcast episode starts.",
   "mp3IndexSeekingOnSubtitle": "On - exact seeking for VBR MP3 files",
   "mp3IndexSeekingOffSubtitle": "Off - normal seeking",
-  "trustAllCertificatesInfoContent": "Enable this if your Audiobookshelf server uses a self-signed certificate or a custom root CA. When enabled, Absorb will skip TLS certificate verification for all connections. Only enable this if you trust your network.",
+  "trustAllCertificatesInfoContent": "Enable this if your Audiobookshelf server uses a self-signed certificate or a custom root CA. When enabled, Karbook will skip TLS certificate verification for all connections. Only enable this if you trust your network.",
   "trustAllCertificatesOnSubtitle": "On - accepting all certificates",
   "trustAllCertificatesOffSubtitle": "Off - only trusted certificates accepted",
   "supportTheDev": "Support the Dev",
   "buyMeACoffee": "Buy me a coffee",
-  "appVersionFormat": "Absorb v{version}",
+  "appVersionFormat": "Karbook v{version}",
   "@appVersionFormat": {
     "placeholders": {
       "version": {
@@ -2113,7 +2113,7 @@
       }
     }
   },
-  "appVersionWithServerFormat": "Absorb v{version}  -  Server {serverVersion}",
+  "appVersionWithServerFormat": "Karbook v{version}  -  Server {serverVersion}",
   "@appVersionWithServerFormat": {
     "placeholders": {
       "version": {
@@ -2149,7 +2149,7 @@
   },
   "restoreBackupTitle": "Restore backup?",
   "restoreBackupContent": "This will replace all your current settings with the backup values.",
-  "fromAbsorbVersion": "From Absorb v{version}",
+  "fromAbsorbVersion": "From Karbook v{version}",
   "@fromAbsorbVersion": {
     "placeholders": {
       "version": {
@@ -2197,7 +2197,7 @@
   "passwordsDoNotMatch": "New passwords do not match",
   "passwordChanged": "Password changed. Other signed-in devices were disconnected.",
   "passwordInvalid": "The current password is incorrect",
-  "passwordChangeUnsupported": "This server version does not support safe password changes in Absorb",
+  "passwordChangeUnsupported": "This server version does not support safe password changes in Karbook",
   "passwordChangeFailed": "Could not change your password",
   "otherUserPasswordResetWarning": "Changing this password signs the user out on every device.",
   "manageSessionsTitle": "Signed-in Devices",
@@ -2216,7 +2216,7 @@
   "sessionsLoadMore": "Load more",
   "sessionsUnsupported": "Session management requires Audiobookshelf 2.36 or newer.",
   "sessionsLoadFailed": "Could not load signed-in devices",
-  "sessionsLegacyNotice": "This login does not have a refresh session, so Absorb cannot identify this device in the list.",
+  "sessionsLegacyNotice": "This login does not have a refresh session, so Karbook cannot identify this device in the list.",
   "sessionsRemove": "Sign out device",
   "sessionsRemoveTitle": "Sign out this device?",
   "sessionsRemoveContent": "This removes its refresh session. Its current access may keep working until that short-lived token expires.",
@@ -2319,7 +2319,7 @@
   "redownloadStarted": "Re-downloading",
   "dismiss": "Dismiss",
   "tipsAndHiddenFeatures": "Tips & Hidden Features",
-  "tipsSubtitle": "Get the most out of Absorb",
+  "tipsSubtitle": "Get the most out of Karbook",
   "adminTitle": "Server Admin",
   "adminTasksTitle": "Server activity",
   "adminTasksRunning": "{count, plural, =1{1 task running} other{{count} tasks running}}",
@@ -2406,8 +2406,8 @@
   "adminRmabUrlHelpUser": "Get a login URL from your server admin. They generate one in RMAB > Admin > Users.",
   "adminRmabSettingsInfo": "ReadMeABook is a self-hosted service for requesting and downloading audiobooks. It must be installed and set up by your server admin.",
   "rmabConfigTitle": "Connect ReadMeABook",
-  "rmabConfigExplainerAdmin": "ReadMeABook is a self-hosted service for requesting audiobooks. Generate an API token in RMAB under Admin Dashboard > Settings > API, then paste the server URL and token below. Absorb doesn't host or download any content, it just sends requests to your server.",
-  "rmabConfigExplainerUser": "ReadMeABook is a self-hosted service for requesting audiobooks. Ask your server admin for the RMAB URL and an API token. Absorb doesn't host or download any content, it just sends requests to your server.",
+  "rmabConfigExplainerAdmin": "ReadMeABook is a self-hosted service for requesting audiobooks. Generate an API token in RMAB under Admin Dashboard > Settings > API, then paste the server URL and token below. Karbook doesn't host or download any content, it just sends requests to your server.",
+  "rmabConfigExplainerUser": "ReadMeABook is a self-hosted service for requesting audiobooks. Ask your server admin for the RMAB URL and an API token. Karbook doesn't host or download any content, it just sends requests to your server.",
   "rmabConfigLearnMore": "Learn more about ReadMeABook",
   "rmabConfigBaseUrlLabel": "RMAB server URL",
   "rmabConfigBaseUrlHint": "https://rmab.example.com",
@@ -2500,19 +2500,19 @@
     }
   },
   "absorbing": "Absorbing...",
-  "absorbAgain": "Absorb Again",
-  "absorb": "Absorb",
+  "absorbAgain": "Play again",
+  "absorb": "Play",
   "ebookOnlyNoAudio": "eBook Only - No Audio",
   "absorbAudioNotDownloaded": "Audio not downloaded",
   "absorbAudioNotDownloadedEbookOnly": "Audio not downloaded, ebook only",
   "fullyAbsorbed": "Fully Absorbed",
-  "fullyAbsorbAction": "Fully Absorb",
-  "fullyAbsorbAllAction": "Fully Absorb All",
+  "fullyAbsorbAction": "Mark finished",
+  "fullyAbsorbAllAction": "Mark all finished",
   "removeFromAbsorbing": "Remove from Absorbing",
   "addToAbsorbing": "Add to Absorbing",
-  "absorbNext": "Absorb Next",
+  "absorbNext": "Play next",
   "absorbNextAdded": "Up next in Absorbing",
-  "absorbLast": "Absorb Last",
+  "absorbLast": "Play last",
   "absorbNextHint": "Right after what's playing now",
   "absorbLastHint": "At the end of the list",
   "removedFromAbsorbing": "Removed from Absorbing",
@@ -2724,7 +2724,7 @@
   "markAllNotFinished": "Mark All Not Finished",
   "markAllFinished": "Mark All Finished",
   "markAllNotFinishedQuestion": "Mark All Not Finished?",
-  "fullyAbsorbSeries": "Fully Absorb Series?",
+  "fullyAbsorbSeries": "Mark series finished?",
   "turnAutoDownloadOff": "Turn Auto-Download Off",
   "turnAutoDownloadOn": "Turn Auto-Download On",
   "autoDownloadThisSeries": "Auto-Download This Series?",
@@ -2873,17 +2873,17 @@
   "disconnect": "Disconnect",
   "audioOutput": "Audio Output",
   "noOutputDevicesFound": "No output devices found",
-  "welcomeToAbsorb": "Welcome to Absorb",
-  "welcomeTagline": "An Audiobookshelf client.",
+  "welcomeToAbsorb": "Welcome to Karbook",
+  "welcomeTagline": "A client for BookOrbit and Audiobookshelf.",
   "welcomeAbsorbingTitle": "Absorbing",
   "welcomeAbsorbingIntro": "We use \"absorb\" in place of \"play\" and \"listen\". Prefer the classic wording? Switch it in Settings.",
   "welcomeAbsorbingTabBullet": "Absorbing tab - what you're currently listening to",
-  "welcomeAbsorbButtonBullet": "Absorb button - start playback",
-  "welcomeFullyAbsorbBullet": "Fully Absorb - mark as finished",
+  "welcomeAbsorbButtonBullet": "Play button - start playback",
+  "welcomeFullyAbsorbBullet": "Mark finished - completes a book",
   "welcomeGettingAroundTitle": "Getting around",
   "welcomeGettingAroundBody": "Tap any cover to open its details. Continue Listening cards are different - tap to play right away, press and hold to open details.",
   "welcomeMakeItYoursTitle": "Make it yours",
-  "welcomeMakeItYoursBody": "Mess around in Settings to tune Absorb to your taste. The Tips & Hidden Features section in there is worth a look.",
+  "welcomeMakeItYoursBody": "Mess around in Settings to tune Karbook to your taste. The Tips & Hidden Features section in there is worth a look.",
   "getStarted": "Get Started",
   "showMore": "Show more",
   "showLess": "Show less",
@@ -3006,8 +3006,8 @@
     }
   },
   "shortcutKeysBack": "Alt + Left, or the mouse's back button",
-  "watchVersionOlderBody": "Absorb on your watch is older than on this phone. Turn on Auto update in the watch app's settings, or install the new watch app.",
-  "watchVersionNewerBody": "Absorb on your watch is newer than on this phone. Update Absorb on this phone so the two match.",
+  "watchVersionOlderBody": "Karbook on your watch is older than on this phone. Turn on Auto update in the watch app's settings, or install the new watch app.",
+  "watchVersionNewerBody": "Karbook on your watch is newer than on this phone. Update Karbook on this phone so the two match.",
   "cardBackgroundHydroDip": "Hydro dip",
   "cardBackgroundSoak": "Soak",
   "cardBackgroundSoakIn": "Soak in",
@@ -3169,12 +3169,12 @@
   "includePreReleasesOnSubtitle": "On - checking for alpha & pre-release builds",
   "includePreReleasesOffSubtitle": "Off - stable releases only",
   "setTooltip": "Set",
-  "saveAbsorbBackup": "Save Absorb backup",
+  "saveAbsorbBackup": "Save Karbook backup",
   "checkForUpdate": "Check for update",
   "onLatestVersion": "You're on the latest version",
   "updateAvailable": "Update available",
   "preReleaseAvailable": "Pre-release available",
-  "updateDialogContent": "A new {kind} of Absorb is available: {latest}\n\nYou are on {current}.",
+  "updateDialogContent": "A new {kind} of Karbook is available: {latest}\n\nYou are on {current}.",
   "@updateDialogContent": {
     "placeholders": {
       "kind": {
@@ -3192,7 +3192,7 @@
   "updateKindVersion": "version",
   "downloadButton": "Download",
   "updateDownloading": "Downloading update...",
-  "updateInstallPermissionDenied": "Install permission denied. Enable \"Install unknown apps\" for Absorb in system settings.",
+  "updateInstallPermissionDenied": "Install permission denied. Enable \"Install unknown apps\" for Karbook in system settings.",
   "updateOpeningInBrowser": "In-app update failed, opening browser",
   "sendToEreader": "Send to E-Reader",
   "sendingToEreader": "Sending to {device}...",
@@ -5133,9 +5133,9 @@
   "tipsSheetPlaybackHistoryTitle": "Playback History",
   "tipsSheetPlaybackHistoryDesc": "Tap the History button on any card to see a timeline of every play, pause, seek, and speed change. Tap any event to jump back to that position.",
   "tipsSheetAutoRewindTitle": "Auto-Rewind",
-  "tipsSheetAutoRewindDesc": "When you resume after a pause, Absorb automatically rewinds a few seconds so you don't lose your place. The rewind amount scales with how long you were away. Configure it in Settings.",
+  "tipsSheetAutoRewindDesc": "When you resume after a pause, Karbook automatically rewinds a few seconds so you don't lose your place. The rewind amount scales with how long you were away. Configure it in Settings.",
   "tipsSheetSeriesQueueModeTitle": "Series Queue Mode",
-  "tipsSheetSeriesQueueModeDesc": "When you finish a book that's part of a series, Absorb can automatically play the next book. Set queue mode to \"Series\" in Settings.",
+  "tipsSheetSeriesQueueModeDesc": "When you finish a book that's part of a series, Karbook can automatically play the next book. Set queue mode to \"Series\" in Settings.",
   "tipsSheetOfflineModeTitle": "Offline Mode",
   "tipsSheetOfflineModeDesc": "Tap the green cloud at the top of Home, Library or Absorbing to go offline. Syncing stops, nothing uses data and only your downloads show. The cloud goes orange while you're offline, and tapping it again reconnects. A red cloud means you've been signed out: your downloads still play, and what you listen to syncs once you sign back in.",
   "tipsSheetUpcomingReleasesTitle": "Upcoming Releases",
@@ -5486,11 +5486,11 @@
   "siriUseWithSiri": "Use with Siri",
   "siriStatusOn": "On. Siri can find and play your books and podcasts by name.",
   "siriStatusAsk": "Let Siri find and play your books and podcasts by name.",
-  "siriStatusOff": "Siri is turned off for Absorb. Turn it on in iOS Settings.",
+  "siriStatusOff": "Siri is turned off for Karbook. Turn it on in iOS Settings.",
   "siriAllow": "Allow",
   "siriOpenSettings": "Open Settings",
   "siriThingsToSay": "Things to say",
-  "siriExamples": "\"Play [book title] on Absorb\"\n\"Play [series name] on Absorb\"\n\"Play something by [author] on Absorb\"\n\"Play the latest episode of [podcast] on Absorb\"\n\"Resume Absorb\"\n\"Skip back in Absorb\"\n\"Next chapter in Absorb\"\n\"Set a sleep timer in Absorb\"\n\"Add a bookmark in Absorb\"\n\"What am I listening to in Absorb\"",
+  "siriExamples": "\"Play [book title] on Karbook\"\n\"Play [series name] on Karbook\"\n\"Play something by [author] on Karbook\"\n\"Play the latest episode of [podcast] on Karbook\"\n\"Resume Karbook\"\n\"Skip back in Karbook\"\n\"Next chapter in Karbook\"\n\"Set a sleep timer in Karbook\"\n\"Add a bookmark in Karbook\"\n\"What am I listening to in Karbook\"",
   "siriShortcutsNote": "Resume, pause, skips, chapters, the sleep timer, bookmarks and what's playing work even without this permission. They are also in the Shortcuts app for automations and the Action button.",
   "carBookOrder": "Book order in the car",
   "carBookOrderReverse": "Reverse book order",
@@ -6000,7 +6000,7 @@
   "authSetClientSecret": "Client secret",
   "authSetSigningAlgorithm": "Signing algorithm",
   "authSetRedirectUris": "Allowed mobile redirect URIs",
-  "authSetRedirectUrisInfo": "Apps can only return to these addresses after sign-in. Absorb uses absorb://oauth. An asterisk (*) as the only entry allows any address.",
+  "authSetRedirectUrisInfo": "Apps can only return to these addresses after sign-in. Karbook uses absorb://oauth. An asterisk (*) as the only entry allows any address.",
   "authSetAddRedirectUri": "Add URI",
   "authSetAddAbsorbRedirect": "Add absorb://oauth",
   "authSetSubfolder": "Subfolder for redirect URLs",
@@ -6754,10 +6754,10 @@
   "narrationNone": "This ebook has no narration to play",
   "narrationDownloadTitle": "Download to listen",
   "narrationDownloadBody": "This book is an EPUB3 that reads itself aloud. Audiobookshelf can't stream its narration, so the audio needs to be downloaded before it plays.",
-  "narrationDownloadStarted": "Downloading the narration. Tap Absorb when it finishes.",
+  "narrationDownloadStarted": "Downloading the narration. Tap Karbook when it finishes.",
   "narrationTextBody": "This book's EPUB has its own words for every moment of the audio, so the text is copied straight from the book. Pick how much to add to the bookmark's note.",
   "narrationTextLoading": "Getting the words from the book",
-  "downloadToAbsorb": "Download to Absorb",
+  "downloadToAbsorb": "Download to play",
   "narrationUpNextTitle": "Download what's up next",
   "narrationUpNextBody": "{title} is next in your queue. It's an EPUB3 that reads itself aloud, so it needs to be downloaded before it can play.",
   "@narrationUpNextBody": {
@@ -6976,9 +6976,9 @@
   "boChangePasswordSubtitle": "Update your BookOrbit password",
   "boPasswordChangeEffect": "Changing your password signs out your other BookOrbit sessions. This device stays signed in.",
   "boPasswordChanged": "Password changed. Other signed-in devices were signed out.",
-  "boPasswordShareDescription": "Send this link or have {username} scan the QR code to choose a password and sign in to Absorb. It works for 15 minutes.",
+  "boPasswordShareDescription": "Send this link or have {username} scan the QR code to choose a password and sign in to Karbook. It works for 15 minutes.",
   "@boPasswordShareDescription": {"placeholders": {"username": {"type": "String"}}},
-  "boPasswordShareDescriptionUntil": "Send this link or have {username} scan the QR code to choose a password and sign in to Absorb. It works until {time}.",
+  "boPasswordShareDescriptionUntil": "Send this link or have {username} scan the QR code to choose a password and sign in to Karbook. It works until {time}.",
   "@boPasswordShareDescriptionUntil": {"placeholders": {"username": {"type": "String"}, "time": {"type": "String"}}},
   "boPasswordShareWarning": "Anyone with this link can choose the password for {username} until it is used or expires.",
   "@boPasswordShareWarning": {"placeholders": {"username": {"type": "String"}}},
@@ -7903,8 +7903,8 @@
   "boEmailDefaultDevice": "Default device",
   "boEmailDefaultDeviceHint": "Picked first when you send a book.",
   "boEmailSendTest": "Send a test email",
-  "boEmailTestSubject": "Test email from Absorb",
-  "boEmailTestBody": "This is a test from Absorb. If you can read it, books sent to {name} will arrive here too.",
+  "boEmailTestSubject": "Test email from Karbook",
+  "boEmailTestBody": "This is a test from Karbook. If you can read it, books sent to {name} will arrive here too.",
   "@boEmailTestBody": {
     "placeholders": { "name": {"type": "String"} }
   },
@@ -8124,11 +8124,11 @@
   "boAccountKeySession": "Signed in with an API key",
   "boAccountKeySessionSubtitle": "Changing your password or keys asks for a password sign-in first",
   "boAccountKeyReadOnly": "This key is read only, so nothing you do is saved to the server",
-  "boUserApiKeysSubtitle": "Issue a key that signs this person in to Absorb, or revoke theirs",
+  "boUserApiKeysSubtitle": "Issue a key that signs this person in to Karbook, or revoke theirs",
   "boApiKeysTitle": "API keys",
   "boApiKeysForUser": "API keys for {name}",
   "@boApiKeysForUser": {"placeholders": {"name": {"type": "String"}}},
-  "boApiKeysIntro": "A key signs in without your password, for a script or another Absorb. It can do no more than you can, and you can narrow it further.",
+  "boApiKeysIntro": "A key signs in without your password, for a script or another Karbook. It can do no more than you can, and you can narrow it further.",
   "boApiKeysIntroAdmin": "A key signs {name} in without their password. It can do no more than they can, and runs as them.",
   "@boApiKeysIntroAdmin": {"placeholders": {"name": {"type": "String"}}},
   "boApiKeysDisabled": "API keys are turned off on this server",
@@ -8146,8 +8146,8 @@
   "boApiKeyAccess": "Access",
   "boApiKeyAccessRead": "Read",
   "boApiKeyAccessWrite": "Read and write",
-  "boApiKeyAccessReadHint": "Can look things up but change nothing. Absorb cannot save progress with a read key.",
-  "boApiKeyAccessWriteHint": "What Absorb needs to save progress, bookmarks and settings.",
+  "boApiKeyAccessReadHint": "Can look things up but change nothing. Karbook cannot save progress with a read key.",
+  "boApiKeyAccessWriteHint": "What Karbook needs to save progress, bookmarks and settings.",
   "boApiKeyExpires": "Expires",
   "boApiKeyExpiryNever": "Never",
   "boApiKeyExpiryDays": "{count} days",
@@ -8205,7 +8205,7 @@
   "boApiKeyCopied": "Key copied",
   "boApiKeySignInElsewhere": "Sign in on another device",
   "boApiKeyRevealWarning": "This is the only time the key is shown. If it is lost, regenerate it.",
-  "boApiKeyShareDescription": "Open this link or scan the QR code on the other device to sign in to Absorb as {username} with this key.",
+  "boApiKeyShareDescription": "Open this link or scan the QR code on the other device to sign in to Karbook as {username} with this key.",
   "@boApiKeyShareDescription": {"placeholders": {"username": {"type": "String"}}},
   "boApiKeyShareWarning": "Anyone with this link can use the key \"{name}\" until it is revoked.",
   "@boApiKeyShareWarning": {"placeholders": {"name": {"type": "String"}}},
@@ -8215,7 +8215,7 @@
   "boApiKeyErrorScope": "The key asked for more than its owner has",
   "boApiKeyErrorKeySession": "Keys cannot be managed from a session that signed in with a key",
   "boPasswordSessionTitle": "Sign in to continue",
-  "boPasswordSessionBody": "BookOrbit doesn't let an API key do this. Sign in once and Absorb keeps it for next time.",
+  "boPasswordSessionBody": "BookOrbit doesn't let an API key do this. Sign in once and Karbook keeps it for next time.",
   "boPasswordSessionSignIn": "Sign in",
   "boPasswordSessionWith": "Sign in with {provider}",
   "@boPasswordSessionWith": {
@@ -8244,14 +8244,14 @@
   "boApiKeySettingsCustomRange": "Between 1 and {max} days",
   "@boApiKeySettingsCustomRange": {"placeholders": {"max": {"type": "int"}}},
   "boUserKeyLink": "Sign-in link with an API key",
-  "boUserKeyLinkSubtitle": "Makes a key with everything this person has and shows a QR code that signs them in to Absorb",
-  "boApiKeyLinkName": "Absorb sign-in",
+  "boUserKeyLinkSubtitle": "Makes a key with everything this person has and shows a QR code that signs them in to Karbook",
+  "boApiKeyLinkName": "Karbook sign-in",
   "boApiKeyLinkFor": "Sign-in link for {name}",
   "@boApiKeyLinkFor": {"placeholders": {"name": {"type": "String"}}},
   "tvSignInTitle": "Sign in from your phone",
   "tvSignInStep1": "Point your phone's camera at this code",
-  "tvSignInStep2": "Tap Open in Absorb, then Sign in TV",
-  "tvSignInNeedsPhone": "Absorb on your phone needs to be signed in, on the same Wi-Fi as this TV.",
+  "tvSignInStep2": "Tap Open in Karbook, then Sign in TV",
+  "tvSignInNeedsPhone": "Karbook on your phone needs to be signed in, on the same Wi-Fi as this TV.",
   "tvSignInHere": "Sign in on the TV instead",
   "tvSignInNoNetwork": "This TV isn't on a network. Connect it to Wi-Fi to sign in from your phone.",
   "tvSignInRetry": "Try again",
@@ -8375,7 +8375,7 @@
   "settingsGroupPlayerCard": "Player card",
   "settingsClassicWording": "Classic wording",
   "settingsClassicWordingOnSubtitle": "Using \"Play\", \"Now Playing\", \"Finished\"",
-  "settingsClassicWordingOffSubtitle": "Using \"Absorb\", \"Absorbing\", \"Fully Absorbed\"",
+  "settingsClassicWordingOffSubtitle": "Using \"Karbook\", \"Absorbing\", \"Fully Absorbed\"",
   "settingsLockRotation": "Lock rotation",
   "settingsLockRotationOnSubtitle": "Screen stays in portrait",
   "settingsLockRotationOffSubtitle": "Screen can rotate with the device",
@@ -8552,5 +8552,187 @@
   "deleteFinishedElsewhere": "Also when finished elsewhere",
   "deleteFinishedElsewhereSubtitle": "Delete a download when it was finished on the web or another device",
   "lpDeletedFinishedElsewhere": "{count, plural, =1{Deleted 1 download finished elsewhere} other{Deleted {count} downloads finished elsewhere}}",
-  "@lpDeletedFinishedElsewhere": {"placeholders": {"count": {"type": "int"}}}
+  "@lpDeletedFinishedElsewhere": {"placeholders": {"count": {"type": "int"}}},
+  "comicViewSettings": "View",
+  "comicViewSettingsTitle": "How to read",
+  "comicModeTitle": "Mode",
+  "comicModePaged": "Page by page",
+  "comicModeWebtoon": "Continuous (webtoon)",
+  "comicFitTitle": "Page fit",
+  "comicFitPage": "Screen",
+  "comicFitWidth": "Width",
+  "comicFitHeight": "Height",
+  "comicFitOriginal": "Original",
+  "comicDoublePage": "Two pages",
+  "comicDoublePageHint": "When the screen is sideways. The cover stays alone.",
+  "comicShiftPages": "Shift the pairs",
+  "comicShiftPagesHint": "Use it if the two halves of a spread don't match.",
+  "comicSaveAsDefault": "Use for all comics",
+  "comicSavedAsDefault": "Saved as your default",
+  "comicResetBook": "Reset this book",
+  "comicNextInSeries": "Next in the series",
+  "comicReadNext": "Read next",
+  "comicNextFailed": "Couldn't open the next book. Check your connection and try again.",
+  "comicNextDismiss": "Close",
+  "comicOpenFailed": "Couldn't open this comic. Check your connection, or download it again.",
+  "pdfxPage": "Page {page}",
+  "@pdfxPage": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfxSearch": "Search",
+  "pdfxSearchHint": "Search in the document",
+  "pdfxPrevResult": "Previous result",
+  "pdfxNextResult": "Next result",
+  "pdfxNoResults": "No results",
+  "pdfxGoToPage": "Go to page",
+  "pdfxPageRange": "Page number (1 to {count})",
+  "@pdfxPageRange": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfxInvalidPage": "That page does not exist",
+  "pdfxView": "View",
+  "pdfxScrolling": "Scrolling",
+  "pdfxContinuous": "Continuous",
+  "pdfxPaged": "Page by page",
+  "pdfxFit": "Fit",
+  "pdfxFitWidth": "Width",
+  "pdfxFitPage": "Page",
+  "pdfxColors": "Colors",
+  "pdfxNormal": "Normal",
+  "pdfxNight": "Night",
+  "pdfxSepia": "Sepia",
+  "pdfxSpread": "Two pages in landscape",
+  "pdfxPasswordTitle": "Protected PDF",
+  "pdfxPasswordPrompt": "Enter the password to open it",
+  "pdfxPasswordWrong": "Wrong password. Try again",
+  "pdfxPasswordLabel": "Password",
+  "pdfxPasswordRequired": "This PDF needs a password to open",
+  "pdfxOpenFailed": "Could not open this PDF",
+  "pdfxRetry": "Try again",
+  "pdfxBookmarkRemoveFailed": "Couldn't remove the bookmark. Check your connection",
+  "libxMyRating": "My rating",
+  "libxNotRated": "Not rated",
+  "libxStars": "{stars} stars",
+  "@libxStars": {
+    "placeholders": {
+      "stars": {
+        "type": "String"
+      }
+    }
+  },
+  "libxRatingClear": "Remove my rating",
+  "libxRatingFailed": "Couldn't save your rating",
+  "libxRatingLocked": "The rating is locked on this book",
+  "libxAddBooks": "Add books",
+  "libxScanTitle": "Scan ISBN",
+  "libxIsbnLabel": "Or type the ISBN",
+  "libxIsbnSearch": "Search the library",
+  "libxIsbnInvalid": "That isn't a valid ISBN. Check the number.",
+  "libxIsbnNotFound": "No book with ISBN {isbn} in your library",
+  "@libxIsbnNotFound": {
+    "placeholders": {
+      "isbn": {
+        "type": "String"
+      }
+    }
+  },
+  "libxIsbnLookupFailed": "Couldn't search the library. Check your connection and try again.",
+  "libxIsbnChip": "ISBN {isbn}",
+  "@libxIsbnChip": {
+    "placeholders": {
+      "isbn": {
+        "type": "String"
+      }
+    }
+  },
+  "libxCameraDenied": "Camera access is off. You can type the ISBN instead.",
+  "libxCameraUnavailable": "No camera available. Type the ISBN instead.",
+  "libxCameraSettings": "Open settings",
+  "libxUploadTitle": "Upload a book",
+  "libxUploadLibrary": "Library",
+  "libxUploadFolder": "Folder",
+  "libxUploadChoose": "Choose file",
+  "libxUploadFormats": "Accepted formats: {formats}",
+  "@libxUploadFormats": {
+    "placeholders": {
+      "formats": {
+        "type": "String"
+      }
+    }
+  },
+  "libxUploadSend": "Upload",
+  "libxUploadProgress": "Uploading… {percent}%",
+  "@libxUploadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "libxUploadProcessing": "Adding to the library…",
+  "libxUploadDone": "Book uploaded",
+  "libxUploadOpenBook": "Open the book",
+  "libxUploadNoPermission": "Your account can't upload to this library.",
+  "libxUploadReadOnlyKey": "This API key is read only.",
+  "libxUploadTooLarge": "The file is larger than the server allows.",
+  "libxUploadEmpty": "The file is empty.",
+  "libxUploadFormat": "This library doesn't accept that format.",
+  "libxUploadContent": "The file looks damaged or isn't what its extension says.",
+  "libxUploadDuplicate": "A file with that name or content is already there.",
+  "libxUploadStorageFull": "The server is out of space.",
+  "libxUploadTarget": "That library or folder can't receive files.",
+  "libxUploadUnreadable": "Couldn't read the file. Choose it again.",
+  "libxUploadNetwork": "Connection lost. Try again.",
+  "libxUploadServer": "The server couldn't add the file.",
+  "rdxScreenTitle": "Screen",
+  "rdxOrientation": "Orientation",
+  "rdxOrientationAuto": "Auto",
+  "rdxOrientationPortrait": "Portrait",
+  "rdxOrientationLandscape": "Landscape",
+  "rdxBrightness": "Brightness",
+  "rdxBrightnessSystem": "Use system brightness",
+  "rdxTtsTitle": "Read aloud",
+  "rdxTtsShort": "Aloud",
+  "rdxTtsPlay": "Resume reading aloud",
+  "rdxTtsPause": "Pause reading aloud",
+  "rdxTtsStop": "Stop reading aloud",
+  "rdxTtsPrevious": "Previous sentence",
+  "rdxTtsNext": "Next sentence",
+  "rdxTtsSettings": "Voice and speed",
+  "rdxTtsSpeed": "Speed",
+  "rdxTtsLanguage": "Language",
+  "rdxTtsBookLanguage": "{language} (book)",
+  "@rdxTtsBookLanguage": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "rdxTtsVoice": "Voice",
+  "rdxTtsVoiceDefault": "Default voice",
+  "rdxTtsNoLanguage": "Your device has no voice for {language}. Install one or pick another language.",
+  "@rdxTtsNoLanguage": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "rdxTtsBookEnd": "End of the book",
+  "rdxTtsNoText": "There is no text to read here",
+  "rdxTtsFailed": "Couldn't read aloud. Check your device's text-to-speech settings.",
+  "readerBarAutoScroll": "Auto-scroll",
+  "bookDetailOtherFormat": "Open as {format}",
+  "@bookDetailOtherFormat": {"placeholders": {"format": {"type": "String"}}},
+  "updateNotesTitle": "What's new",
+  "updateCheckFailed": "Couldn't check for updates. Try again later."
 }

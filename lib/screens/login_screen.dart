@@ -17,7 +17,6 @@ import '../services/server_backend.dart';
 import '../services/settings_sync_service.dart';
 import '../services/user_account_service.dart';
 import 'bookorbit_set_password_screen.dart';
-import '../widgets/absorb_wave_icon.dart';
 import '../widgets/bookorbit_forgot_password_dialog.dart';
 import '../widgets/overlay_toast.dart';
 import '../widgets/setup_link_login.dart';
@@ -55,7 +54,7 @@ class _LoginScreenState extends State<LoginScreen>
   bool _obscureApiKey = true;
   bool _isConnecting = false;
   String _protocol = 'https://';
-  ServerBackend _backend = ServerBackend.audiobookshelf;
+  ServerBackend _backend = ServerBackend.bookorbit;
 
   /// In a browser the app is served by the server it signs in to, so the
   /// server says which kind it is and the choice only shows if it cannot.
@@ -638,9 +637,9 @@ class _LoginScreenState extends State<LoginScreen>
                               ),
                             ),
                             child: Center(
-                              child: AbsorbWaveIcon(
-                                size: 44,
-                                color: cs.primary,
+                              child: ClipRRect(
+                                borderRadius: BorderRadius.circular(18),
+                                child: Image.asset('assets/icon/absorb_k.png', width: 64, height: 64),
                               ),
                             ),
                           ),

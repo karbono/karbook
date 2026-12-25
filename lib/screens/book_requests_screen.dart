@@ -29,12 +29,16 @@ class BookRequestsScreen extends StatefulWidget {
   /// Open on My requests instead of the search.
   final bool openList;
 
-  const BookRequestsScreen({super.key, this.initialQuery = '', this.openList = false});
+  /// Search this ISBN straight away, as a scanned barcode does.
+  final String? initialIsbn;
 
-  static Future<void> open(BuildContext context, {String query = '', bool openList = false}) =>
+  const BookRequestsScreen({super.key, this.initialQuery = '', this.openList = false, this.initialIsbn});
+
+  static Future<void> open(BuildContext context, {String query = '', bool openList = false, String? isbn}) =>
       Navigator.push(
         context,
-        MaterialPageRoute(builder: (_) => BookRequestsScreen(initialQuery: query, openList: openList)),
+        MaterialPageRoute(
+            builder: (_) => BookRequestsScreen(initialQuery: query, openList: openList, initialIsbn: isbn)),
       );
 
   @override
@@ -162,6 +166,7 @@ class _BookRequestsScreenState extends State<BookRequestsScreen> with TickerProv
               libraries: shared.libraries,
               defaults: shared.defaults,
               initialQuery: widget.initialQuery,
+              initialIsbn: widget.initialIsbn,
               onRequested: _changed,
             ),
             _RequestList(
@@ -387,9 +392,11 @@ class _RequestSearch extends StatefulWidget {
   final List<BookRequestLibrary> libraries;
   final Map<String, int> defaults;
   final String initialQuery;
+  final String? initialIsbn;
   final VoidCallback onRequested;
 
   const _RequestSearch({
+    this.initialIsbn,
     required this.api,
     required this.access,
     required this.libraries,
@@ -407,6 +414,9 @@ class _RequestSearchState extends State<_RequestSearch> with AutomaticKeepAliveC
   final _authorCtrl = TextEditingController();
   String _kind = 'audiobook';
   List<Map<String, String>> _providers = const [];
+
+  /// Searched by while the title and author are left empty.
+  late String? _isbn = widget.initialIsbn;
 
   final List<MatchCandidate> _results = [];
   final Map<String, BookRequestAvailability?> _availability = {};
@@ -428,7 +438,9 @@ class _RequestSearchState extends State<_RequestSearch> with AutomaticKeepAliveC
     widget.api.bookMatchProviders().then((list) {
       if (mounted && list != null) setState(() => _providers = list);
     });
-    if (widget.initialQuery.trim().isNotEmpty) _runSearch();
+    // A scanned barcode is a printed book, which audiobook catalogs don't list.
+    if (widget.initialIsbn != null && widget.access.mediaKinds.contains('ebook')) _kind = 'ebook';
+    if (widget.initialQuery.trim().isNotEmpty || widget.initialIsbn != null) _runSearch();
   }
 
   @override
@@ -451,7 +463,9 @@ class _RequestSearchState extends State<_RequestSearch> with AutomaticKeepAliveC
     FocusManager.instance.primaryFocus?.unfocus();
     final title = _titleCtrl.text.trim();
     final author = _authorCtrl.text.trim();
-    if (title.isEmpty && author.isEmpty) return;
+    // Typing a title or author takes over from the scanned ISBN.
+    if (title.isNotEmpty || author.isNotEmpty) _isbn = null;
+    if (title.isEmpty && author.isEmpty && _isbn == null) return;
     _search?.cancel();
     _annotate?.cancel();
     final generation = ++_generation;
@@ -468,6 +482,7 @@ class _RequestSearchState extends State<_RequestSearch> with AutomaticKeepAliveC
           '',
           title: title,
           author: author,
+          isbn: _isbn,
           mediaKind: _kind == 'both' ? null : _kind,
           mediaKinds: _kind == 'both' ? _halves : null,
         )
@@ -653,6 +668,18 @@ class _RequestSearchState extends State<_RequestSearch> with AutomaticKeepAliveC
         );
 
     return ListView(padding: const EdgeInsets.fromLTRB(16, 16, 16, 32), children: [
+      if (_isbn != null)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 8),
+          child: Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: InputChip(
+              avatar: const Icon(Icons.qr_code_2_rounded, size: 18),
+              label: Text(l.libxIsbnChip(_isbn!)),
+              onDeleted: () => setState(() => _isbn = null),
+            ),
+          ),
+        ),
       TextField(
         controller: _titleCtrl,
         decoration: field(l.breqTitleHint),

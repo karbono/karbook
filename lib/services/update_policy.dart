@@ -31,6 +31,17 @@ bool isReleaseDownloadUrl(String url, String repo) {
   return uri.path.startsWith('/$repo/releases/download/');
 }
 
+/// Whether [url] is an HTTPS file served by the same host as [feed].
+bool isFeedDownloadUrl(String url, String feed) {
+  final uri = Uri.tryParse(url);
+  final base = Uri.tryParse(feed);
+  return uri != null &&
+      base != null &&
+      uri.scheme == 'https' &&
+      uri.host == base.host &&
+      uri.port == base.port;
+}
+
 /// The hex out of GitHub's "sha256:<hex>" asset digest, null for anything else.
 String? sha256FromAssetDigest(Object? digest) {
   if (digest is! String) return null;

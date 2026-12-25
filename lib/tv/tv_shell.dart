@@ -512,7 +512,7 @@ class _TvSettings extends StatelessWidget {
         const SizedBox(height: 12),
         const TvTrustCertificates(),
         const SizedBox(height: 40),
-        Text('Absorb ${ApiService.appVersionFull}', style: tt.bodyMedium?.copyWith(color: cs.onSurfaceVariant)),
+        Text('Karbook ${ApiService.appVersionFull}', style: tt.bodyMedium?.copyWith(color: cs.onSurfaceVariant)),
       ],
     );
   }

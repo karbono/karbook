@@ -34,7 +34,9 @@ String localizedCardButtonLabel(AppLocalizations l, CardButtonDef def) {
     case 'history':
       return l.playbackHistory;
     case 'remove':
-      return classicWordingNotifier.value ? 'Remove from Now Playing' : l.removeFromAbsorbing;
+      return classicWordingNotifier.value && l.localeName.startsWith('en')
+          ? 'Remove from Now Playing'
+          : l.removeFromAbsorbing;
     case 'car':
       return l.carModeTitle;
     case 'notes':

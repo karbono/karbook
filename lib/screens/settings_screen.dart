@@ -76,7 +76,6 @@ import '../widgets/overlay_toast.dart';
 import '../widgets/tips_sheet.dart';
 import '../widgets/feature_hint.dart';
 import '../widgets/welcome_sheet.dart';
-import '../widgets/whats_new_prompt.dart';
 import '../widgets/rmab_config_sheet.dart';
 import '../widgets/server_connection_editor.dart';
 import '../widgets/server_admin_status_badges.dart';
@@ -85,11 +84,11 @@ import '../utils/desktop_workspace.dart';
 import '../widgets/desktop_wheel_scroll_region.dart';
 import '../widgets/sign_in_again.dart';
 import '../services/app_icon_service.dart';
-import '../widgets/app_icon_picker.dart';
 import 'bookorbit_library_visibility_screen.dart';
 import '../widgets/cover_glow.dart';
 import '../widgets/absorbing_card_preview.dart';
 import '../utils/haptics.dart';
+import '../services/app_languages.dart';
 
 class _SettingsSectionDestination {
   final String id;
@@ -421,7 +420,7 @@ class SettingsScreenState extends State<SettingsScreen> {
   bool _useColorEverywhere = false;
   bool _trueCoverColors = false;
   String _language = '';
-  int _startScreen = 2;
+  int _startScreen = 0;
   final Map<String, int> _statsGoalMinutes = {
     for (final p in PlayerSettings.statsGoalPeriods) p: 0
   };
@@ -651,7 +650,6 @@ class SettingsScreenState extends State<SettingsScreen> {
     }
   }
 
-  bool _whatsNewOn = true;
 
   @override
   void initState() {
@@ -664,9 +662,6 @@ class SettingsScreenState extends State<SettingsScreen> {
       // It can also be switched off in Windows while the app is open.
       _startAtLoginWatch = AppLifecycleListener(onResume: _readStartAtLogin);
     }
-    WhatsNewPrompt.isEnabled().then((on) {
-      if (mounted) setState(() => _whatsNewOn = on);
-    });
     PlayerSettings.getDeleteFinishedElsewhere().then((on) {
       if (mounted) setState(() => _deleteFinishedElsewhere = on);
     });
@@ -1922,24 +1917,14 @@ class SettingsScreenState extends State<SettingsScreen> {
 
   /// Display name for a language code, in that language's own script.
   /// Empty string => "System default" in the active locale.
-  String _languageDisplayName(String code, AppLocalizations l) {
-    switch (code) {
-      case 'en': return 'English';
-      case 'de': return 'Deutsch';
-      case 'fr': return 'Français';
-      case 'ja': return '日本語';
-      case 'pl': return 'Polski';
-      case 'ru': return 'Русский';
-      case 'zh': return '中文';
-      default: return l.languageSystemDefault;
-    }
-  }
+  String _languageDisplayName(String code, AppLocalizations l) =>
+      appLanguageNames[code] ?? l.languageSystemDefault;
 
   Future<void> _pickLanguage() async {
     final cs = Theme.of(context).colorScheme;
     final tt = Theme.of(context).textTheme;
     final l = AppLocalizations.of(context)!;
-    const codes = ['', 'en', 'de', 'fr', 'ja', 'pl', 'ru', 'zh'];
+    final codes = ['', ...appLanguageNames.keys];
 
     final picked = await showAppSheet<String>(
       context: context,
@@ -1950,7 +1935,7 @@ class SettingsScreenState extends State<SettingsScreen> {
         borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
       ),
       builder: (ctx) => SafeArea(
-        child: Column(
+        child: SingleChildScrollView(child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
             const SizedBox(height: 8),
@@ -1991,7 +1976,7 @@ class SettingsScreenState extends State<SettingsScreen> {
               ),
             ),
           ],
-        ),
+        )),
       ),
     );
 
@@ -2889,6 +2874,10 @@ class SettingsScreenState extends State<SettingsScreen> {
     final l = AppLocalizations.of(context)!;
     final info = await UpdateCheckerService.check(force: true, includePreReleases: _includePreReleases);
     if (!mounted) return;
+    if (info == null && UpdateCheckerService.lastCheckFailed) {
+      showOverlayToast(context, l.updateCheckFailed, icon: Icons.cloud_off_rounded);
+      return;
+    }
     if (info == null || !info.hasUpdate) {
       showOverlayToast(context, l.onLatestVersion,
           icon: Icons.check_circle_outline_rounded);
@@ -3169,30 +3158,6 @@ class SettingsScreenState extends State<SettingsScreen> {
               ),
             ),
           ],
-          if (AppIconService.supported) ...[
-            InkWell(
-              onTap: () => showAppIconPicker(context),
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(16, 10, 16, 10),
-                child: Row(
-                  children: [
-                    Expanded(child: Text(l.appIconLabel, style: settingsRowTitleStyle(context))),
-                    ValueListenableBuilder<String>(
-                      valueListenable: AppIconService.current,
-                      builder: (context, id, _) => Row(children: [
-                        Text(appIconName(l, id),
-                            style: tt.bodyMedium?.copyWith(color: cs.onSurfaceVariant)),
-                        const SizedBox(width: 8),
-                        AppIconPreview(option: appIconOption(id), size: 28),
-                      ]),
-                    ),
-                    Icon(Icons.chevron_right_rounded,
-                        color: cs.onSurfaceVariant.withValues(alpha: 0.5)),
-                  ],
-                ),
-              ),
-            ),
-          ],
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
             child: Column(
@@ -3288,6 +3253,8 @@ class SettingsScreenState extends State<SettingsScreen> {
               value: _startAtLogin,
               onChanged: _startAtLoginBusy ? null : _setStartAtLogin,
             ),
+          // Los textos clásicos solo existen en inglés.
+          if (Localizations.localeOf(context).languageCode == 'en')
           SettingsSwitchTile(
             title: l.settingsClassicWording,
             subtitle: _classicWording
@@ -5523,16 +5490,6 @@ class SettingsScreenState extends State<SettingsScreen> {
               WelcomeSheet.showIfNeeded(context);
             },
           ),
-          SettingsSwitchTile(
-            icon: Icons.new_releases_outlined,
-            title: l.settingsWhatsNew,
-            subtitle: l.settingsWhatsNewSubtitle,
-            value: _whatsNewOn,
-            onChanged: (v) {
-              setState(() => _whatsNewOn = v);
-              WhatsNewPrompt.setEnabled(v);
-            },
-          ),
         ],
       ),
       SettingsGroup(
@@ -5545,29 +5502,8 @@ class SettingsScreenState extends State<SettingsScreen> {
             trailing: Icon(Icons.open_in_new_rounded,
                 size: 18, color: cs.onSurfaceVariant),
             onTap: () => launchUrl(
-                Uri.parse('https://github.com/pounat/absorb/issues'),
+                Uri.parse('https://github.com/karbono/karbook/issues'),
                 mode: LaunchMode.externalApplication),
-          ),
-          SettingsTile(
-            icon: Icons.discord,
-            title: l.joinDiscord,
-            subtitle: l.joinDiscordSubtitle,
-            trailing: Icon(Icons.open_in_new_rounded,
-                size: 18, color: cs.onSurfaceVariant),
-            onTap: () => launchUrl(
-                Uri.parse('https://discord.gg/vkEg8w7RUd'),
-                mode: LaunchMode.externalApplication),
-          ),
-          SettingsTile(
-            icon: Icons.email_outlined,
-            title: l.contact,
-            subtitle: l.contactSubtitle,
-            trailing: const Icon(Icons.chevron_right_rounded),
-            onTap: () {
-              LogService().contactEmail(
-                serverVersion: auth.serverVersion,
-              );
-            },
           ),
         ],
       ),

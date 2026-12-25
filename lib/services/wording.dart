@@ -12,7 +12,9 @@ final ValueNotifier<bool> classicWordingNotifier = ValueNotifier(false);
 class Wording {
   final AppLocalizations _l;
   final bool classic;
-  const Wording._(this._l, this.classic);
+  Wording._(this._l, bool classic)
+      // The classic strings below are English only.
+      : classic = classic && _l.localeName.startsWith('en');
 
   static Wording of(BuildContext context) =>
       Wording._(AppLocalizations.of(context)!, classicWordingNotifier.value);

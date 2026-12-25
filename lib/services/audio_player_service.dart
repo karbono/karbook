@@ -3265,7 +3265,7 @@ class AudioPlayerService extends ChangeNotifier {
           builder: () => AudioPlayerHandler(),
           config: AudioServiceConfig(
             androidNotificationChannelId: 'com.audiobookshelf.app.channel.audio',
-            androidNotificationChannelName: 'Absorb',
+            androidNotificationChannelName: 'Karbook',
             // Keep foreground service alive when paused — prevents Android from
             // killing audio after notification interruptions on locked screen.
             androidStopForegroundOnPause: false,

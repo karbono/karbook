@@ -23,7 +23,15 @@
     <!-- In-app APK updater (GitHub flavor only; stripped from Play Store build) -->
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
 
+    <!-- ISBN barcode scanner. Optional, so TVs and camera-less devices still
+         get the app; typing the ISBN works without it. -->
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" tools:replace="android:required"/>
+
     <!-- Block permissions pulled in by dependencies -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" tools:node="remove"/>
     <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" tools:node="remove"/>
     <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" tools:node="remove"/>
 
@@ -42,7 +50,7 @@
                 <action android:name="com.ryanheise.audioservice.NOTIFICATION_CLICK"/>
                 <category android:name="android.intent.category.DEFAULT"/>
             </intent-filter>
-            <intent-filter android:label="Absorb sign-in">
+            <intent-filter android:label="Karbook sign-in">
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
                 <category android:name="android.intent.category.BROWSABLE"/>
@@ -400,6 +408,10 @@
     </application>
 
     <queries>
+        <!-- The reader's read aloud uses the phone's speech engine. -->
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE"/>
+        </intent>
         <provider android:authorities="androidx.car.app.connection" />
         <intent>
             <action android:name="android.intent.action.PROCESS_TEXT"/>

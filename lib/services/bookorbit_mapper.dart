@@ -377,6 +377,9 @@ class BookOrbitMapper {
         'readingProgress': src['readingProgress'],
         if (detail != null) ...{
           'personalNote': detail['personalNote'],
+          // Half stars come apart from the rounded number.
+          'personalRating': detail['ratingExact'] ?? detail['rating'],
+          if ((detail['lockedFields'] as List?)?.contains('rating') == true) 'ratingLocked': true,
           'communityRatings': detail['communityRatings'] ?? const [],
           'providerIds': detail['providerIds'] ?? const {},
           'files': [for (final f in files) _fileInfo(f)],

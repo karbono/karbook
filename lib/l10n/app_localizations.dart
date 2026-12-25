@@ -123,7 +123,7 @@ abstract class AppLocalizations {
   /// No description provided for @appTitle.
   ///
   /// In en, this message translates to:
-  /// **'A B S O R B'**
+  /// **'K A R B O O K'**
   String get appTitle;
 
   /// No description provided for @online.
@@ -171,7 +171,7 @@ abstract class AppLocalizations {
   /// No description provided for @listsLoadFailedHint.
   ///
   /// In en, this message translates to:
-  /// **'Absorb couldn\'t reach your server for collections and playlists.'**
+  /// **'Karbook couldn\'t reach your server for collections and playlists.'**
   String get listsLoadFailedHint;
 
   /// No description provided for @listsNoneBookOrbit.
@@ -189,7 +189,7 @@ abstract class AppLocalizations {
   /// No description provided for @listsLoadFailedHintBookOrbit.
   ///
   /// In en, this message translates to:
-  /// **'Absorb couldn\'t reach your server for collections and Smart Scopes.'**
+  /// **'Karbook couldn\'t reach your server for collections and Smart Scopes.'**
   String get listsLoadFailedHintBookOrbit;
 
   /// No description provided for @cancel.
@@ -273,7 +273,7 @@ abstract class AppLocalizations {
   /// No description provided for @whatsNewTitle.
   ///
   /// In en, this message translates to:
-  /// **'Absorb was updated'**
+  /// **'Karbook was updated'**
   String get whatsNewTitle;
 
   /// No description provided for @whatsNewContent.
@@ -309,7 +309,7 @@ abstract class AppLocalizations {
   /// No description provided for @settingsWhatsNewSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'After Absorb updates, a popup links to the release notes'**
+  /// **'After Karbook updates, a popup links to the release notes'**
   String get settingsWhatsNewSubtitle;
 
   /// No description provided for @gotIt.
@@ -327,7 +327,7 @@ abstract class AppLocalizations {
   /// No description provided for @betaLoggingContent.
   ///
   /// In en, this message translates to:
-  /// **'Since this is a beta, Absorb now keeps logs to help track down problems. They stay on this device unless you share them.\n\nYou can send them or turn them off in Settings, under Issues & Support. If you turn them off, later betas leave them off.'**
+  /// **'Since this is a beta, Karbook now keeps logs to help track down problems. They stay on this device unless you share them.\n\nYou can send them or turn them off in Settings, under Issues & Support. If you turn them off, later betas leave them off.'**
   String get betaLoggingContent;
 
   /// No description provided for @preview.
@@ -627,7 +627,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminSetupFileDescription.
   ///
   /// In en, this message translates to:
-  /// **'Creates a private sign-in link for {username} that only works in the Absorb app.'**
+  /// **'Creates a private sign-in link for {username} that only works in the Karbook app.'**
   String adminSetupFileDescription(String username);
 
   /// No description provided for @adminSetupFileServerUrl.
@@ -729,7 +729,7 @@ abstract class AppLocalizations {
   /// No description provided for @setupLinkShareSubject.
   ///
   /// In en, this message translates to:
-  /// **'Absorb sign-in for {username}'**
+  /// **'Karbook sign-in for {username}'**
   String setupLinkShareSubject(String username);
 
   /// No description provided for @setupLinkConfirmTitle.
@@ -1449,7 +1449,7 @@ abstract class AppLocalizations {
   /// No description provided for @miniPlayerBack.
   ///
   /// In en, this message translates to:
-  /// **'Back to Absorb'**
+  /// **'Back to Karbook'**
   String get miniPlayerBack;
 
   /// No description provided for @desktopAbsorbingQueueHint.
@@ -2223,13 +2223,13 @@ abstract class AppLocalizations {
   /// No description provided for @statsRemoveFromYearWithDate.
   ///
   /// In en, this message translates to:
-  /// **'The finished date will still be {date} on the server. This only removes \"{title}\" from your Absorb books-this-year list.'**
+  /// **'The finished date will still be {date} on the server. This only removes \"{title}\" from your Karbook books-this-year list.'**
   String statsRemoveFromYearWithDate(String date, String title);
 
   /// No description provided for @statsRemoveFromYearNoDate.
   ///
   /// In en, this message translates to:
-  /// **'The finished date stays on the server. This only removes \"{title}\" from your Absorb books-this-year list.'**
+  /// **'The finished date stays on the server. This only removes \"{title}\" from your Karbook books-this-year list.'**
   String statsRemoveFromYearNoDate(String title);
 
   /// No description provided for @statsRemovedFromYear.
@@ -2247,7 +2247,7 @@ abstract class AppLocalizations {
   /// No description provided for @statsAddBackToYearBody.
   ///
   /// In en, this message translates to:
-  /// **'Add \"{title}\" back to your Absorb books-this-year list?'**
+  /// **'Add \"{title}\" back to your Karbook books-this-year list?'**
   String statsAddBackToYearBody(String title);
 
   /// No description provided for @statsAddBack.
@@ -2841,7 +2841,7 @@ abstract class AppLocalizations {
   /// No description provided for @appIconAndroidNote.
   ///
   /// In en, this message translates to:
-  /// **'Your launcher can take a moment to show the new icon, and an Absorb shortcut on the home screen may need adding back.'**
+  /// **'Your launcher can take a moment to show the new icon, and a Karbook shortcut on the home screen may need adding back.'**
   String get appIconAndroidNote;
 
   /// No description provided for @languageLabel.
@@ -2859,7 +2859,7 @@ abstract class AppLocalizations {
   /// No description provided for @languageHelpTranslateInvite.
   ///
   /// In en, this message translates to:
-  /// **'Want to help translate Absorb into your language?'**
+  /// **'Want to help translate Karbook into your language?'**
   String get languageHelpTranslateInvite;
 
   /// No description provided for @themeLabel.
@@ -3111,7 +3111,7 @@ abstract class AppLocalizations {
   /// No description provided for @startScreenAbsorb.
   ///
   /// In en, this message translates to:
-  /// **'Absorb'**
+  /// **'Reading'**
   String get startScreenAbsorb;
 
   /// No description provided for @startScreenStats.
@@ -5205,7 +5205,7 @@ abstract class AppLocalizations {
   /// No description provided for @yirShowMark.
   ///
   /// In en, this message translates to:
-  /// **'Absorb name'**
+  /// **'Karbook name'**
   String get yirShowMark;
 
   /// No description provided for @yirCount.
@@ -6723,7 +6723,7 @@ abstract class AppLocalizations {
   /// No description provided for @deleteAbsorbedDownloadsInfoContent.
   ///
   /// In en, this message translates to:
-  /// **'When enabled, downloaded books or episodes are automatically deleted from this device after you finish them in Absorb. Finishing an item on the web or another device won’t delete its download here, unless Also when finished elsewhere is turned on.'**
+  /// **'When enabled, downloaded books or episodes are automatically deleted from this device after you finish them in Karbook. Finishing an item on the web or another device won’t delete its download here, unless Also when finished elsewhere is turned on.'**
   String get deleteAbsorbedDownloadsInfoContent;
 
   /// No description provided for @deleteAbsorbedOnSubtitle.
@@ -7071,7 +7071,7 @@ abstract class AppLocalizations {
   /// No description provided for @localServerInfoContent.
   ///
   /// In en, this message translates to:
-  /// **'If you run your Audiobookshelf server at home, you can set a local/LAN URL here. Absorb will automatically switch to the faster local connection when it detects you\'re on your home network, and fall back to your remote URL when you\'re away.'**
+  /// **'If you run your Audiobookshelf server at home, you can set a local/LAN URL here. Karbook will automatically switch to the faster local connection when it detects you\'re on your home network, and fall back to your remote URL when you\'re away.'**
   String get localServerInfoContent;
 
   /// No description provided for @localServerOnConnectedSubtitle.
@@ -7125,7 +7125,7 @@ abstract class AppLocalizations {
   /// No description provided for @disableAudioFocusInfoContent.
   ///
   /// In en, this message translates to:
-  /// **'By default, Android gives audio \"focus\" to one app at a time - when Absorb plays, other audio (music, videos) will pause. Disabling audio focus lets Absorb play alongside other apps. Phone calls will still pause playback regardless of this setting.'**
+  /// **'By default, Android gives audio \"focus\" to one app at a time - when Karbook plays, other audio (music, videos) will pause. Disabling audio focus lets Karbook play alongside other apps. Phone calls will still pause playback regardless of this setting.'**
   String get disableAudioFocusInfoContent;
 
   /// No description provided for @disableAudioFocusOnSubtitle.
@@ -7137,7 +7137,7 @@ abstract class AppLocalizations {
   /// No description provided for @disableAudioFocusOffSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Off - other audio pauses when Absorb plays'**
+  /// **'Off - other audio pauses when Karbook plays'**
   String get disableAudioFocusOffSubtitle;
 
   /// No description provided for @restartRequired.
@@ -7203,7 +7203,7 @@ abstract class AppLocalizations {
   /// No description provided for @trustAllCertificatesInfoContent.
   ///
   /// In en, this message translates to:
-  /// **'Enable this if your Audiobookshelf server uses a self-signed certificate or a custom root CA. When enabled, Absorb will skip TLS certificate verification for all connections. Only enable this if you trust your network.'**
+  /// **'Enable this if your Audiobookshelf server uses a self-signed certificate or a custom root CA. When enabled, Karbook will skip TLS certificate verification for all connections. Only enable this if you trust your network.'**
   String get trustAllCertificatesInfoContent;
 
   /// No description provided for @trustAllCertificatesOnSubtitle.
@@ -7233,7 +7233,7 @@ abstract class AppLocalizations {
   /// No description provided for @appVersionFormat.
   ///
   /// In en, this message translates to:
-  /// **'Absorb v{version}'**
+  /// **'Karbook v{version}'**
   String appVersionFormat(String version);
 
   /// Shown after the version on beta builds, e.g. 1.9.3+240 (Beta 6)
@@ -7245,7 +7245,7 @@ abstract class AppLocalizations {
   /// No description provided for @appVersionWithServerFormat.
   ///
   /// In en, this message translates to:
-  /// **'Absorb v{version}  -  Server {serverVersion}'**
+  /// **'Karbook v{version}  -  Server {serverVersion}'**
   String appVersionWithServerFormat(String version, String serverVersion);
 
   /// No description provided for @backupAndRestore.
@@ -7359,7 +7359,7 @@ abstract class AppLocalizations {
   /// No description provided for @fromAbsorbVersion.
   ///
   /// In en, this message translates to:
-  /// **'From Absorb v{version}'**
+  /// **'From Karbook v{version}'**
   String fromAbsorbVersion(String version);
 
   /// No description provided for @restoreAccountsChip.
@@ -7479,7 +7479,7 @@ abstract class AppLocalizations {
   /// No description provided for @passwordChangeUnsupported.
   ///
   /// In en, this message translates to:
-  /// **'This server version does not support safe password changes in Absorb'**
+  /// **'This server version does not support safe password changes in Karbook'**
   String get passwordChangeUnsupported;
 
   /// No description provided for @passwordChangeFailed.
@@ -7551,7 +7551,7 @@ abstract class AppLocalizations {
   /// No description provided for @sessionsLegacyNotice.
   ///
   /// In en, this message translates to:
-  /// **'This login does not have a refresh session, so Absorb cannot identify this device in the list.'**
+  /// **'This login does not have a refresh session, so Karbook cannot identify this device in the list.'**
   String get sessionsLegacyNotice;
 
   /// No description provided for @sessionsRemove.
@@ -7839,7 +7839,7 @@ abstract class AppLocalizations {
   /// No description provided for @tipsSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Get the most out of Absorb'**
+  /// **'Get the most out of Karbook'**
   String get tipsSubtitle;
 
   /// No description provided for @adminTitle.
@@ -8097,13 +8097,13 @@ abstract class AppLocalizations {
   /// No description provided for @rmabConfigExplainerAdmin.
   ///
   /// In en, this message translates to:
-  /// **'ReadMeABook is a self-hosted service for requesting audiobooks. Generate an API token in RMAB under Admin Dashboard > Settings > API, then paste the server URL and token below. Absorb doesn\'t host or download any content, it just sends requests to your server.'**
+  /// **'ReadMeABook is a self-hosted service for requesting audiobooks. Generate an API token in RMAB under Admin Dashboard > Settings > API, then paste the server URL and token below. Karbook doesn\'t host or download any content, it just sends requests to your server.'**
   String get rmabConfigExplainerAdmin;
 
   /// No description provided for @rmabConfigExplainerUser.
   ///
   /// In en, this message translates to:
-  /// **'ReadMeABook is a self-hosted service for requesting audiobooks. Ask your server admin for the RMAB URL and an API token. Absorb doesn\'t host or download any content, it just sends requests to your server.'**
+  /// **'ReadMeABook is a self-hosted service for requesting audiobooks. Ask your server admin for the RMAB URL and an API token. Karbook doesn\'t host or download any content, it just sends requests to your server.'**
   String get rmabConfigExplainerUser;
 
   /// No description provided for @rmabConfigLearnMore.
@@ -8493,13 +8493,13 @@ abstract class AppLocalizations {
   /// No description provided for @absorbAgain.
   ///
   /// In en, this message translates to:
-  /// **'Absorb Again'**
+  /// **'Play again'**
   String get absorbAgain;
 
   /// No description provided for @absorb.
   ///
   /// In en, this message translates to:
-  /// **'Absorb'**
+  /// **'Play'**
   String get absorb;
 
   /// No description provided for @ebookOnlyNoAudio.
@@ -8529,13 +8529,13 @@ abstract class AppLocalizations {
   /// No description provided for @fullyAbsorbAction.
   ///
   /// In en, this message translates to:
-  /// **'Fully Absorb'**
+  /// **'Mark finished'**
   String get fullyAbsorbAction;
 
   /// No description provided for @fullyAbsorbAllAction.
   ///
   /// In en, this message translates to:
-  /// **'Fully Absorb All'**
+  /// **'Mark all finished'**
   String get fullyAbsorbAllAction;
 
   /// No description provided for @removeFromAbsorbing.
@@ -8553,7 +8553,7 @@ abstract class AppLocalizations {
   /// No description provided for @absorbNext.
   ///
   /// In en, this message translates to:
-  /// **'Absorb Next'**
+  /// **'Play next'**
   String get absorbNext;
 
   /// No description provided for @absorbNextAdded.
@@ -8565,7 +8565,7 @@ abstract class AppLocalizations {
   /// No description provided for @absorbLast.
   ///
   /// In en, this message translates to:
-  /// **'Absorb Last'**
+  /// **'Play last'**
   String get absorbLast;
 
   /// No description provided for @absorbNextHint.
@@ -9207,7 +9207,7 @@ abstract class AppLocalizations {
   /// No description provided for @fullyAbsorbSeries.
   ///
   /// In en, this message translates to:
-  /// **'Fully Absorb Series?'**
+  /// **'Mark series finished?'**
   String get fullyAbsorbSeries;
 
   /// No description provided for @turnAutoDownloadOff.
@@ -9933,13 +9933,13 @@ abstract class AppLocalizations {
   /// No description provided for @welcomeToAbsorb.
   ///
   /// In en, this message translates to:
-  /// **'Welcome to Absorb'**
+  /// **'Welcome to Karbook'**
   String get welcomeToAbsorb;
 
   /// No description provided for @welcomeTagline.
   ///
   /// In en, this message translates to:
-  /// **'An Audiobookshelf client.'**
+  /// **'A client for BookOrbit and Audiobookshelf.'**
   String get welcomeTagline;
 
   /// No description provided for @welcomeAbsorbingTitle.
@@ -9963,13 +9963,13 @@ abstract class AppLocalizations {
   /// No description provided for @welcomeAbsorbButtonBullet.
   ///
   /// In en, this message translates to:
-  /// **'Absorb button - start playback'**
+  /// **'Play button - start playback'**
   String get welcomeAbsorbButtonBullet;
 
   /// No description provided for @welcomeFullyAbsorbBullet.
   ///
   /// In en, this message translates to:
-  /// **'Fully Absorb - mark as finished'**
+  /// **'Mark finished - completes a book'**
   String get welcomeFullyAbsorbBullet;
 
   /// No description provided for @welcomeGettingAroundTitle.
@@ -9993,7 +9993,7 @@ abstract class AppLocalizations {
   /// No description provided for @welcomeMakeItYoursBody.
   ///
   /// In en, this message translates to:
-  /// **'Mess around in Settings to tune Absorb to your taste. The Tips & Hidden Features section in there is worth a look.'**
+  /// **'Mess around in Settings to tune Karbook to your taste. The Tips & Hidden Features section in there is worth a look.'**
   String get welcomeMakeItYoursBody;
 
   /// No description provided for @getStarted.
@@ -10353,13 +10353,13 @@ abstract class AppLocalizations {
   /// No description provided for @watchVersionOlderBody.
   ///
   /// In en, this message translates to:
-  /// **'Absorb on your watch is older than on this phone. Turn on Auto update in the watch app\'s settings, or install the new watch app.'**
+  /// **'Karbook on your watch is older than on this phone. Turn on Auto update in the watch app\'s settings, or install the new watch app.'**
   String get watchVersionOlderBody;
 
   /// No description provided for @watchVersionNewerBody.
   ///
   /// In en, this message translates to:
-  /// **'Absorb on your watch is newer than on this phone. Update Absorb on this phone so the two match.'**
+  /// **'Karbook on your watch is newer than on this phone. Update Karbook on this phone so the two match.'**
   String get watchVersionNewerBody;
 
   /// No description provided for @cardBackgroundHydroDip.
@@ -10717,7 +10717,7 @@ abstract class AppLocalizations {
   /// No description provided for @saveAbsorbBackup.
   ///
   /// In en, this message translates to:
-  /// **'Save Absorb backup'**
+  /// **'Save Karbook backup'**
   String get saveAbsorbBackup;
 
   /// No description provided for @checkForUpdate.
@@ -10747,7 +10747,7 @@ abstract class AppLocalizations {
   /// No description provided for @updateDialogContent.
   ///
   /// In en, this message translates to:
-  /// **'A new {kind} of Absorb is available: {latest}\n\nYou are on {current}.'**
+  /// **'A new {kind} of Karbook is available: {latest}\n\nYou are on {current}.'**
   String updateDialogContent(String kind, String latest, String current);
 
   /// No description provided for @updateKindPreRelease.
@@ -10777,7 +10777,7 @@ abstract class AppLocalizations {
   /// No description provided for @updateInstallPermissionDenied.
   ///
   /// In en, this message translates to:
-  /// **'Install permission denied. Enable \"Install unknown apps\" for Absorb in system settings.'**
+  /// **'Install permission denied. Enable \"Install unknown apps\" for Karbook in system settings.'**
   String get updateInstallPermissionDenied;
 
   /// No description provided for @updateOpeningInBrowser.
@@ -15518,7 +15518,7 @@ abstract class AppLocalizations {
   /// No description provided for @tipsSheetAutoRewindDesc.
   ///
   /// In en, this message translates to:
-  /// **'When you resume after a pause, Absorb automatically rewinds a few seconds so you don\'t lose your place. The rewind amount scales with how long you were away. Configure it in Settings.'**
+  /// **'When you resume after a pause, Karbook automatically rewinds a few seconds so you don\'t lose your place. The rewind amount scales with how long you were away. Configure it in Settings.'**
   String get tipsSheetAutoRewindDesc;
 
   /// No description provided for @tipsSheetSeriesQueueModeTitle.
@@ -15530,7 +15530,7 @@ abstract class AppLocalizations {
   /// No description provided for @tipsSheetSeriesQueueModeDesc.
   ///
   /// In en, this message translates to:
-  /// **'When you finish a book that\'s part of a series, Absorb can automatically play the next book. Set queue mode to \"Series\" in Settings.'**
+  /// **'When you finish a book that\'s part of a series, Karbook can automatically play the next book. Set queue mode to \"Series\" in Settings.'**
   String get tipsSheetSeriesQueueModeDesc;
 
   /// No description provided for @tipsSheetOfflineModeTitle.
@@ -16454,7 +16454,7 @@ abstract class AppLocalizations {
   /// No description provided for @siriStatusOff.
   ///
   /// In en, this message translates to:
-  /// **'Siri is turned off for Absorb. Turn it on in iOS Settings.'**
+  /// **'Siri is turned off for Karbook. Turn it on in iOS Settings.'**
   String get siriStatusOff;
 
   /// No description provided for @siriAllow.
@@ -16478,7 +16478,7 @@ abstract class AppLocalizations {
   /// No description provided for @siriExamples.
   ///
   /// In en, this message translates to:
-  /// **'\"Play [book title] on Absorb\"\n\"Play [series name] on Absorb\"\n\"Play something by [author] on Absorb\"\n\"Play the latest episode of [podcast] on Absorb\"\n\"Resume Absorb\"\n\"Skip back in Absorb\"\n\"Next chapter in Absorb\"\n\"Set a sleep timer in Absorb\"\n\"Add a bookmark in Absorb\"\n\"What am I listening to in Absorb\"'**
+  /// **'\"Play [book title] on Karbook\"\n\"Play [series name] on Karbook\"\n\"Play something by [author] on Karbook\"\n\"Play the latest episode of [podcast] on Karbook\"\n\"Resume Karbook\"\n\"Skip back in Karbook\"\n\"Next chapter in Karbook\"\n\"Set a sleep timer in Karbook\"\n\"Add a bookmark in Karbook\"\n\"What am I listening to in Karbook\"'**
   String get siriExamples;
 
   /// No description provided for @siriShortcutsNote.
@@ -18446,7 +18446,7 @@ abstract class AppLocalizations {
   /// No description provided for @authSetRedirectUrisInfo.
   ///
   /// In en, this message translates to:
-  /// **'Apps can only return to these addresses after sign-in. Absorb uses absorb://oauth. An asterisk (*) as the only entry allows any address.'**
+  /// **'Apps can only return to these addresses after sign-in. Karbook uses absorb://oauth. An asterisk (*) as the only entry allows any address.'**
   String get authSetRedirectUrisInfo;
 
   /// No description provided for @authSetAddRedirectUri.
@@ -21434,7 +21434,7 @@ abstract class AppLocalizations {
   /// No description provided for @narrationDownloadStarted.
   ///
   /// In en, this message translates to:
-  /// **'Downloading the narration. Tap Absorb when it finishes.'**
+  /// **'Downloading the narration. Tap Karbook when it finishes.'**
   String get narrationDownloadStarted;
 
   /// No description provided for @narrationTextBody.
@@ -21452,7 +21452,7 @@ abstract class AppLocalizations {
   /// No description provided for @downloadToAbsorb.
   ///
   /// In en, this message translates to:
-  /// **'Download to Absorb'**
+  /// **'Download to play'**
   String get downloadToAbsorb;
 
   /// No description provided for @narrationUpNextTitle.
@@ -22490,13 +22490,13 @@ abstract class AppLocalizations {
   /// No description provided for @boPasswordShareDescription.
   ///
   /// In en, this message translates to:
-  /// **'Send this link or have {username} scan the QR code to choose a password and sign in to Absorb. It works for 15 minutes.'**
+  /// **'Send this link or have {username} scan the QR code to choose a password and sign in to Karbook. It works for 15 minutes.'**
   String boPasswordShareDescription(String username);
 
   /// No description provided for @boPasswordShareDescriptionUntil.
   ///
   /// In en, this message translates to:
-  /// **'Send this link or have {username} scan the QR code to choose a password and sign in to Absorb. It works until {time}.'**
+  /// **'Send this link or have {username} scan the QR code to choose a password and sign in to Karbook. It works until {time}.'**
   String boPasswordShareDescriptionUntil(String username, String time);
 
   /// No description provided for @boPasswordShareWarning.
@@ -25304,13 +25304,13 @@ abstract class AppLocalizations {
   /// No description provided for @boEmailTestSubject.
   ///
   /// In en, this message translates to:
-  /// **'Test email from Absorb'**
+  /// **'Test email from Karbook'**
   String get boEmailTestSubject;
 
   /// No description provided for @boEmailTestBody.
   ///
   /// In en, this message translates to:
-  /// **'This is a test from Absorb. If you can read it, books sent to {name} will arrive here too.'**
+  /// **'This is a test from Karbook. If you can read it, books sent to {name} will arrive here too.'**
   String boEmailTestBody(String name);
 
   /// No description provided for @boEmailTestSent.
@@ -26306,7 +26306,7 @@ abstract class AppLocalizations {
   /// No description provided for @boUserApiKeysSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Issue a key that signs this person in to Absorb, or revoke theirs'**
+  /// **'Issue a key that signs this person in to Karbook, or revoke theirs'**
   String get boUserApiKeysSubtitle;
 
   /// No description provided for @boApiKeysTitle.
@@ -26324,7 +26324,7 @@ abstract class AppLocalizations {
   /// No description provided for @boApiKeysIntro.
   ///
   /// In en, this message translates to:
-  /// **'A key signs in without your password, for a script or another Absorb. It can do no more than you can, and you can narrow it further.'**
+  /// **'A key signs in without your password, for a script or another Karbook. It can do no more than you can, and you can narrow it further.'**
   String get boApiKeysIntro;
 
   /// No description provided for @boApiKeysIntroAdmin.
@@ -26414,13 +26414,13 @@ abstract class AppLocalizations {
   /// No description provided for @boApiKeyAccessReadHint.
   ///
   /// In en, this message translates to:
-  /// **'Can look things up but change nothing. Absorb cannot save progress with a read key.'**
+  /// **'Can look things up but change nothing. Karbook cannot save progress with a read key.'**
   String get boApiKeyAccessReadHint;
 
   /// No description provided for @boApiKeyAccessWriteHint.
   ///
   /// In en, this message translates to:
-  /// **'What Absorb needs to save progress, bookmarks and settings.'**
+  /// **'What Karbook needs to save progress, bookmarks and settings.'**
   String get boApiKeyAccessWriteHint;
 
   /// No description provided for @boApiKeyExpires.
@@ -26684,7 +26684,7 @@ abstract class AppLocalizations {
   /// No description provided for @boApiKeyShareDescription.
   ///
   /// In en, this message translates to:
-  /// **'Open this link or scan the QR code on the other device to sign in to Absorb as {username} with this key.'**
+  /// **'Open this link or scan the QR code on the other device to sign in to Karbook as {username} with this key.'**
   String boApiKeyShareDescription(String username);
 
   /// No description provided for @boApiKeyShareWarning.
@@ -26732,7 +26732,7 @@ abstract class AppLocalizations {
   /// No description provided for @boPasswordSessionBody.
   ///
   /// In en, this message translates to:
-  /// **'BookOrbit doesn\'t let an API key do this. Sign in once and Absorb keeps it for next time.'**
+  /// **'BookOrbit doesn\'t let an API key do this. Sign in once and Karbook keeps it for next time.'**
   String get boPasswordSessionBody;
 
   /// No description provided for @boPasswordSessionSignIn.
@@ -26864,13 +26864,13 @@ abstract class AppLocalizations {
   /// No description provided for @boUserKeyLinkSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Makes a key with everything this person has and shows a QR code that signs them in to Absorb'**
+  /// **'Makes a key with everything this person has and shows a QR code that signs them in to Karbook'**
   String get boUserKeyLinkSubtitle;
 
   /// No description provided for @boApiKeyLinkName.
   ///
   /// In en, this message translates to:
-  /// **'Absorb sign-in'**
+  /// **'Karbook sign-in'**
   String get boApiKeyLinkName;
 
   /// No description provided for @boApiKeyLinkFor.
@@ -26894,13 +26894,13 @@ abstract class AppLocalizations {
   /// No description provided for @tvSignInStep2.
   ///
   /// In en, this message translates to:
-  /// **'Tap Open in Absorb, then Sign in TV'**
+  /// **'Tap Open in Karbook, then Sign in TV'**
   String get tvSignInStep2;
 
   /// No description provided for @tvSignInNeedsPhone.
   ///
   /// In en, this message translates to:
-  /// **'Absorb on your phone needs to be signed in, on the same Wi-Fi as this TV.'**
+  /// **'Karbook on your phone needs to be signed in, on the same Wi-Fi as this TV.'**
   String get tvSignInNeedsPhone;
 
   /// No description provided for @tvSignInHere.
@@ -27554,7 +27554,7 @@ abstract class AppLocalizations {
   /// No description provided for @settingsClassicWordingOffSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Using \"Absorb\", \"Absorbing\", \"Fully Absorbed\"'**
+  /// **'Using \"Karbook\", \"Absorbing\", \"Fully Absorbed\"'**
   String get settingsClassicWordingOffSubtitle;
 
   /// No description provided for @settingsLockRotation.
@@ -28150,6 +28150,714 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{count, plural, =1{Deleted 1 download finished elsewhere} other{Deleted {count} downloads finished elsewhere}}'**
   String lpDeletedFinishedElsewhere(int count);
+
+  /// No description provided for @comicViewSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'View'**
+  String get comicViewSettings;
+
+  /// No description provided for @comicViewSettingsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'How to read'**
+  String get comicViewSettingsTitle;
+
+  /// No description provided for @comicModeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Mode'**
+  String get comicModeTitle;
+
+  /// No description provided for @comicModePaged.
+  ///
+  /// In en, this message translates to:
+  /// **'Page by page'**
+  String get comicModePaged;
+
+  /// No description provided for @comicModeWebtoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Continuous (webtoon)'**
+  String get comicModeWebtoon;
+
+  /// No description provided for @comicFitTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Page fit'**
+  String get comicFitTitle;
+
+  /// No description provided for @comicFitPage.
+  ///
+  /// In en, this message translates to:
+  /// **'Screen'**
+  String get comicFitPage;
+
+  /// No description provided for @comicFitWidth.
+  ///
+  /// In en, this message translates to:
+  /// **'Width'**
+  String get comicFitWidth;
+
+  /// No description provided for @comicFitHeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Height'**
+  String get comicFitHeight;
+
+  /// No description provided for @comicFitOriginal.
+  ///
+  /// In en, this message translates to:
+  /// **'Original'**
+  String get comicFitOriginal;
+
+  /// No description provided for @comicDoublePage.
+  ///
+  /// In en, this message translates to:
+  /// **'Two pages'**
+  String get comicDoublePage;
+
+  /// No description provided for @comicDoublePageHint.
+  ///
+  /// In en, this message translates to:
+  /// **'When the screen is sideways. The cover stays alone.'**
+  String get comicDoublePageHint;
+
+  /// No description provided for @comicShiftPages.
+  ///
+  /// In en, this message translates to:
+  /// **'Shift the pairs'**
+  String get comicShiftPages;
+
+  /// No description provided for @comicShiftPagesHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Use it if the two halves of a spread don\'t match.'**
+  String get comicShiftPagesHint;
+
+  /// No description provided for @comicSaveAsDefault.
+  ///
+  /// In en, this message translates to:
+  /// **'Use for all comics'**
+  String get comicSaveAsDefault;
+
+  /// No description provided for @comicSavedAsDefault.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved as your default'**
+  String get comicSavedAsDefault;
+
+  /// No description provided for @comicResetBook.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset this book'**
+  String get comicResetBook;
+
+  /// No description provided for @comicNextInSeries.
+  ///
+  /// In en, this message translates to:
+  /// **'Next in the series'**
+  String get comicNextInSeries;
+
+  /// No description provided for @comicReadNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Read next'**
+  String get comicReadNext;
+
+  /// No description provided for @comicNextFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t open the next book. Check your connection and try again.'**
+  String get comicNextFailed;
+
+  /// No description provided for @comicNextDismiss.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get comicNextDismiss;
+
+  /// No description provided for @comicOpenFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t open this comic. Check your connection, or download it again.'**
+  String get comicOpenFailed;
+
+  /// No description provided for @pdfxPage.
+  ///
+  /// In en, this message translates to:
+  /// **'Page {page}'**
+  String pdfxPage(int page);
+
+  /// No description provided for @pdfxSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search'**
+  String get pdfxSearch;
+
+  /// No description provided for @pdfxSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search in the document'**
+  String get pdfxSearchHint;
+
+  /// No description provided for @pdfxPrevResult.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous result'**
+  String get pdfxPrevResult;
+
+  /// No description provided for @pdfxNextResult.
+  ///
+  /// In en, this message translates to:
+  /// **'Next result'**
+  String get pdfxNextResult;
+
+  /// No description provided for @pdfxNoResults.
+  ///
+  /// In en, this message translates to:
+  /// **'No results'**
+  String get pdfxNoResults;
+
+  /// No description provided for @pdfxGoToPage.
+  ///
+  /// In en, this message translates to:
+  /// **'Go to page'**
+  String get pdfxGoToPage;
+
+  /// No description provided for @pdfxPageRange.
+  ///
+  /// In en, this message translates to:
+  /// **'Page number (1 to {count})'**
+  String pdfxPageRange(int count);
+
+  /// No description provided for @pdfxInvalidPage.
+  ///
+  /// In en, this message translates to:
+  /// **'That page does not exist'**
+  String get pdfxInvalidPage;
+
+  /// No description provided for @pdfxView.
+  ///
+  /// In en, this message translates to:
+  /// **'View'**
+  String get pdfxView;
+
+  /// No description provided for @pdfxScrolling.
+  ///
+  /// In en, this message translates to:
+  /// **'Scrolling'**
+  String get pdfxScrolling;
+
+  /// No description provided for @pdfxContinuous.
+  ///
+  /// In en, this message translates to:
+  /// **'Continuous'**
+  String get pdfxContinuous;
+
+  /// No description provided for @pdfxPaged.
+  ///
+  /// In en, this message translates to:
+  /// **'Page by page'**
+  String get pdfxPaged;
+
+  /// No description provided for @pdfxFit.
+  ///
+  /// In en, this message translates to:
+  /// **'Fit'**
+  String get pdfxFit;
+
+  /// No description provided for @pdfxFitWidth.
+  ///
+  /// In en, this message translates to:
+  /// **'Width'**
+  String get pdfxFitWidth;
+
+  /// No description provided for @pdfxFitPage.
+  ///
+  /// In en, this message translates to:
+  /// **'Page'**
+  String get pdfxFitPage;
+
+  /// No description provided for @pdfxColors.
+  ///
+  /// In en, this message translates to:
+  /// **'Colors'**
+  String get pdfxColors;
+
+  /// No description provided for @pdfxNormal.
+  ///
+  /// In en, this message translates to:
+  /// **'Normal'**
+  String get pdfxNormal;
+
+  /// No description provided for @pdfxNight.
+  ///
+  /// In en, this message translates to:
+  /// **'Night'**
+  String get pdfxNight;
+
+  /// No description provided for @pdfxSepia.
+  ///
+  /// In en, this message translates to:
+  /// **'Sepia'**
+  String get pdfxSepia;
+
+  /// No description provided for @pdfxSpread.
+  ///
+  /// In en, this message translates to:
+  /// **'Two pages in landscape'**
+  String get pdfxSpread;
+
+  /// No description provided for @pdfxPasswordTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Protected PDF'**
+  String get pdfxPasswordTitle;
+
+  /// No description provided for @pdfxPasswordPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the password to open it'**
+  String get pdfxPasswordPrompt;
+
+  /// No description provided for @pdfxPasswordWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong password. Try again'**
+  String get pdfxPasswordWrong;
+
+  /// No description provided for @pdfxPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Password'**
+  String get pdfxPasswordLabel;
+
+  /// No description provided for @pdfxPasswordRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'This PDF needs a password to open'**
+  String get pdfxPasswordRequired;
+
+  /// No description provided for @pdfxOpenFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not open this PDF'**
+  String get pdfxOpenFailed;
+
+  /// No description provided for @pdfxRetry.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get pdfxRetry;
+
+  /// No description provided for @pdfxBookmarkRemoveFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t remove the bookmark. Check your connection'**
+  String get pdfxBookmarkRemoveFailed;
+
+  /// No description provided for @libxMyRating.
+  ///
+  /// In en, this message translates to:
+  /// **'My rating'**
+  String get libxMyRating;
+
+  /// No description provided for @libxNotRated.
+  ///
+  /// In en, this message translates to:
+  /// **'Not rated'**
+  String get libxNotRated;
+
+  /// No description provided for @libxStars.
+  ///
+  /// In en, this message translates to:
+  /// **'{stars} stars'**
+  String libxStars(String stars);
+
+  /// No description provided for @libxRatingClear.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove my rating'**
+  String get libxRatingClear;
+
+  /// No description provided for @libxRatingFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t save your rating'**
+  String get libxRatingFailed;
+
+  /// No description provided for @libxRatingLocked.
+  ///
+  /// In en, this message translates to:
+  /// **'The rating is locked on this book'**
+  String get libxRatingLocked;
+
+  /// No description provided for @libxAddBooks.
+  ///
+  /// In en, this message translates to:
+  /// **'Add books'**
+  String get libxAddBooks;
+
+  /// No description provided for @libxScanTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Scan ISBN'**
+  String get libxScanTitle;
+
+  /// No description provided for @libxIsbnLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Or type the ISBN'**
+  String get libxIsbnLabel;
+
+  /// No description provided for @libxIsbnSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search the library'**
+  String get libxIsbnSearch;
+
+  /// No description provided for @libxIsbnInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'That isn\'t a valid ISBN. Check the number.'**
+  String get libxIsbnInvalid;
+
+  /// No description provided for @libxIsbnNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'No book with ISBN {isbn} in your library'**
+  String libxIsbnNotFound(String isbn);
+
+  /// No description provided for @libxIsbnLookupFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t search the library. Check your connection and try again.'**
+  String get libxIsbnLookupFailed;
+
+  /// No description provided for @libxIsbnChip.
+  ///
+  /// In en, this message translates to:
+  /// **'ISBN {isbn}'**
+  String libxIsbnChip(String isbn);
+
+  /// No description provided for @libxCameraDenied.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera access is off. You can type the ISBN instead.'**
+  String get libxCameraDenied;
+
+  /// No description provided for @libxCameraUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'No camera available. Type the ISBN instead.'**
+  String get libxCameraUnavailable;
+
+  /// No description provided for @libxCameraSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Open settings'**
+  String get libxCameraSettings;
+
+  /// No description provided for @libxUploadTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload a book'**
+  String get libxUploadTitle;
+
+  /// No description provided for @libxUploadLibrary.
+  ///
+  /// In en, this message translates to:
+  /// **'Library'**
+  String get libxUploadLibrary;
+
+  /// No description provided for @libxUploadFolder.
+  ///
+  /// In en, this message translates to:
+  /// **'Folder'**
+  String get libxUploadFolder;
+
+  /// No description provided for @libxUploadChoose.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose file'**
+  String get libxUploadChoose;
+
+  /// No description provided for @libxUploadFormats.
+  ///
+  /// In en, this message translates to:
+  /// **'Accepted formats: {formats}'**
+  String libxUploadFormats(String formats);
+
+  /// No description provided for @libxUploadSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload'**
+  String get libxUploadSend;
+
+  /// No description provided for @libxUploadProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'Uploading… {percent}%'**
+  String libxUploadProgress(int percent);
+
+  /// No description provided for @libxUploadProcessing.
+  ///
+  /// In en, this message translates to:
+  /// **'Adding to the library…'**
+  String get libxUploadProcessing;
+
+  /// No description provided for @libxUploadDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Book uploaded'**
+  String get libxUploadDone;
+
+  /// No description provided for @libxUploadOpenBook.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the book'**
+  String get libxUploadOpenBook;
+
+  /// No description provided for @libxUploadNoPermission.
+  ///
+  /// In en, this message translates to:
+  /// **'Your account can\'t upload to this library.'**
+  String get libxUploadNoPermission;
+
+  /// No description provided for @libxUploadReadOnlyKey.
+  ///
+  /// In en, this message translates to:
+  /// **'This API key is read only.'**
+  String get libxUploadReadOnlyKey;
+
+  /// No description provided for @libxUploadTooLarge.
+  ///
+  /// In en, this message translates to:
+  /// **'The file is larger than the server allows.'**
+  String get libxUploadTooLarge;
+
+  /// No description provided for @libxUploadEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'The file is empty.'**
+  String get libxUploadEmpty;
+
+  /// No description provided for @libxUploadFormat.
+  ///
+  /// In en, this message translates to:
+  /// **'This library doesn\'t accept that format.'**
+  String get libxUploadFormat;
+
+  /// No description provided for @libxUploadContent.
+  ///
+  /// In en, this message translates to:
+  /// **'The file looks damaged or isn\'t what its extension says.'**
+  String get libxUploadContent;
+
+  /// No description provided for @libxUploadDuplicate.
+  ///
+  /// In en, this message translates to:
+  /// **'A file with that name or content is already there.'**
+  String get libxUploadDuplicate;
+
+  /// No description provided for @libxUploadStorageFull.
+  ///
+  /// In en, this message translates to:
+  /// **'The server is out of space.'**
+  String get libxUploadStorageFull;
+
+  /// No description provided for @libxUploadTarget.
+  ///
+  /// In en, this message translates to:
+  /// **'That library or folder can\'t receive files.'**
+  String get libxUploadTarget;
+
+  /// No description provided for @libxUploadUnreadable.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t read the file. Choose it again.'**
+  String get libxUploadUnreadable;
+
+  /// No description provided for @libxUploadNetwork.
+  ///
+  /// In en, this message translates to:
+  /// **'Connection lost. Try again.'**
+  String get libxUploadNetwork;
+
+  /// No description provided for @libxUploadServer.
+  ///
+  /// In en, this message translates to:
+  /// **'The server couldn\'t add the file.'**
+  String get libxUploadServer;
+
+  /// No description provided for @rdxScreenTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Screen'**
+  String get rdxScreenTitle;
+
+  /// No description provided for @rdxOrientation.
+  ///
+  /// In en, this message translates to:
+  /// **'Orientation'**
+  String get rdxOrientation;
+
+  /// No description provided for @rdxOrientationAuto.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto'**
+  String get rdxOrientationAuto;
+
+  /// No description provided for @rdxOrientationPortrait.
+  ///
+  /// In en, this message translates to:
+  /// **'Portrait'**
+  String get rdxOrientationPortrait;
+
+  /// No description provided for @rdxOrientationLandscape.
+  ///
+  /// In en, this message translates to:
+  /// **'Landscape'**
+  String get rdxOrientationLandscape;
+
+  /// No description provided for @rdxBrightness.
+  ///
+  /// In en, this message translates to:
+  /// **'Brightness'**
+  String get rdxBrightness;
+
+  /// No description provided for @rdxBrightnessSystem.
+  ///
+  /// In en, this message translates to:
+  /// **'Use system brightness'**
+  String get rdxBrightnessSystem;
+
+  /// No description provided for @rdxTtsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Read aloud'**
+  String get rdxTtsTitle;
+
+  /// No description provided for @rdxTtsShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Aloud'**
+  String get rdxTtsShort;
+
+  /// No description provided for @rdxTtsPlay.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume reading aloud'**
+  String get rdxTtsPlay;
+
+  /// No description provided for @rdxTtsPause.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause reading aloud'**
+  String get rdxTtsPause;
+
+  /// No description provided for @rdxTtsStop.
+  ///
+  /// In en, this message translates to:
+  /// **'Stop reading aloud'**
+  String get rdxTtsStop;
+
+  /// No description provided for @rdxTtsPrevious.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous sentence'**
+  String get rdxTtsPrevious;
+
+  /// No description provided for @rdxTtsNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next sentence'**
+  String get rdxTtsNext;
+
+  /// No description provided for @rdxTtsSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Voice and speed'**
+  String get rdxTtsSettings;
+
+  /// No description provided for @rdxTtsSpeed.
+  ///
+  /// In en, this message translates to:
+  /// **'Speed'**
+  String get rdxTtsSpeed;
+
+  /// No description provided for @rdxTtsLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get rdxTtsLanguage;
+
+  /// No description provided for @rdxTtsBookLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'{language} (book)'**
+  String rdxTtsBookLanguage(String language);
+
+  /// No description provided for @rdxTtsVoice.
+  ///
+  /// In en, this message translates to:
+  /// **'Voice'**
+  String get rdxTtsVoice;
+
+  /// No description provided for @rdxTtsVoiceDefault.
+  ///
+  /// In en, this message translates to:
+  /// **'Default voice'**
+  String get rdxTtsVoiceDefault;
+
+  /// No description provided for @rdxTtsNoLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Your device has no voice for {language}. Install one or pick another language.'**
+  String rdxTtsNoLanguage(String language);
+
+  /// No description provided for @rdxTtsBookEnd.
+  ///
+  /// In en, this message translates to:
+  /// **'End of the book'**
+  String get rdxTtsBookEnd;
+
+  /// No description provided for @rdxTtsNoText.
+  ///
+  /// In en, this message translates to:
+  /// **'There is no text to read here'**
+  String get rdxTtsNoText;
+
+  /// No description provided for @rdxTtsFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t read aloud. Check your device\'s text-to-speech settings.'**
+  String get rdxTtsFailed;
+
+  /// No description provided for @readerBarAutoScroll.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto-scroll'**
+  String get readerBarAutoScroll;
+
+  /// No description provided for @bookDetailOtherFormat.
+  ///
+  /// In en, this message translates to:
+  /// **'Open as {format}'**
+  String bookDetailOtherFormat(String format);
+
+  /// No description provided for @updateNotesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'What\'s new'**
+  String get updateNotesTitle;
+
+  /// No description provided for @updateCheckFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t check for updates. Try again later.'**
+  String get updateCheckFailed;
 }
 
 class _AppLocalizationsDelegate

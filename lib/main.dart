@@ -48,6 +48,7 @@ import 'services/read_along_files.dart';
 import 'services/read_listen_sync.dart';
 import 'services/window_backdrop.dart';
 import 'widgets/edge_swipe_guard.dart';
+import 'services/reader_display.dart';
 import 'widgets/reader_frame.dart';
 import 'widgets/reduce_motion.dart';
 import 'widgets/tap_spot.dart';
@@ -303,6 +304,9 @@ Future<void> applyAppearanceFromPrefs() async {
 Future<void> applyOrientationLock() async {
   if (AppPlatform.lacksPhonePlugins) return;
   final lock = await PlayerSettings.getLockPortrait();
+  // An open reader turned its own way keeps it, resumes included.
+  final reader = ReaderDisplay.instance.orientationOverride;
+  if (reader != null) return SystemChrome.setPreferredOrientations(reader);
   await SystemChrome.setPreferredOrientations(lock
       ? const [DeviceOrientation.portraitUp, DeviceOrientation.portraitDown]
       : const [
@@ -634,7 +638,7 @@ class AbsorbApp extends StatelessWidget {
             return MaterialApp(
               navigatorKey: rootNavigatorKey,
               navigatorObservers: [if (AppPlatform.isWeb) WebAddress.pages],
-              title: 'Absorb',
+              title: 'Karbook',
               debugShowCheckedModeBanner: false,
               scrollBehavior:
                   AppPlatform.lacksPhonePlugins ? const _AppScrollBehavior() : null,

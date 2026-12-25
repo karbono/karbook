@@ -607,6 +607,30 @@ let flutterEngine = FlutterEngine(name: "SharedEngine", project: nil, allowHeadl
       }
     }
 
+    // The readers' brightness. iOS only has the screen's, so what it was is
+    // kept and put back when Dart sends no value.
+    let brightnessChannel = FlutterMethodChannel(name: "com.absorb.reader_brightness",
+                                                 binaryMessenger: messenger)
+    var systemBrightness: CGFloat?
+    brightnessChannel.setMethodCallHandler { (call, result) in
+      switch call.method {
+      case "set":
+        let args = call.arguments as? [String: Any]
+        if let value = args?["value"] as? Double {
+          if systemBrightness == nil { systemBrightness = UIScreen.main.brightness }
+          UIScreen.main.brightness = CGFloat(min(max(value, 0.05), 1.0))
+        } else if let before = systemBrightness {
+          UIScreen.main.brightness = before
+          systemBrightness = nil
+        }
+        result(true)
+      case "get":
+        result(Double(UIScreen.main.brightness))
+      default:
+        result(FlutterMethodNotImplemented)
+      }
+    }
+
     let storageChannel = FlutterMethodChannel(name: "com.absorb.storage",
                                               binaryMessenger: messenger)
     storageChannel.setMethodCallHandler { (call, result) in

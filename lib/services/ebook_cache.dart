@@ -5,6 +5,7 @@ import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import '../utils/memory_files.dart';
 import 'api_service.dart';
+import 'comic_offline.dart';
 import 'read_along_files.dart';
 
 /// File extension (with leading dot) for an ABS ebookFile, or '' if unknown.
@@ -21,11 +22,11 @@ String ebookExtFromFile(Map<String, dynamic> ebookFile) {
 }
 
 /// Formats the in-app readers can open. EPUB uses the full reader, PDF the
-/// dedicated viewer, foliate-js covers MOBI/AZW3, and comics get the comic
+/// dedicated viewer, foliate-js covers MOBI/AZW/AZW3/FB2, and comics get the comic
 /// reader. A CBZ opens on the phone; CBR (RAR) and CB7 (7-Zip) need a server
 /// that hands out the pages (BookOrbit), so on their own they stay
 /// download-only.
-const foliateEbookFormats = {'mobi', 'azw3'};
+const foliateEbookFormats = {'mobi', 'azw', 'azw3', 'fb2'};
 const comicEbookFormats = {'cbz', 'cbr', 'cb7'};
 const readableEbookFormats = {'epub', 'pdf', 'cbz', ...foliateEbookFormats};
 const allEbookFormats = {...readableEbookFormats, 'cbr', 'cb7'};
@@ -103,14 +104,67 @@ Future<void> hydrateEbookCacheDir() => _ebookCacheDir();
 int cachedEbookBytesSync(String itemId) {
   final dir = _ebookCacheDirHandle;
   if (dir == null || !dir.existsSync()) return 0;
+  final pages = comicPagesBytes(_comicDir(dir, itemId));
   try {
     for (final f in dir.listSync()) {
       if (f is File && f.uri.pathSegments.last.startsWith('$itemId.')) {
-        return f.lengthSync();
+        return f.lengthSync() + pages;
       }
     }
   } catch (_) {}
-  return 0;
+  return pages;
+}
+
+// A folder, so the lists of cached ebook files never take it for a book.
+Directory _comicDir(Directory cache, String itemId) => Directory('${cache.path}/$itemId.pages');
+
+/// Where the pages of a comic the server unpacks are kept for offline.
+Future<Directory> comicPagesDir(String itemId) async => _comicDir(await _ebookCacheDir(), itemId);
+
+final Map<String, ({Object token, Future<void> done})> _comicFetches = {};
+
+/// Keeps a CBR or CB7 readable without the server: the phone can't open the
+/// archive, so the pages the server hands out are saved beside it. Does
+/// nothing for other formats and servers, or when they are already here.
+Future<void> keepComicPagesOffline(ApiService api, String itemId, Map<String, dynamic> ebookFile) {
+  final ext = ebookExtFromFile(ebookFile);
+  final fileId = ebookFile['ino'] as String?;
+  if (kIsWeb || (ext != '.cbr' && ext != '.cb7') || fileId == null || !api.isBookOrbit) return Future.value();
+  final running = _comicFetches[itemId];
+  if (running != null) return running.done;
+  final token = Object();
+  bool cancelled() => !identical(_comicFetches[itemId]?.token, token);
+  Future<void> run() async {
+    // Let the entry below be in place before [cancelled] looks for it.
+    await null;
+    final dir = await comicPagesDir(itemId);
+    final version = ebookFileVersion(ebookFile);
+    final have = readComicPages(dir, fileId);
+    if (have != null && (version == null || have.version == version)) return;
+    final count = await api.comicPageCount(fileId);
+    if (count == null || count <= 0) throw Exception('The server gave no comic pages');
+    final client = http.Client();
+    try {
+      await writeComicPages(dir, fileId: fileId, version: version, count: count, cancelled: cancelled, page: (i) async {
+        final r = await client
+            .get(Uri.parse(api.comicPageUrl(fileId, i)!), headers: api.mediaHeaders)
+            .timeout(const Duration(seconds: 60));
+        if (r.statusCode != 200 || (r.headers['content-type'] ?? '').contains('text/html')) {
+          throw Exception('Failed to download comic page $i (${r.statusCode})');
+        }
+        return r.bodyBytes;
+      });
+    } finally {
+      client.close();
+    }
+    debugPrint('[EbookCache] comic pages kept for offline item=$itemId count=$count');
+  }
+
+  final done = run().whenComplete(() {
+    if (!cancelled()) _comicFetches.remove(itemId);
+  });
+  _comicFetches[itemId] = (token: token, done: done);
+  return done;
 }
 
 /// Synthesizes an ebookFile map from a cached file on disk, so a downloaded
@@ -403,6 +457,11 @@ Future<File> _downloadEbook(
 
 /// Removes any cached ebook for [itemId] (used when a download is removed).
 Future<void> deleteCachedEbook(String itemId) async {
+  _comicFetches.remove(itemId);
+  try {
+    final pages = await comicPagesDir(itemId);
+    if (pages.existsSync()) await pages.delete(recursive: true);
+  } catch (_) {}
   try {
     final dir = await _ebookCacheDir();
     if (!dir.existsSync()) return;

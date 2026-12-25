@@ -20,7 +20,7 @@ String appIconName(AppLocalizations l, String id) => switch (id) {
       'orange' => l.appIconOrange,
       'yellow' => l.appIconYellow,
       'green' => l.appIconGreen,
-      _ => _isDevBuild ? l.appIconAurora : l.appIconClassic,
+      _ => 'Karbook',
     };
 
 /// An app icon color drawn from the same numbers as the real icon files.
@@ -33,7 +33,10 @@ class AppIconPreview extends StatelessWidget {
   @override
   Widget build(BuildContext context) => SizedBox.square(
         dimension: size,
-        child: CustomPaint(painter: _AppIconPainter(option)),
+        // "classic" es el icono propio de este fork, no las barras pintadas.
+        child: option.id == 'classic'
+            ? Image.asset('assets/icon/absorb_k.png')
+            : CustomPaint(painter: _AppIconPainter(option)),
       );
 }
 

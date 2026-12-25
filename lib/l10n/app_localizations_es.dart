@@ -9,7 +9,7 @@ class AppLocalizationsEs extends AppLocalizations {
   AppLocalizationsEs([String locale = 'es']) : super(locale);
 
   @override
-  String get appTitle => 'A B O R B';
+  String get appTitle => 'K A R B O O K';
 
   @override
   String get online => 'En línea';
@@ -24,18 +24,18 @@ class AppLocalizationsEs extends AppLocalizations {
   String get retry => 'Reintentar';
 
   @override
-  String get listsNone => 'No hay colecciones o playlists';
+  String get listsNone => 'No hay colecciones ni listas de reproducción';
 
   @override
   String get listsNoneHint =>
-      'Las colecciones y playlists se hacen en tu servidor Audiobookshelf, y aparecen aquí.';
+      'Las colecciones y listas de reproducción se crean en tu servidor Audiobookshelf y aparecen aquí.';
 
   @override
   String get listsLoadFailed => 'No se han podido cargar tus listas';
 
   @override
   String get listsLoadFailedHint =>
-      'Absorb no ha podido llegar al servidor para cargar colecciones y listas de reproducción.';
+      'Karbook no ha podido llegar al servidor para cargar colecciones y listas de reproducción.';
 
   @override
   String get listsNoneBookOrbit =>
@@ -43,11 +43,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get listsNoneHintBookOrbit =>
-      'Las colecciones y alcances inteligentes se hacen en tu servidor BookOrbit, y aparecen aquí.';
+      'Las colecciones y alcances inteligentes se crean en tu servidor BookOrbit y aparecen aquí.';
 
   @override
   String get listsLoadFailedHintBookOrbit =>
-      'Absorb no ha podido acceder a tu servidor para obtener las colecciones y Alcances inteligentes.';
+      'Karbook no ha podido acceder a tu servidor para obtener las colecciones y alcances inteligentes.';
 
   @override
   String get cancel => 'Cancelar';
@@ -62,7 +62,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get save => 'Guardar';
 
   @override
-  String get done => 'Completado';
+  String get done => 'Hecho';
 
   @override
   String get edit => 'Editar';
@@ -89,7 +89,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get later => 'Después';
 
   @override
-  String get whatsNewTitle => 'Absorb fue actualizado';
+  String get whatsNewTitle => 'Karbook se ha actualizado';
 
   @override
   String whatsNewContent(String version) {
@@ -100,7 +100,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get whatsNewButton => 'Ver novedades';
 
   @override
-  String get whatsNewKeepShowing => 'Mostrar esto luego de cada actualización';
+  String get whatsNewKeepShowing =>
+      'Mostrar esto después de cada actualización';
 
   @override
   String get whatsNewKeepShowingHint => 'Puedes volver a activarlo en Ajustes';
@@ -121,7 +122,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get betaLoggingContent =>
-      'Ya que estás utilizando una versión beta, Absob ahora escribe registros para rastrear problemas. Estos se mantienen en tu dispositivo a no ser que los compartas.\n\nPuedes compartirlos o desactivarlos en Ajustes, en la sección de Problemas & Soporte. Si los desactivas, las betas próximas los mantienen desactivados.';
+      'Como esta es una versión beta, Karbook ahora guarda registros para ayudar a localizar problemas. Se quedan en este dispositivo a no ser que los compartas.\n\nPuedes enviarlos o desactivarlos en Ajustes, en Problemas y soporte. Si los desactivas, las próximas betas los mantendrán desactivados.';
 
   @override
   String get preview => 'Vista previa';
@@ -145,7 +146,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get noThanks => 'No, gracias';
 
   @override
-  String get stay => 'Permanecer';
+  String get stay => 'Quedarse';
 
   @override
   String get homeTitle => 'Inicio';
@@ -157,10 +158,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get continueReading => 'Seguir leyendo';
 
   @override
-  String get continueSeries => 'Continuar Serie';
+  String get continueSeries => 'Continuar serie';
 
   @override
-  String get recentlyAdded => 'Agregado recientemente';
+  String get recentlyAdded => 'Añadido recientemente';
 
   @override
   String get listenAgain => 'Volver a escuchar';
@@ -169,7 +170,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get discover => 'Descubrir';
 
   @override
-  String get newEpisodes => 'Nuevos Episodios';
+  String get newEpisodes => 'Nuevos episodios';
 
   @override
   String get downloads => 'Descargas';
@@ -182,7 +183,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get downloadBooksWhileOnline =>
-      'Descargar libros mientras estás conectado para escuchar sin conexión';
+      'Descarga libros con conexión para escucharlos sin ella';
 
   @override
   String get customizeHome => 'Personalizar inicio';
@@ -192,7 +193,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Arrastra para reordenar, toca el ojo para mostrar/ocultar';
 
   @override
-  String get loginTagline => 'Empezar a absorber';
+  String get loginTagline => 'Empieza a escuchar';
 
   @override
   String get loginConnectToServer => 'Conectar a tu servidor';
@@ -205,7 +206,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get loginServerHelper =>
-      'IP con un puerto funciona también (por ejemplo, 192.168.1.5:13378)';
+      'También sirve IP:puerto (p. ej., 192.168.1.5:13378)';
 
   @override
   String get loginCouldNotReachServer => 'No se pudo acceder al servidor';
@@ -214,20 +215,20 @@ class AppLocalizationsEs extends AppLocalizations {
   String get loginAdvanced => 'Avanzado';
 
   @override
-  String get loginCustomHttpHeaders => 'Encabezados HTTP personalizados';
+  String get loginCustomHttpHeaders => 'Cabeceras HTTP personalizadas';
 
   @override
   String get loginCustomHeadersDescription =>
-      'Para túneles de Cloudflare o proxies inversos que requieren encabezados extra. Agrega encabezados antes de ingresar la URL de su servidor.';
+      'Para túneles de Cloudflare o proxies inversos que requieren cabeceras adicionales. Añádelas antes de introducir la URL de tu servidor.';
 
   @override
-  String get loginHeaderName => 'Nombre del encabezado';
+  String get loginHeaderName => 'Nombre de la cabecera';
 
   @override
   String get loginHeaderValue => 'Valor';
 
   @override
-  String get loginAddHeader => 'Agregar Encabezado';
+  String get loginAddHeader => 'Añadir cabecera';
 
   @override
   String get loginSelfSignedCertificates => 'Certificados autofirmados';
@@ -237,17 +238,17 @@ class AppLocalizationsEs extends AppLocalizations {
       'Confiar en todos los certificados (para configuraciones CA autofirmadas o personalizadas)';
 
   @override
-  String get loginApiKey => 'Llave API';
+  String get loginApiKey => 'Clave API';
 
   @override
   String get loginApiKeyDescription =>
-      'Utilice una clave API generada por el administrador en lugar de nombre de usuario/contraseña. Útil cuando la actualización de token falla para su cuenta.';
+      'Usa una clave API generada por el administrador en lugar de usuario y contraseña. Útil si falla la renovación del token de tu cuenta.';
 
   @override
   String get loginWaitingForSso => 'Esperando al SSO...';
 
   @override
-  String get loginRedirectUri => 'URI de redireccionado: absorb://oauth';
+  String get loginRedirectUri => 'URI de redirección: absorb://oauth';
 
   @override
   String get loginOrSignInManually => 'o inicia sesión manualmente';
@@ -256,14 +257,13 @@ class AppLocalizationsEs extends AppLocalizations {
   String get loginUsername => 'Nombre de usuario';
 
   @override
-  String get loginUsernameRequired =>
-      'Por favor introduce tu nombre de usuario';
+  String get loginUsernameRequired => 'Introduce tu nombre de usuario';
 
   @override
   String get loginPassword => 'Contraseña';
 
   @override
-  String get loginSignIn => 'Iniciar Sesión';
+  String get loginSignIn => 'Iniciar sesión';
 
   @override
   String loginSignInAs(String username) {
@@ -283,7 +283,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String adminSetupFileDescription(String username) {
-    return 'Crea un enlace privado de inicio de sesión para $username que solo funciona en la aplicación Absorb.';
+    return 'Crea un enlace privado de inicio de sesión para $username que solo funciona en la aplicación Karbook.';
   }
 
   @override
@@ -328,7 +328,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String setupLinkPrivateWarning(String username) {
-    return 'Cualquiera que tenga este enlace puede iniciar sesión como $username. Tratarlo como una contraseña.';
+    return 'Cualquiera que tenga este enlace puede iniciar sesión como $username. Trátalo como una contraseña.';
   }
 
   @override
@@ -338,7 +338,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get setupLinkCopy => 'Copiar enlace';
 
   @override
-  String get setupLinkCopied => 'Link de inicio de sesión copiado';
+  String get setupLinkCopied => 'Enlace de inicio de sesión copiado';
 
   @override
   String get setupLinkSaveFile => 'Guardar archivo de configuración';
@@ -349,184 +349,188 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String setupLinkShareSubject(String username) {
-    return 'Absorb sign-in for $username';
+    return 'Acceso a Karbook para $username';
   }
 
   @override
-  String get setupLinkConfirmTitle => 'Sign in with this link?';
+  String get setupLinkConfirmTitle => '¿Iniciar sesión con este enlace?';
 
   @override
   String setupLinkConfirmBody(String server, String username) {
-    return 'Sign in to $server as $username? Only continue if you trust who sent this link.';
+    return '¿Iniciar sesión en $server como $username? Continúa solo si confías en quien te ha enviado el enlace.';
   }
 
   @override
-  String get setupLinkInvalid => 'This sign-in link is invalid or incomplete';
+  String get setupLinkInvalid =>
+      'Este enlace de inicio de sesión no es válido o está incompleto';
 
   @override
-  String get setupLinkSigningIn => 'Checking sign-in link...';
+  String get setupLinkSigningIn => 'Comprobando el enlace...';
 
   @override
   String get loginPlayDownloads => 'Reproducir tus descargas';
 
   @override
   String signedOutDownloadsNote(String username) {
-    return 'You\'re signed out. Anything you listen to here syncs to $username when you sign back in.';
+    return 'Has cerrado sesión. Lo que escuches aquí se sincronizará con $username cuando vuelvas a iniciar sesión.';
   }
 
   @override
-  String get loginPasteLink => 'Pegar el enlace de entrada';
+  String get loginPasteLink => 'Pegar enlace de inicio de sesión';
 
   @override
   String get loginPasteLinkHelp =>
-      'Paste the complete sign-in link you received. Treat it like a password.';
+      'Pega el enlace de inicio de sesión completo que has recibido. Trátalo como una contraseña.';
 
   @override
-  String get loginFailed => 'Entrada errónea';
+  String get loginFailed => 'Error al iniciar sesión';
 
   @override
-  String get loginSsoFailed => 'SSO login failed or was cancelled';
+  String get loginSsoFailed =>
+      'El inicio de sesión SSO ha fallado o se ha cancelado';
 
   @override
   String get loginSsoAuthFailed =>
-      'SSO authentication failed. Please try again.';
+      'La autenticación SSO ha fallado. Inténtalo de nuevo.';
 
   @override
   String get loginRestoreFromBackup => 'Importar';
 
   @override
-  String get loginInvalidBackupFile => 'Invalid backup file';
+  String get loginInvalidBackupFile =>
+      'Archivo de copia de seguridad no válido';
 
   @override
-  String get loginRestoreBackupTitle => 'Restore backup?';
+  String get loginRestoreBackupTitle => '¿Restaurar copia de seguridad?';
 
   @override
   String loginRestoreBackupWithAccounts(int count) {
-    return 'This will restore all settings and $count saved account(s). You\'ll be signed in automatically.';
+    return 'Se restaurarán todos los ajustes y $count cuenta(s) guardada(s). Se iniciará sesión automáticamente.';
   }
 
   @override
   String get loginRestoreBackupNoAccounts =>
-      'This will restore all settings. No accounts were included in this backup.';
+      'Se restaurarán todos los ajustes. Esta copia no incluye cuentas.';
 
   @override
-  String get loginRestore => 'Restore';
+  String get loginRestore => 'Restaurar';
 
   @override
   String loginRestoredAndSignedIn(String username) {
-    return 'Restored settings and signed in as $username';
+    return 'Ajustes restaurados y sesión iniciada como $username';
   }
 
   @override
   String get loginSessionExpired =>
-      'Settings restored. Session expired - sign in to continue.';
+      'Ajustes restaurados. La sesión ha caducado: inicia sesión para continuar.';
 
   @override
-  String get loginSettingsRestored => 'Settings restored';
+  String get loginSettingsRestored => 'Ajustes restaurados';
 
   @override
   String loginRestoreFailed(String error) {
-    return 'Restore failed: $error';
+    return 'Error al restaurar: $error';
   }
 
   @override
-  String get loginSavedAccounts => 'saved accounts';
+  String get loginSavedAccounts => 'cuentas guardadas';
 
   @override
-  String get libraryTitle => 'Library';
+  String get libraryTitle => 'Biblioteca';
 
   @override
   String get librarySearchBooksHint =>
-      'Search books, series, authors, narrators...';
+      'Buscar libros, series, autores, narradores...';
 
   @override
-  String get librarySearchShowsHint => 'Search shows and episodes...';
+  String get librarySearchShowsHint => 'Buscar programas y episodios...';
 
   @override
-  String get libraryTabLibrary => 'Library';
+  String get libraryTabLibrary => 'Biblioteca';
 
   @override
   String get libraryTabSeries => 'Series';
 
   @override
-  String get libraryTabAuthors => 'Authors';
+  String get libraryTabAuthors => 'Autores';
 
   @override
-  String get libraryTabNarrators => 'Narrators';
+  String get libraryTabNarrators => 'Narradores';
 
   @override
-  String get libraryNoBooks => 'No books found';
+  String get libraryNoBooks => 'No se han encontrado libros';
 
   @override
-  String get libraryNoUnfinishedBooks => 'No unfinished books';
+  String get libraryNoUnfinishedBooks => 'No hay libros sin terminar';
 
   @override
-  String get libraryNoBooksInProgress => 'No books in progress';
+  String get libraryNoBooksInProgress => 'No hay libros en curso';
 
   @override
-  String get libraryNoFinishedBooks => 'No finished books';
+  String get libraryNoFinishedBooks => 'No hay libros terminados';
 
   @override
-  String get libraryAllBooksStarted => 'All books have been started';
+  String get libraryAllBooksStarted => 'Has empezado todos los libros';
 
   @override
-  String get libraryNoDownloadedBooks => 'No downloaded books';
+  String get libraryNoDownloadedBooks => 'No hay libros descargados';
 
   @override
-  String get libraryNoSeriesFound => 'No series found';
+  String get libraryNoSeriesFound => 'No se han encontrado series';
 
   @override
-  String get libraryNoBooksWithEbooks => 'No books with eBooks';
+  String get libraryNoBooksWithEbooks => 'No hay libros con eBooks';
 
   @override
   String get libraryNoBooksMissingMetadata =>
-      'No books are missing this metadata';
+      'A ningún libro le faltan estos metadatos';
 
   @override
-  String get libraryNoItemsMatchingFilter => 'No items match this filter';
+  String get libraryNoItemsMatchingFilter =>
+      'Ningún elemento coincide con este filtro';
 
   @override
   String libraryNoBooksInGenre(String genre) {
-    return 'No books in \"$genre\"';
+    return 'No hay libros en \"$genre\"';
   }
 
   @override
   String libraryNoBooksWithTag(String tag) {
-    return 'No books tagged \"$tag\"';
+    return 'No hay libros con la etiqueta \"$tag\"';
   }
 
   @override
-  String get libraryClearFilter => 'Clear filter';
+  String get libraryClearFilter => 'Borrar filtro';
 
   @override
-  String get libraryNoAuthorsFound => 'No authors found';
+  String get libraryNoAuthorsFound => 'No se han encontrado autores';
 
   @override
-  String get libraryNoNarratorsFound => 'No narrators found';
+  String get libraryNoNarratorsFound => 'No se han encontrado narradores';
 
   @override
-  String get libraryNoResults => 'No results found';
+  String get libraryNoResults => 'No hay resultados';
 
   @override
-  String get librarySearchBooks => 'Books';
+  String get librarySearchBooks => 'Libros';
 
   @override
-  String get librarySearchShows => 'Shows';
+  String get librarySearchShows => 'Programas';
 
   @override
-  String get librarySearchEpisodes => 'Episodes';
+  String get librarySearchEpisodes => 'Episodios';
 
   @override
   String get librarySearchSeries => 'Series';
 
   @override
-  String get librarySearchAuthors => 'Authors';
+  String get librarySearchAuthors => 'Autores';
 
   @override
-  String get librarySearchTags => 'Tags';
+  String get librarySearchTags => 'Etiquetas';
 
   @override
-  String get librarySearchGenres => 'Genres';
+  String get librarySearchGenres => 'Géneros';
 
   @override
   String librarySeriesCount(int count) {
@@ -549,16 +553,16 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get sort => 'Ordenar por';
+  String get sort => 'Ordenar';
 
   @override
   String get filter => 'Filtro';
 
   @override
-  String get libraryViewGrid => 'Grid';
+  String get libraryViewGrid => 'Cuadrícula';
 
   @override
-  String get libraryViewList => 'List';
+  String get libraryViewList => 'Lista';
 
   @override
   String get filterActive => 'Filtro ●';
@@ -570,19 +574,19 @@ class AppLocalizationsEs extends AppLocalizations {
   String get title => 'Título';
 
   @override
-  String get author => 'Escrito por';
+  String get author => 'Autor';
 
   @override
-  String get dateAdded => 'Fecha en que se agregó';
+  String get dateAdded => 'Fecha en que se añadió';
 
   @override
-  String get numberOfBooks => 'Cantidad de libros';
+  String get numberOfBooks => 'Número de libros';
 
   @override
   String get sortTotalDuration => 'Duración total';
 
   @override
-  String get sortLastBookAdded => 'Último libro agregado';
+  String get sortLastBookAdded => 'Último libro añadido';
 
   @override
   String get sortLastBookUpdated => 'Último libro actualizado';
@@ -600,13 +604,13 @@ class AppLocalizationsEs extends AppLocalizations {
   String get collapseSeries => 'Contraer serie';
 
   @override
-  String get notFinished => 'Incompleto';
+  String get notFinished => 'Sin terminar';
 
   @override
   String get inProgress => 'En curso';
 
   @override
-  String get filterFinished => 'Completado';
+  String get filterFinished => 'Terminado';
 
   @override
   String get notStarted => 'Sin empezar';
@@ -642,7 +646,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get singleTrack => 'Pista única';
 
   @override
-  String get multipleTracks => 'Múltiples pistas';
+  String get multipleTracks => 'Varias pistas';
 
   @override
   String get abridged => 'Abreviado';
@@ -666,7 +670,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get tag => 'Etiqueta';
 
   @override
-  String get clearFilter => 'Borrar filtros';
+  String get clearFilter => 'Borrar filtro';
 
   @override
   String get noGenresFound => 'No se encontraron géneros';
@@ -690,327 +694,328 @@ class AppLocalizationsEs extends AppLocalizations {
   String get fileCreated => 'Archivo creado';
 
   @override
-  String get lastModified => 'Última Modificación';
+  String get lastModified => 'Última modificación';
 
   @override
   String get authorFirstLast => 'Autor (Nombre y apellido)';
 
   @override
-  String get authorLastFirst => 'Author (Last, First)';
+  String get authorLastFirst => 'Autor (Apellido, Nombre)';
 
   @override
-  String get progressSort => 'Progress';
+  String get progressSort => 'Progreso';
 
   @override
-  String get dateStarted => 'Date Started';
+  String get dateStarted => 'Fecha de inicio';
 
   @override
-  String get dateFinished => 'Date Finished';
+  String get dateFinished => 'Fecha de finalización';
 
   @override
-  String get episodeCount => 'Episode Count';
+  String get episodeCount => 'Número de episodios';
 
   @override
-  String get sequence => 'Series Sequence';
+  String get sequence => 'Orden en la serie';
 
   @override
-  String get absorbingTitle => 'Absorbing';
+  String get absorbingTitle => 'En curso';
 
   @override
-  String get absorbingStop => 'Stop';
+  String get absorbingStop => 'Detener';
 
   @override
-  String get absorbingManageQueue => 'Manage Queue';
+  String get absorbingManageQueue => 'Gestionar cola';
 
   @override
-  String get absorbingPanelPin => 'Keep open beside the player';
+  String get absorbingPanelPin => 'Mantener abierto junto al reproductor';
 
   @override
-  String get absorbingPanelUnpin => 'Float over the player';
+  String get absorbingPanelUnpin => 'Flotar sobre el reproductor';
 
   @override
-  String get miniPlayer => 'Mini player';
+  String get miniPlayer => 'Minirreproductor';
 
   @override
-  String get fullScreenWindow => 'Full screen';
+  String get fullScreenWindow => 'Pantalla completa';
 
   @override
-  String get fullScreenLeave => 'Leave full screen';
+  String get fullScreenLeave => 'Salir de pantalla completa';
 
   @override
-  String get miniPlayerBack => 'Back to Absorb';
+  String get miniPlayerBack => 'Volver a Karbook';
 
   @override
   String get desktopAbsorbingQueueHint =>
-      'Use Add to Absorbing on a book or episode to put it here. Items play in this order.';
+      'Usa Añadir a En curso en un libro o episodio para ponerlo aquí. Se reproducen en este orden.';
 
   @override
-  String get desktopUnknownAuthor => 'Unknown author';
+  String get desktopUnknownAuthor => 'Autor desconocido';
 
   @override
-  String get desktopMute => 'Mute';
+  String get desktopMute => 'Silenciar';
 
   @override
-  String get desktopUnmute => 'Unmute';
+  String get desktopUnmute => 'Activar sonido';
 
   @override
   String desktopVolumePercent(int percent) {
-    return 'Volume $percent percent';
+    return 'Volumen $percent por ciento';
   }
 
   @override
-  String get desktopReplaceCovers => 'Replace covers';
+  String get desktopReplaceCovers => 'Reemplazar portadas';
 
   @override
-  String get desktopReplaceDetails => 'Replace details';
+  String get desktopReplaceDetails => 'Reemplazar detalles';
 
   @override
-  String get workspaceAccount => 'Account';
+  String get workspaceAccount => 'Cuenta';
 
   @override
-  String get workspaceDeselect => 'Deselect';
+  String get workspaceDeselect => 'Deseleccionar';
 
   @override
-  String get workspaceSmallerCovers => 'Smaller covers';
+  String get workspaceSmallerCovers => 'Portadas más pequeñas';
 
   @override
-  String get workspaceBiggerCovers => 'Bigger covers';
+  String get workspaceBiggerCovers => 'Portadas más grandes';
 
   @override
-  String get workspaceKeepSidebarOpen => 'Keep sidebar expanded';
+  String get workspaceKeepSidebarOpen => 'Mantener barra lateral desplegada';
 
   @override
-  String get workspaceUnpinSidebar => 'Unpin sidebar';
+  String get workspaceUnpinSidebar => 'Desfijar barra lateral';
 
   @override
-  String get workspaceSmartScope => 'Smart Scope';
+  String get workspaceSmartScope => 'Alcance inteligente';
 
   @override
-  String get absorbingDone => 'Done';
+  String get absorbingDone => 'Hecho';
 
   @override
-  String get absorbingNoDownloadedEpisodes => 'No downloaded episodes';
+  String get absorbingNoDownloadedEpisodes => 'No hay episodios descargados';
 
   @override
-  String get absorbingNoDownloadedBooks => 'No downloaded books';
+  String get absorbingNoDownloadedBooks => 'No hay libros descargados';
 
   @override
-  String get absorbingNothingPlayingYet => 'Nothing playing yet';
+  String get absorbingNothingPlayingYet => 'Aún no suena nada';
 
   @override
-  String get absorbingNothingAbsorbingYet => 'Nothing absorbing yet';
+  String get absorbingNothingAbsorbingYet => 'Aún no hay nada en curso';
 
   @override
   String get absorbingDownloadEpisodesToListen =>
-      'Download episodes to listen offline';
+      'Descarga episodios para escucharlos sin conexión';
 
   @override
   String get absorbingDownloadBooksToListen =>
-      'Download books to listen offline';
+      'Descarga libros para escucharlos sin conexión';
 
   @override
   String get absorbingStartEpisodeFromShows =>
-      'Start an episode from the Shows tab';
+      'Empieza un episodio desde la pestaña Programas';
 
   @override
   String get absorbingStartBookFromLibrary =>
-      'Start a book from the Library tab';
+      'Empieza un libro desde la pestaña Biblioteca';
 
   @override
-  String get carModeTitle => 'Car Mode';
+  String get carModeTitle => 'Modo coche';
 
   @override
-  String get carModeNoBookLoaded => 'No book loaded';
+  String get carModeNoBookLoaded => 'Ningún libro cargado';
 
   @override
-  String get carModeBookLabel => 'Book';
+  String get carModeBookLabel => 'Libro';
 
   @override
-  String get carModeChapterLabel => 'Chapter';
+  String get carModeChapterLabel => 'Capítulo';
 
   @override
-  String get carModeBookmarkDefault => 'Bookmark';
+  String get carModeBookmarkDefault => 'Marcador';
 
   @override
-  String get carModeBookmarkAdded => 'Bookmark added';
+  String get carModeBookmarkAdded => 'Marcador añadido';
 
   @override
-  String get downloadsTitle => 'Downloads';
+  String get downloadsTitle => 'Descargas';
 
   @override
-  String get downloadsCancelSelection => 'Cancel selection';
+  String get downloadsCancelSelection => 'Cancelar selección';
 
   @override
-  String get downloadsSelect => 'Select';
+  String get downloadsSelect => 'Seleccionar';
 
   @override
-  String get downloadsNoDownloads => 'No downloads';
+  String get downloadsNoDownloads => 'No hay descargas';
 
   @override
-  String get downloadsDownloading => 'Downloading';
+  String get downloadsDownloading => 'Descargando';
 
   @override
-  String get downloadsQueued => 'Queued';
+  String get downloadsQueued => 'En cola';
 
   @override
-  String get downloadsCompleted => 'Completed';
+  String get downloadsCompleted => 'Completadas';
 
   @override
   String get downloadsEbooks => 'Ebooks';
 
   @override
-  String get downloadsWaiting => 'Waiting...';
+  String get downloadsWaiting => 'Esperando...';
 
   @override
-  String get downloadsCancel => 'Cancel';
+  String get downloadsCancel => 'Cancelar';
 
   @override
-  String get downloadsDelete => 'Delete';
+  String get downloadsDelete => 'Borrar';
 
   @override
   String downloadsDeleteCount(int count) {
-    return 'Delete $count download(s)?';
+    return '¿Borrar $count descarga(s)?';
   }
 
   @override
-  String get downloadsFreeUpSpace => 'Free up space';
+  String get downloadsFreeUpSpace => 'Liberar espacio';
 
   @override
-  String get downloadsPickFinished => 'Finished';
+  String get downloadsPickFinished => 'Terminados';
 
   @override
-  String get downloadsPickUnopened => 'Not opened in a month';
+  String get downloadsPickUnopened => 'Sin abrir en un mes';
 
   @override
-  String get downloadsPickLarge => 'Over 500 MB';
+  String get downloadsPickLarge => 'Más de 500 MB';
 
   @override
   String get downloadsDeleteContent =>
-      'Downloaded files will be removed from this device.';
+      'Los archivos descargados se eliminarán de este dispositivo.';
 
   @override
   String downloadsDeletedCount(int count) {
-    return 'Deleted $count download(s)';
+    return '$count descarga(s) borrada(s)';
   }
 
   @override
-  String get downloadsRemoveTitle => 'Remove download?';
+  String get downloadsRemoveTitle => '¿Eliminar descarga?';
 
   @override
   String downloadsRemoveContent(String title) {
-    return 'Delete \"$title\" from this device?';
+    return '¿Borrar \"$title\" de este dispositivo?';
   }
 
   @override
   String downloadsRemovedTitle(String title) {
-    return '\"$title\" removed';
+    return '\"$title\" eliminado';
   }
 
   @override
   String downloadFailedMissingFile(String title) {
-    return 'Couldn\'t download \"$title\" - one of its files isn\'t on the server. A library scan may fix it.';
+    return 'No se ha podido descargar \"$title\": falta uno de sus archivos en el servidor. Escanear la biblioteca puede solucionarlo.';
   }
 
   @override
   String downloadFailedNoSpace(String title) {
-    return 'Couldn\'t download \"$title\" - not enough storage space';
+    return 'No se ha podido descargar \"$title\": no hay espacio suficiente';
   }
 
   @override
   String downloadFailedPermission(String title) {
-    return 'Couldn\'t download \"$title\" - check the download location in Settings';
+    return 'No se ha podido descargar \"$title\": revisa la ubicación de descarga en Ajustes';
   }
 
   @override
   String downloadFailedGeneric(String title) {
-    return 'Couldn\'t download \"$title\"';
+    return 'No se ha podido descargar \"$title\"';
   }
 
   @override
   String downloadsSelectedCount(int count) {
-    return '$count selected';
+    return '$count seleccionado(s)';
   }
 
   @override
-  String get bookmarksTitle => 'All Bookmarks';
+  String get bookmarksTitle => 'Todos los marcadores';
 
   @override
-  String get bookmarksTabBookmarks => 'Bookmarks';
+  String get bookmarksTabBookmarks => 'Marcadores';
 
   @override
-  String get bookmarksTabHighlights => 'Highlights';
+  String get bookmarksTabHighlights => 'Subrayados';
 
   @override
   String get highlightOpenInBook => 'Abrir en el libro';
 
   @override
-  String get bookmarksTabWords => 'Words';
+  String get bookmarksTabWords => 'Palabras';
 
   @override
-  String get wordsEmpty => 'Words you look up while reading are kept here.';
+  String get wordsEmpty =>
+      'Las palabras que consultes al leer se guardan aquí.';
 
   @override
   String wordsReviewDue(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Review $count words',
-      one: 'Review 1 word',
+      other: 'Repasar $count palabras',
+      one: 'Repasar 1 palabra',
     );
     return '$_temp0';
   }
 
   @override
-  String get wordsReviewTitle => 'Review words';
+  String get wordsReviewTitle => 'Repasar palabras';
 
   @override
   String wordsReviewLeft(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count words left',
-      one: '1 word left',
+      other: 'Quedan $count palabras',
+      one: 'Queda 1 palabra',
     );
     return '$_temp0';
   }
 
   @override
-  String get wordsReviewDone => 'All caught up';
+  String get wordsReviewDone => 'Todo al día';
 
   @override
-  String get wordsShowMeaning => 'Show meaning';
+  String get wordsShowMeaning => 'Ver significado';
 
   @override
-  String get wordsForgot => 'Forgot';
+  String get wordsForgot => 'No la recuerdo';
 
   @override
-  String get wordsGotIt => 'Got it';
+  String get wordsGotIt => 'La sé';
 
   @override
-  String get wordsSave => 'Save word';
+  String get wordsSave => 'Guardar palabra';
 
   @override
-  String get wordsRemoveFromSaved => 'Remove from saved words';
+  String get wordsRemoveFromSaved => 'Quitar de palabras guardadas';
 
   @override
   String wordsRemoved(String word) {
-    return 'Removed \"$word\"';
+    return '\"$word\" eliminada';
   }
 
   @override
-  String get highlightDeleteAction => 'Eliminar resaltado';
+  String get highlightDeleteAction => 'Eliminar subrayado';
 
   @override
-  String get highlightDeleted => 'Resaltado eliminado';
+  String get highlightDeleted => 'Subrayado eliminado';
 
   @override
   String highlightsDeleteCount(int count) {
-    return '¿Eliminar $count resaltado(s)?';
+    return '¿Eliminar $count subrayado(s)?';
   }
 
   @override
   String highlightsDeletedCount(int count) {
-    return '$count Destacado(s) eliminados';
+    return '$count subrayado(s) eliminado(s)';
   }
 
   @override
@@ -1020,7 +1025,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get quoteShareAction => 'Compartir';
 
   @override
-  String get quoteShareFailed => 'No se pudo hacer la imagen de cita';
+  String get quoteShareFailed => 'No se pudo crear la imagen de la cita';
 
   @override
   String get quoteShapePortrait => 'Vertical';
@@ -1029,7 +1034,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get quoteShapeSquare => 'Cuadrada';
 
   @override
-  String get quoteShapeStory => 'Cuento';
+  String get quoteShapeStory => 'Historia';
 
   @override
   String get quoteStyleBlur => 'Desenfocada';
@@ -1053,7 +1058,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get quoteFieldDetail => 'Detalles';
 
   @override
-  String get quoteFieldDetailHint => 'Autor, capítulo, página, quien lo dijo';
+  String get quoteFieldDetailHint => 'Autor, capítulo, página, quién lo dijo';
 
   @override
   String highlightsMeta(String chapter, String date) {
@@ -1098,7 +1103,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String bookmarksDeleteCount(int count) {
-    return '¿Eliminar $count marcardor(es)?';
+    return '¿Eliminar $count marcador(es)?';
   }
 
   @override
@@ -1106,7 +1111,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String bookmarksDeletedCount(int count) {
-    return '$count marcador(es) eliminados';
+    return '$count marcador(es) eliminado(s)';
   }
 
   @override
@@ -1138,7 +1143,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get statsCouldNotLoad => 'No se pudieron cargar las estadísticas';
 
   @override
-  String get statsTotalListeningTime => 'Tiempo total escuchado';
+  String get statsTotalListeningTime => 'TIEMPO TOTAL DE ESCUCHA';
 
   @override
   String get statsHoursUnit => 'h';
@@ -1151,12 +1156,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String statsDaysOfAudio(String days) {
-    return 'Has escuchado por un total de $days días';
+    return 'Eso son $days días de audio';
   }
 
   @override
   String statsHoursOfAudio(String hours) {
-    return 'Has escuchado por un total de $hours horas';
+    return 'Eso son $hours horas de audio';
   }
 
   @override
@@ -1172,108 +1177,108 @@ class AppLocalizationsEs extends AppLocalizations {
   String get statsActivity => 'Actividad';
 
   @override
-  String get statsCurrentStreak => 'Current Streak';
+  String get statsCurrentStreak => 'Racha actual';
 
   @override
-  String get statsBestStreak => 'Best Streak';
+  String get statsBestStreak => 'Mejor racha';
 
   @override
-  String get statsFinished => 'Finished';
+  String get statsFinished => 'Terminados';
 
   @override
-  String get statsBooksFinished => 'Books';
+  String get statsBooksFinished => 'Libros';
 
   @override
-  String get statsEpisodesFinished => 'Episodes';
+  String get statsEpisodesFinished => 'Episodios';
 
   @override
-  String get statsBooksThisYear => 'Books this year';
+  String get statsBooksThisYear => 'Libros este año';
 
   @override
-  String get statsEpisodesThisYear => 'Episodes this year';
+  String get statsEpisodesThisYear => 'Episodios este año';
 
   @override
-  String get statsRemoveFromYearTitle => 'Remove from this year';
+  String get statsRemoveFromYearTitle => 'Quitar de este año';
 
   @override
   String statsRemoveFromYearWithDate(String date, String title) {
-    return 'The finished date will still be $date on the server. This only removes \"$title\" from your Absorb books-this-year list.';
+    return 'La fecha de finalización seguirá siendo $date en el servidor. Esto solo quita \"$title\" de tu lista de libros del año en Karbook.';
   }
 
   @override
   String statsRemoveFromYearNoDate(String title) {
-    return 'The finished date stays on the server. This only removes \"$title\" from your Absorb books-this-year list.';
+    return 'La fecha de finalización se mantiene en el servidor. Esto solo quita \"$title\" de tu lista de libros del año en Karbook.';
   }
 
   @override
-  String get statsRemovedFromYear => 'Removed from this year';
+  String get statsRemovedFromYear => 'Quitado de este año';
 
   @override
-  String get statsAddBackToYearTitle => 'Add back to this year';
+  String get statsAddBackToYearTitle => 'Volver a añadir a este año';
 
   @override
   String statsAddBackToYearBody(String title) {
-    return 'Add \"$title\" back to your Absorb books-this-year list?';
+    return '¿Volver a añadir \"$title\" a tu lista de libros del año en Karbook?';
   }
 
   @override
-  String get statsAddBack => 'Add back';
+  String get statsAddBack => 'Volver a añadir';
 
   @override
-  String get statsAddedBackToYear => 'Added back to this year';
+  String get statsAddedBackToYear => 'Añadido de nuevo a este año';
 
   @override
-  String get statsHiddenFromYear => 'Hidden from this year';
+  String get statsHiddenFromYear => 'Ocultos de este año';
 
   @override
-  String get statsNothingHidden => 'Nothing hidden';
+  String get statsNothingHidden => 'No hay nada oculto';
 
   @override
-  String get settingsCustomizeStats => 'Customize stats';
+  String get settingsCustomizeStats => 'Personalizar estadísticas';
 
   @override
-  String get statsGoalTitle => 'Listening goal';
+  String get statsGoalTitle => 'Objetivo de escucha';
 
   @override
-  String get statsGoalOff => 'Off';
+  String get statsGoalOff => 'Desactivado';
 
   @override
-  String get statsGoalDaily => 'Daily';
+  String get statsGoalDaily => 'Diario';
 
   @override
-  String get statsGoalWeekly => 'Weekly';
+  String get statsGoalWeekly => 'Semanal';
 
   @override
-  String get statsGoalMonthly => 'Monthly';
+  String get statsGoalMonthly => 'Mensual';
 
   @override
-  String get statsGoalTarget => 'Target';
+  String get statsGoalTarget => 'Meta';
 
   @override
-  String get statsGoalEnterTitle => 'Set target';
+  String get statsGoalEnterTitle => 'Fijar meta';
 
   @override
-  String get statsGoalEnterTimeHint => 'Minutes or h:mm';
+  String get statsGoalEnterTimeHint => 'Minutos o h:mm';
 
   @override
   String statsBooksShort(int count) {
-    return '$count books';
+    return '$count libros';
   }
 
   @override
-  String get statsBookChallengeTitle => 'Reading challenge';
+  String get statsBookChallengeTitle => 'Reto de lectura';
 
   @override
-  String get statsBookChallengeDesc => 'Books to finish this year';
+  String get statsBookChallengeDesc => 'Libros que terminar este año';
 
   @override
-  String get statsDailyGoal => 'Daily goal';
+  String get statsDailyGoal => 'Objetivo diario';
 
   @override
-  String get statsWeeklyGoal => 'Weekly goal';
+  String get statsWeeklyGoal => 'Objetivo semanal';
 
   @override
-  String get statsMonthlyGoal => 'Monthly goal';
+  String get statsMonthlyGoal => 'Objetivo mensual';
 
   @override
   String statsGoalProgress(String done, String target) {
@@ -1282,629 +1287,637 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String statsBookChallengeProgress(int done, int target) {
-    return '$done of $target books';
+    return '$done de $target libros';
   }
 
   @override
-  String get statsGoalReached => 'Goal reached';
+  String get statsGoalReached => 'Objetivo cumplido';
 
   @override
-  String get statsChartTitle => 'Listening chart';
+  String get statsChartTitle => 'Gráfico de escucha';
 
   @override
-  String get statsChartBar => 'Bar';
+  String get statsChartBar => 'Barras';
 
   @override
-  String get statsChartLine => 'Line';
+  String get statsChartLine => 'Líneas';
 
   @override
-  String get statsChartHeatmap => 'Heatmap';
+  String get statsChartHeatmap => 'Mapa de calor';
 
   @override
-  String get statsChartDays7 => '7 days';
+  String get statsChartDays7 => '7 días';
 
   @override
-  String get statsChartDays30 => '30 days';
+  String get statsChartDays30 => '30 días';
 
   @override
-  String get statsLast30Days => 'Last 30 days';
+  String get statsLast30Days => 'Últimos 30 días';
 
   @override
-  String get statsThisYearTitle => 'This year';
+  String get statsThisYearTitle => 'Este año';
 
   @override
-  String get statsSectionsTitle => 'Sections';
+  String get statsSectionsTitle => 'Secciones';
 
   @override
-  String get statsSectionTimePeriods => 'Time periods';
+  String get statsSectionTimePeriods => 'Periodos';
 
   @override
-  String get statsHeatmapLess => 'Less';
+  String get statsHeatmapLess => 'Menos';
 
   @override
-  String get statsHeatmapMore => 'More';
+  String get statsHeatmapMore => 'Más';
 
   @override
-  String get statsDayOfWeek => 'Average by day of week';
+  String get statsDayOfWeek => 'Media por día de la semana';
 
   @override
-  String get statsTimeSavedLabel => 'Saved by speed';
+  String get statsTimeSavedLabel => 'Ahorrado por velocidad';
 
   @override
   String statsTimeSavedSince(String date) {
-    return 'since $date';
+    return 'desde $date';
   }
 
   @override
-  String get statsTimeSavedReset => 'Reset time saved';
+  String get statsTimeSavedReset => 'Reiniciar tiempo ahorrado';
 
   @override
   String get statsTimeSavedResetConfirm =>
-      'Time saved will start counting again from today.';
+      'El tiempo ahorrado volverá a contarse desde hoy.';
 
   @override
-  String get statsTimeSavedResetDone => 'Time saved reset';
+  String get statsTimeSavedResetDone => 'Tiempo ahorrado reiniciado';
 
   @override
   String statsOnPaceFor(int count) {
-    return 'On pace for $count books';
+    return 'A este ritmo: $count libros';
   }
 
   @override
-  String get statsDaysActive => 'Days Active';
+  String get statsDaysActive => 'Días activos';
 
   @override
-  String get statsDailyAverage => 'Daily Average';
+  String get statsDailyAverage => 'Media diaria';
 
   @override
-  String get statsLast7Days => 'Last 7 Days';
+  String get statsLast7Days => 'Últimos 7 días';
 
   @override
-  String get statsMostListened => 'Most Listened';
+  String get statsMostListened => 'Lo más escuchado';
 
   @override
-  String get statsRecentSessions => 'Recent Sessions';
+  String get statsRecentSessions => 'Sesiones recientes';
 
   @override
-  String get appShellHomeTab => 'Home';
+  String get appShellHomeTab => 'Inicio';
 
   @override
-  String get appShellLibraryTab => 'Library';
+  String get appShellLibraryTab => 'Biblioteca';
 
   @override
   String get appShellDockTab => 'Dock';
 
   @override
-  String get lpFinishedOnAnotherDevice => 'Finished on another device';
+  String get lpFinishedOnAnotherDevice => 'Terminado en otro dispositivo';
 
   @override
-  String get appShellAbsorbingTab => 'Absorbing';
+  String get appShellAbsorbingTab => 'En curso';
 
   @override
-  String get appShellStatsTab => 'Stats';
+  String get appShellStatsTab => 'Estadísticas';
 
   @override
-  String get appShellSettingsTab => 'Settings';
+  String get appShellSettingsTab => 'Ajustes';
 
   @override
-  String get appShellDiscoverTab => 'Discover';
+  String get appShellDiscoverTab => 'Descubrir';
 
   @override
-  String get appShellShowsTab => 'Shows';
+  String get appShellShowsTab => 'Programas';
 
   @override
   String get appShellPodcastsTab => 'Podcasts';
 
   @override
-  String get libraryTabEpisodes => 'Episodes';
+  String get libraryTabEpisodes => 'Episodios';
 
   @override
-  String get filterAllEpisodes => 'All';
+  String get filterAllEpisodes => 'Todos';
 
   @override
-  String get filterUnplayed => 'Unplayed';
+  String get filterUnplayed => 'Sin escuchar';
 
   @override
-  String get episodeFeedEmpty => 'No episodes match this filter';
+  String get episodeFeedEmpty => 'Ningún episodio coincide con este filtro';
 
   @override
-  String get podcastFilterUpNext => 'Up Next';
+  String get podcastFilterUpNext => 'A continuación';
 
   @override
-  String get podcastFilterNew => 'New';
+  String get podcastFilterNew => 'Nuevos';
 
   @override
-  String get settingsPodcastTab => 'Podcasts tab';
+  String get settingsPodcastTab => 'Pestaña Podcasts';
 
   @override
   String get settingsPodcastTabDesc =>
-      'Give one podcast library its own tab in the bottom bar';
+      'Da a una biblioteca de podcasts su propia pestaña en la barra inferior';
 
   @override
-  String get settingsPodcastTabLibrary => 'Podcasts tab library';
+  String get settingsPodcastTabLibrary => 'Biblioteca de la pestaña Podcasts';
 
   @override
-  String get settingsStatsTab => 'Stats tab';
+  String get settingsStatsTab => 'Pestaña Estadísticas';
 
   @override
   String get settingsStatsTabDesc =>
-      'Keep Stats in the bottom bar. Turn it off for more room on a small screen';
+      'Mantén Estadísticas en la barra inferior. Desactívala para ganar espacio en pantallas pequeñas';
 
   @override
-  String get settingsOpenStats => 'Open Stats';
+  String get settingsOpenStats => 'Abrir estadísticas';
 
   @override
   String get liquidGlassNavLabel => 'Liquid Glass';
 
   @override
   String get liquidGlassNavSubtitle =>
-      'iOS glass for the tab bar, library pills and toasts';
+      'Cristal de iOS en la barra de pestañas, las píldoras de la biblioteca y los avisos';
 
   @override
   String get materialExpressiveLabel => 'Material 3 Expressive';
 
   @override
   String get materialExpressiveSubtitle =>
-      'Playful shapes in the tab bar, play button and switches';
+      'Formas divertidas en la barra de pestañas, el botón de reproducción y los interruptores';
 
   @override
   String get settingsMergeImpliedByPodcastTab =>
-      'Always on while the Podcasts tab is enabled';
+      'Siempre activo mientras la pestaña Podcasts esté activada';
 
   @override
-  String get settingsEpisodeNotifs => 'Notification settings';
+  String get settingsEpisodeNotifs => 'Ajustes de notificaciones';
 
   @override
   String get settingsEpisodeNotifsDesc =>
-      'New podcast episodes, upcoming book releases and BookOrbit notifications, checked in the background';
+      'Nuevos episodios de podcasts, próximos lanzamientos de libros y notificaciones de BookOrbit, comprobados en segundo plano';
 
   @override
-  String get notifIntervalOff => 'Off';
+  String get notifIntervalOff => 'Desactivado';
 
   @override
   String notifIntervalMinutes(int n) {
-    return 'Every $n minutes';
+    return 'Cada $n minutos';
   }
 
   @override
-  String get notifIntervalHour => 'Every hour';
+  String get notifIntervalHour => 'Cada hora';
 
   @override
   String notifIntervalHours(int n) {
-    return 'Every $n hours';
+    return 'Cada $n horas';
   }
 
   @override
-  String get settingsBatteryUnrestricted => 'Allow unrestricted battery use';
+  String get settingsBatteryUnrestricted =>
+      'Permitir uso de batería sin restricciones';
 
   @override
   String get settingsBatteryUnrestrictedDesc =>
-      'Keeps the system from pausing background checks on some phones';
+      'Evita que el sistema pause las comprobaciones en segundo plano en algunos móviles';
 
   @override
-  String get appShellPressBackToExit => 'Press back again to exit';
+  String get appShellPressBackToExit => 'Pulsa atrás otra vez para salir';
 
   @override
-  String get settingsTitle => 'Settings';
+  String get settingsTitle => 'Ajustes';
 
   @override
-  String get sectionAppearance => 'Appearance';
+  String get sectionAppearance => 'Apariencia';
 
   @override
-  String get appIconLabel => 'App icon';
+  String get appIconLabel => 'Icono de la app';
 
   @override
-  String get appIconClassic => 'Classic';
+  String get appIconClassic => 'Clásico';
 
   @override
   String get appIconAurora => 'Aurora';
 
   @override
-  String get appIconLight => 'Light';
+  String get appIconLight => 'Claro';
 
   @override
-  String get appIconTeal => 'Teal';
+  String get appIconTeal => 'Turquesa';
 
   @override
-  String get appIconBlue => 'Blue';
+  String get appIconBlue => 'Azul';
 
   @override
-  String get appIconSky => 'Sky';
+  String get appIconSky => 'Cielo';
 
   @override
-  String get appIconPurple => 'Purple';
+  String get appIconPurple => 'Morado';
 
   @override
-  String get appIconPink => 'Pink';
+  String get appIconPink => 'Rosa';
 
   @override
-  String get appIconRed => 'Red';
+  String get appIconRed => 'Rojo';
 
   @override
-  String get appIconOrange => 'Orange';
+  String get appIconOrange => 'Naranja';
 
   @override
-  String get appIconYellow => 'Yellow';
+  String get appIconYellow => 'Amarillo';
 
   @override
-  String get appIconGreen => 'Green';
+  String get appIconGreen => 'Verde';
 
   @override
-  String get appIconFailed => 'Couldn\'t change the app icon';
+  String get appIconFailed => 'No se ha podido cambiar el icono';
 
   @override
   String get appIconAndroidNote =>
-      'Your launcher can take a moment to show the new icon, and an Absorb shortcut on the home screen may need adding back.';
+      'Tu lanzador puede tardar un poco en mostrar el nuevo icono, y quizá tengas que volver a añadir el acceso directo de Karbook a la pantalla de inicio.';
 
   @override
-  String get languageLabel => 'Language';
+  String get languageLabel => 'Idioma';
 
   @override
-  String get languageSystemDefault => 'System default';
+  String get languageSystemDefault => 'Predeterminado del sistema';
 
   @override
   String get languageHelpTranslateInvite =>
-      'Want to help translate Absorb into your language?';
+      '¿Quieres ayudar a traducir Karbook a tu idioma?';
 
   @override
-  String get themeLabel => 'Theme';
+  String get themeLabel => 'Tema';
 
   @override
-  String get themeDark => 'Dark';
+  String get themeDark => 'Oscuro';
 
   @override
   String get themeOled => 'OLED';
 
   @override
-  String get themeLight => 'Light';
+  String get themeLight => 'Claro';
 
   @override
   String get themeAuto => 'Auto';
 
   @override
-  String get colorSourceLabel => 'Color source';
+  String get colorSourceLabel => 'Origen del color';
 
   @override
   String get colorSourceCoverDescription =>
-      'App colors follow the currently playing book cover';
+      'Los colores de la app siguen la portada del libro en reproducción';
 
   @override
   String get colorSourceWallpaperDescription =>
-      'App colors follow your system wallpaper';
+      'Los colores de la app siguen tu fondo de pantalla';
 
   @override
-  String get colorSourceWallpaper => 'Wallpaper';
+  String get colorSourceWallpaper => 'Fondo de pantalla';
 
   @override
-  String get colorSourceNowPlaying => 'Now Playing';
+  String get colorSourceNowPlaying => 'En reproducción';
 
   @override
-  String get colorSourceDynamic => 'Dynamic';
+  String get colorSourceDynamic => 'Dinámico';
 
   @override
   String get colorSourceManual => 'Manual';
 
   @override
   String get colorSourceManualDescription =>
-      'Use a fixed app color you choose below';
+      'Usa un color fijo que elijas abajo';
 
   @override
-  String get colorSourceCustom => 'Custom';
+  String get colorSourceCustom => 'Personalizado';
 
   @override
-  String get useColorEverywhereLabel => 'Use this color everywhere';
+  String get useColorEverywhereLabel => 'Usar este color en todas partes';
 
   @override
   String get useColorEverywhereSubtitle =>
-      'Also color book detail pages and the player card with your set color instead of each book\'s cover';
+      'Aplica tu color también a las fichas de libros y a la tarjeta del reproductor, en lugar del de cada portada';
 
   @override
-  String get flatBackgroundLabel => 'Flat background';
+  String get flatBackgroundLabel => 'Fondo liso';
 
   @override
   String get flatBackgroundSubtitle =>
-      'No glow behind the pages. Pure black in dark mode for OLED screens.';
+      'Sin resplandor tras las páginas. Negro puro en modo oscuro para pantallas OLED.';
 
   @override
-  String get appStyleLabel => 'App pages';
+  String get appStyleLabel => 'Páginas de la app';
 
   @override
-  String get appStyleGlow => 'Glow';
+  String get appStyleGlow => 'Resplandor';
 
   @override
   String get appStyleTonal => 'Tonal';
 
   @override
-  String get appStyleFlat => 'Flat';
+  String get appStyleFlat => 'Liso';
 
   @override
   String get appStyleGlowDescription =>
-      'Gray pages with a soft glow of color at the top';
+      'Páginas grises con un suave resplandor de color arriba';
 
   @override
   String get appStyleTonalDescription =>
-      'Pages, bars and sheets all take the color';
+      'Páginas, barras y paneles toman el color';
 
   @override
-  String get tonalStrengthLabel => 'Tonal strength';
+  String get tonalStrengthLabel => 'Intensidad tonal';
 
   @override
-  String get windowBackground => 'Window background';
+  String get windowBackground => 'Fondo de la ventana';
 
   @override
   String get windowBackgroundSubtitle =>
-      'What shows behind the sidebar, the title bar and the playing bar';
+      'Lo que se ve tras la barra lateral, la barra de título y la barra de reproducción';
 
   @override
-  String get windowBackgroundSolid => 'Solid';
+  String get windowBackgroundSolid => 'Sólido';
 
   @override
   String get windowBackgroundMica => 'Mica';
 
   @override
-  String get windowBackgroundFrosted => 'Frosted';
+  String get windowBackgroundFrosted => 'Esmerilado';
 
   @override
-  String get popupLook => 'Pop-ups and panels';
+  String get popupLook => 'Ventanas emergentes y paneles';
 
   @override
   String get popupLookSubtitle =>
-      'Frosted blurs what is behind pop-ups, the sidebar and the library header';
+      'El esmerilado difumina lo que hay tras las ventanas emergentes, la barra lateral y la cabecera de la biblioteca';
 
   @override
-  String get einkModeLabel => 'E-ink mode';
+  String get einkModeLabel => 'Modo tinta electrónica';
 
   @override
   String get einkModeSubtitle =>
-      'High-contrast black and white with no animations, made for e-ink screens';
+      'Blanco y negro de alto contraste sin animaciones, para pantallas de tinta electrónica';
 
   @override
   String get einkModeIntroBody =>
-      'Made for e-ink screens. The app switches to a flat black-and-white look with high contrast, animations are turned off, the playing card loses its background, and the live server connection stays off to save battery. Playback and progress still sync normally. Your appearance settings are kept and come back when you turn this off.';
+      'Pensado para pantallas de tinta electrónica. La app pasa a un diseño plano en blanco y negro con alto contraste, se desactivan las animaciones, la tarjeta de reproducción pierde el fondo y la conexión en vivo con el servidor se apaga para ahorrar batería. La reproducción y el progreso se sincronizan como siempre. Tus ajustes de apariencia se guardan y vuelven al desactivarlo.';
 
   @override
-  String get einkModeIntroConfirm => 'Turn on';
+  String get einkModeIntroConfirm => 'Activar';
 
   @override
-  String get backgroundIntensityLabel => 'Background intensity';
+  String get backgroundIntensityLabel => 'Intensidad del fondo';
 
   @override
-  String get startScreenLabel => 'Start screen';
+  String get startScreenLabel => 'Pantalla de inicio';
 
   @override
-  String get startScreenSubtitle => 'Which tab to open when the app launches';
+  String get startScreenSubtitle => 'Qué pestaña se abre al iniciar la app';
 
   @override
-  String get startScreenHome => 'Home';
+  String get startScreenHome => 'Inicio';
 
   @override
-  String get startScreenLibrary => 'Library';
+  String get startScreenLibrary => 'Biblioteca';
 
   @override
-  String get startScreenAbsorb => 'Absorb';
+  String get startScreenAbsorb => 'En curso';
 
   @override
-  String get startScreenStats => 'Stats';
+  String get startScreenStats => 'Estadísticas';
 
   @override
-  String get animationsLabel => 'Animations';
+  String get animationsLabel => 'Animaciones';
 
   @override
-  String get animationsDefault => 'Default';
+  String get animationsDefault => 'Predeterminadas';
 
   @override
-  String get animationsFaster => 'Faster';
+  String get animationsFaster => 'Más rápidas';
 
   @override
-  String get animationsOff => 'Off';
+  String get animationsOff => 'Desactivadas';
 
   @override
-  String get animationsDefaultSubtitle => 'Pages slide and cards grow and flip';
+  String get animationsDefaultSubtitle =>
+      'Las páginas se deslizan y las tarjetas crecen y giran';
 
   @override
   String get animationsFasterSubtitle =>
-      'The same moves in about half the time';
+      'Los mismos movimientos en la mitad de tiempo, aprox.';
 
   @override
-  String get animationsOffSubtitle => 'Everything opens and switches instantly';
+  String get animationsOffSubtitle => 'Todo se abre y cambia al instante';
 
   @override
-  String get hapticFeedback => 'Haptic feedback';
+  String get hapticFeedback => 'Respuesta háptica';
 
   @override
   String get hapticFeedbackOnSubtitle =>
-      'A light tap back when you press or drag';
+      'Un leve toque de respuesta al pulsar o arrastrar';
 
   @override
-  String get hapticFeedbackOffSubtitle => 'No vibration when you press or drag';
+  String get hapticFeedbackOffSubtitle => 'Sin vibración al pulsar o arrastrar';
 
   @override
-  String get rectangleBookCovers => 'Rectangle book covers';
+  String get rectangleBookCovers => 'Portadas rectangulares';
 
   @override
-  String get progressTextSize => 'Progress text size';
+  String get progressTextSize => 'Tamaño del texto de progreso';
 
   @override
   String get rectangleBookCoversOnSubtitle =>
-      'Covers display in 2:3 book proportion';
+      'Las portadas se muestran en proporción de libro 2:3';
 
   @override
-  String get rectangleBookCoversOffSubtitle => 'Covers are square';
+  String get rectangleBookCoversOffSubtitle => 'Las portadas son cuadradas';
 
   @override
-  String get coverSize => 'Cover size';
+  String get coverSize => 'Tamaño de portada';
 
   @override
-  String get coverSizeSubtitle => 'How many covers fit across the library grid';
+  String get coverSizeSubtitle =>
+      'Cuántas portadas caben a lo ancho de la cuadrícula';
 
   @override
-  String get coverSizeSmall => 'Small';
+  String get coverSizeSmall => 'Pequeño';
 
   @override
-  String get coverSizeMedium => 'Medium';
+  String get coverSizeMedium => 'Mediano';
 
   @override
-  String get coverSizeLarge => 'Large';
+  String get coverSizeLarge => 'Grande';
 
   @override
-  String get sectionAbsorbingCards => 'Absorbing Cards';
+  String get sectionAbsorbingCards => 'Tarjetas de En curso';
 
   @override
-  String get fullScreenPlayer => 'Full screen player';
+  String get fullScreenPlayer => 'Reproductor a pantalla completa';
 
   @override
   String get fullScreenPlayerOnSubtitle =>
-      'On - books open in full screen when played';
+      'Sí: los libros se abren a pantalla completa al reproducirlos';
 
   @override
-  String get fullScreenPlayerOffSubtitle => 'Off - play within card view';
+  String get fullScreenPlayerOffSubtitle =>
+      'No: se reproducen en la vista de tarjeta';
 
   @override
-  String get fullBookScrubber => 'Full book scrubber';
+  String get fullBookScrubber => 'Barra de todo el libro';
 
   @override
   String get fullBookScrubberOnSubtitle =>
-      'On - seekable slider across entire book';
+      'Sí: control deslizante para moverte por todo el libro';
 
   @override
-  String get fullBookScrubberOffSubtitle => 'Off - progress bar only';
+  String get fullBookScrubberOffSubtitle => 'No: solo barra de progreso';
 
   @override
-  String get cardScrubbers => 'Progress bars';
+  String get cardScrubbers => 'Barras de progreso';
 
   @override
-  String get cardScrubbersBoth => 'Both';
+  String get cardScrubbersBoth => 'Ambas';
 
   @override
-  String get cardScrubbersChapter => 'Chapter';
+  String get cardScrubbersChapter => 'Capítulo';
 
   @override
-  String get cardScrubbersLocked => 'Locked';
+  String get cardScrubbersLocked => 'Bloqueadas';
 
   @override
-  String get cardScrubbersBothSubtitle => 'Full book and chapter bars can seek';
+  String get cardScrubbersBothSubtitle =>
+      'Puedes avanzar en las barras de libro y capítulo';
 
   @override
-  String get cardScrubbersChapterSubtitle => 'Only the chapter bar can seek';
+  String get cardScrubbersChapterSubtitle =>
+      'Solo puedes avanzar en la barra de capítulo';
 
   @override
-  String get cardScrubbersLockedSubtitle => 'Progress is shown without seeking';
+  String get cardScrubbersLockedSubtitle =>
+      'Se muestra el progreso sin poder avanzar';
 
   @override
-  String get bookBarChapterMarks => 'Chapter marks';
+  String get bookBarChapterMarks => 'Marcas de capítulo';
 
   @override
   String get bookBarChapterMarksSubtitle =>
-      'Show where each chapter ends on the book progress bar';
+      'Muestra dónde termina cada capítulo en la barra del libro';
 
   @override
-  String get cardControlShapes => 'Shapes around the controls';
+  String get cardControlShapes => 'Formas en los controles';
 
   @override
   String get cardControlShapesSubtitle =>
-      'Put a shape behind the skip and chapter buttons on the card';
+      'Pone una forma tras los botones de salto y capítulo de la tarjeta';
 
   @override
-  String get cardTitleUnderCover => 'Title under the cover';
+  String get cardTitleUnderCover => 'Título bajo la portada';
 
   @override
   String get cardTitleUnderCoverSubtitle =>
-      'Show the title and author on the card, below the cover';
+      'Muestra el título y el autor en la tarjeta, bajo la portada';
 
   @override
-  String get chapterButtonsOnBar => 'Chapter buttons on the chapter bar';
+  String get chapterButtonsOnBar => 'Botones de capítulo en la barra';
 
   @override
   String get chapterButtonsOnBarSubtitle =>
-      'Put previous and next chapter at the ends of the chapter bar';
+      'Pone capítulo anterior y siguiente en los extremos de la barra de capítulo';
 
   @override
-  String get chapterButtonsOnBarHint => 'Make room for the skip buttons';
+  String get chapterButtonsOnBarHint => 'Haz sitio a los botones de salto';
 
   @override
   String get chapterButtonsOnBarHintSubtitle =>
-      'The chapter buttons can sit at the ends of the chapter bar instead';
+      'Los botones de capítulo pueden ir en los extremos de la barra de capítulo';
 
   @override
-  String get chapterButtonsOnBarHintAction => 'Move them';
+  String get chapterButtonsOnBarHintAction => 'Moverlos';
 
   @override
-  String get speedAdjustedTime => 'Speed-adjusted time';
+  String get speedAdjustedTime => 'Tiempo según la velocidad';
 
   @override
   String get speedAdjustedTimeOnSubtitle =>
-      'On - all times reflect your playback speed';
+      'Sí: todos los tiempos reflejan la velocidad de reproducción';
 
   @override
-  String get speedAdjustedTimeOffSubtitle => 'Off - showing raw audio duration';
+  String get speedAdjustedTimeOffSubtitle =>
+      'No: se muestra la duración real del audio';
 
   @override
-  String get buttonLayout => 'Button layout';
+  String get buttonLayout => 'Disposición de botones';
 
   @override
   String get buttonLayoutSubtitle =>
-      'How action buttons are arranged on the card';
+      'Cómo se colocan los botones de acción en la tarjeta';
 
   @override
-  String get whenAbsorbed => 'When absorbed';
+  String get whenAbsorbed => 'Al terminar';
 
   @override
-  String get whenAbsorbedInfoTitle => 'When Absorbed';
+  String get whenAbsorbedInfoTitle => 'Al terminar';
 
   @override
   String get whenAbsorbedInfoContent =>
-      'Controls what happens to an absorbing card when you finish a book or episode.\n\nFinished cards are automatically removed from your Absorbing screen.';
+      'Controla qué pasa con una tarjeta de En curso al terminar un libro o episodio.\n\nLas tarjetas terminadas se quitan automáticamente de la pantalla En curso.';
 
   @override
   String get whenAbsorbedSubtitle =>
-      'What happens to the absorbing card when a book or episode finishes';
+      'Qué pasa con la tarjeta al terminar un libro o episodio';
 
   @override
-  String get whenAbsorbedShowOverlay => 'Show Overlay';
+  String get whenAbsorbedShowOverlay => 'Mostrar superposición';
 
   @override
-  String get whenAbsorbedAutoRelease => 'Auto-release';
+  String get whenAbsorbedAutoRelease => 'Quitar automáticamente';
 
   @override
-  String get mergeLibraries => 'Unified Absorbing';
+  String get mergeLibraries => 'En curso unificado';
 
   @override
-  String get mergeLibrariesInfoTitle => 'Unified Absorbing';
+  String get mergeLibrariesInfoTitle => 'En curso unificado';
 
   @override
   String get mergeLibrariesInfoContent =>
-      'When enabled, Absorbing shows and queues books and podcast episodes from every library together. When disabled, the page and Manual queue stay within the current library or media type.';
+      'Si está activado, En curso muestra y pone en cola juntos los libros y episodios de podcast de todas las bibliotecas. Si está desactivado, la página y la cola manual se limitan a la biblioteca o tipo de contenido actual.';
 
   @override
   String get mergeLibrariesOnSubtitle =>
-      'Show and queue items from all libraries together';
+      'Muestra y encola juntos los elementos de todas las bibliotecas';
 
   @override
   String get mergeLibrariesOffSubtitle =>
-      'Keep the page and Manual queue in the current library';
+      'Limita la página y la cola manual a la biblioteca actual';
 
   @override
-  String get queueMode => 'Queue mode';
+  String get queueMode => 'Modo de cola';
 
   @override
-  String get queueModeInfoTitle => 'Queue Mode';
+  String get queueModeInfoTitle => 'Modo de cola';
 
   @override
-  String get queueModeInfoOff => 'Off';
+  String get queueModeInfoOff => 'Desactivado';
 
   @override
   String get queueModeInfoOffDesc =>
-      'Playback stops when the current book or episode finishes.';
+      'La reproducción se detiene al terminar el libro o episodio actual.';
 
   @override
-  String get queueModeInfoManual => 'Manual Queue';
+  String get queueModeInfoManual => 'Cola manual';
 
   @override
   String get queueModeInfoManualDesc =>
-      'Items in Absorbing are your manual queue. When one finishes, the next unfinished item plays. Use Add to Absorbing on a book or episode, then reorder it in the Queue panel.';
+      'Los elementos de En curso son tu cola manual. Al terminar uno, suena el siguiente sin terminar. Usa Añadir a En curso en un libro o episodio y reordénalo en el panel Cola.';
 
   @override
-  String get queueModeOff => 'Off';
+  String get queueModeOff => 'No';
 
   @override
   String get queueModeManual => 'Manual';
@@ -1913,371 +1926,377 @@ class AppLocalizationsEs extends AppLocalizations {
   String get queueModeAuto => 'Auto';
 
   @override
-  String get queueModePlaylist => 'Playlist';
+  String get queueModePlaylist => 'Lista';
 
   @override
-  String get queueModeCollection => 'Collection';
+  String get queueModeCollection => 'Colección';
 
   @override
-  String get queueModeInfoPlaylist => 'Playlist Queue';
+  String get queueModeInfoPlaylist => 'Cola de lista de reproducción';
 
   @override
   String get queueModeInfoPlaylistDesc =>
-      'Plays items in order from a chosen playlist, skipping anything already finished. Stops at the end of the list.';
+      'Reproduce en orden los elementos de la lista elegida, saltando los ya terminados. Se detiene al final de la lista.';
 
   @override
-  String get queuePlaylistPickerTitle => 'Choose a playlist';
+  String get queuePlaylistPickerTitle => 'Elige una lista de reproducción';
 
   @override
-  String get queuePlaylistNone => 'No playlist selected';
+  String get queuePlaylistNone => 'Ninguna lista seleccionada';
 
   @override
   String queuePlaylistActiveLabel(String name) {
-    return 'Playlist: $name';
+    return 'Lista: $name';
   }
 
   @override
   String get queueModePlaylistHint =>
-      'Start a playlist queue by opening a playlist on the home page.';
+      'Inicia una cola abriendo una lista de reproducción en la página de inicio.';
 
   @override
-  String get exit => 'Exit';
+  String get exit => 'Salir';
 
   @override
   String upNext(String label) {
-    return 'Up next: $label';
+    return 'A continuación: $label';
   }
 
   @override
-  String get nothingUpNext => 'Nothing up next';
+  String get nothingUpNext => 'No hay nada a continuación';
 
   @override
-  String get showUpNextLabel => 'Show Up next on the absorbing page';
+  String get showUpNextLabel => 'Mostrar A continuación en la página En curso';
 
   @override
-  String get openSeries => 'Open series';
+  String get openSeries => 'Abrir serie';
 
   @override
-  String get openPlaylist => 'Open playlist';
+  String get openPlaylist => 'Abrir lista';
 
   @override
-  String get openCollection => 'Open collection';
+  String get openCollection => 'Abrir colección';
 
   @override
-  String get playlistPlayAction => 'Play playlist';
+  String get playlistPlayAction => 'Reproducir lista';
 
   @override
-  String get playlistAllFinished => 'All finished';
+  String get playlistAllFinished => 'Todo terminado';
 
   @override
-  String get queueModeBooks => 'Books';
+  String get queueModeBooks => 'Libros';
 
   @override
   String get queueModePodcasts => 'Podcasts';
 
   @override
-  String get autoDownloadQueue => 'Auto-download queue';
+  String get autoDownloadQueue => 'Descargar la cola automáticamente';
 
   @override
-  String get autoDownloadThisSeriesLabel => 'Auto-download this series';
+  String get autoDownloadThisSeriesLabel =>
+      'Descargar esta serie automáticamente';
 
   @override
-  String get autoDownloadThisShowLabel => 'Auto-download this podcast';
+  String get autoDownloadThisShowLabel =>
+      'Descargar este podcast automáticamente';
 
   @override
-  String get autoDownloadThisPlaylistLabel => 'Auto-download this playlist';
+  String get autoDownloadThisPlaylistLabel =>
+      'Descargar esta lista automáticamente';
 
   @override
-  String get autoDownloadThisCollectionLabel => 'Auto-download this collection';
+  String get autoDownloadThisCollectionLabel =>
+      'Descargar esta colección automáticamente';
 
   @override
   String autoDownloadQueueOnSubtitle(int count) {
-    return 'Keep next $count items downloaded';
+    return 'Mantener descargados los próximos $count elementos';
   }
 
   @override
-  String get autoDownloadQueueOffSubtitle => 'Off - manual downloads only';
+  String get autoDownloadQueueOffSubtitle => 'No: solo descargas manuales';
 
   @override
-  String get sectionPlayback => 'Playback';
+  String get sectionPlayback => 'Reproducción';
 
   @override
-  String get sectionMediaControls => 'Media Controls';
+  String get sectionMediaControls => 'Controles multimedia';
 
   @override
-  String get defaultSpeed => 'Default speed';
+  String get defaultSpeed => 'Velocidad predeterminada';
 
   @override
   String get defaultSpeedSubtitle =>
-      'New books start at this speed - each book remembers its own';
+      'Los libros nuevos empiezan a esta velocidad; cada libro recuerda la suya';
 
   @override
-  String get skipBack => 'Skip back';
+  String get skipBack => 'Retroceder';
 
   @override
-  String get skipForward => 'Skip forward';
+  String get skipForward => 'Avanzar';
 
   @override
   String get iosLockScreenSkipHint =>
-      'The lock screen only draws the numbers iOS has icons for (5, 10, 15, 30, 45, 60, 75, 90). Other amounts show + on the button but still skip by your setting.';
+      'La pantalla de bloqueo solo dibuja los números para los que iOS tiene icono (5, 10, 15, 30, 45, 60, 75, 90). Con otros valores el botón muestra +, pero salta lo que hayas configurado.';
 
   @override
-  String get longSkipButtons => 'Long skip buttons';
+  String get longSkipButtons => 'Botones de salto largo';
 
   @override
   String get longSkipButtonsOnSubtitle =>
-      'On - the player shows a second, bigger skip pair';
+      'Sí: el reproductor muestra un segundo par de salto mayor';
 
   @override
   String get longSkipButtonsOffSubtitle =>
-      'Off - just the regular skip buttons';
+      'No: solo los botones de salto normales';
 
   @override
-  String get longSkipBack => 'Long skip back';
+  String get longSkipBack => 'Retroceso largo';
 
   @override
-  String get longSkipForward => 'Long skip forward';
+  String get longSkipForward => 'Avance largo';
 
   @override
-  String get coverShapeDefault => 'Default';
+  String get coverShapeDefault => 'Predeterminada';
 
   @override
-  String get coverShapeSquare => 'Square';
+  String get coverShapeSquare => 'Cuadrada';
 
   @override
-  String get coverShapeRectangle => 'Rectangle';
+  String get coverShapeRectangle => 'Rectangular';
 
   @override
-  String get coverShapeLabel => 'Cover shape';
+  String get coverShapeLabel => 'Forma de portada';
 
   @override
-  String get showSubtitles => 'Show subtitles';
+  String get showSubtitles => 'Mostrar subtítulos';
 
   @override
   String get showSubtitlesOnSubtitle =>
-      'Subtitles show under book titles in the library and on home';
+      'Los subtítulos aparecen bajo los títulos en la biblioteca y en inicio';
 
   @override
   String get showSubtitlesOffSubtitle =>
-      'Off - subtitles only on the book details sheet';
+      'No: subtítulos solo en la ficha del libro';
 
   @override
-  String get subtitleVisibilityLabel => 'Subtitles';
+  String get subtitleVisibilityLabel => 'Subtítulos';
 
   @override
-  String get subtitleVisibilityDefault => 'Default';
+  String get subtitleVisibilityDefault => 'Predeterminado';
 
   @override
-  String get subtitleVisibilityShow => 'Show';
+  String get subtitleVisibilityShow => 'Mostrar';
 
   @override
-  String get subtitleVisibilityHide => 'Hide';
+  String get subtitleVisibilityHide => 'Ocultar';
 
   @override
   String currentLibrarySettingsTitle(String name) {
-    return 'Current library: $name';
+    return 'Biblioteca actual: $name';
   }
 
   @override
-  String get currentLibrarySkipOverride => 'Custom skip amounts';
+  String get currentLibrarySkipOverride => 'Saltos personalizados';
 
   @override
   String get currentLibrarySkipOverrideOnSubtitle =>
-      'On - this library uses its own skip amounts';
+      'Sí: esta biblioteca usa sus propios saltos';
 
   @override
   String get currentLibrarySkipOverrideOffSubtitle =>
-      'Off - this library uses the global skip amounts';
+      'No: esta biblioteca usa los saltos globales';
 
   @override
-  String get currentLibrarySpeedOverride => 'Custom default speed';
+  String get currentLibrarySpeedOverride => 'Velocidad predeterminada propia';
 
   @override
   String get currentLibrarySpeedOverrideOnSubtitle =>
-      'On - new items in this library start at their own speed';
+      'Sí: los elementos nuevos de esta biblioteca empiezan a su propia velocidad';
 
   @override
   String get currentLibrarySpeedOverrideOffSubtitle =>
-      'Off - new items in this library start at the global default speed';
+      'No: los elementos nuevos de esta biblioteca empiezan a la velocidad global';
 
   @override
-  String get currentLibrarySpeed => 'Default speed';
+  String get currentLibrarySpeed => 'Velocidad predeterminada';
 
   @override
-  String get currentLibrarySkipBack => 'Skip back';
+  String get currentLibrarySkipBack => 'Retroceder';
 
   @override
-  String get currentLibrarySkipForward => 'Skip forward';
+  String get currentLibrarySkipForward => 'Avanzar';
 
   @override
   String get chapterProgressInNotification =>
-      'Chapter progress in notification & Android Auto';
+      'Progreso del capítulo en notificación y Android Auto';
 
   @override
   String get chapterProgressOnSubtitle =>
-      'On - notification & Android Auto show chapter progress';
+      'Sí: la notificación y Android Auto muestran el progreso del capítulo';
 
   @override
-  String get chapterProgressOffSubtitle => 'Off - they show full book progress';
+  String get chapterProgressOffSubtitle =>
+      'No: muestran el progreso de todo el libro';
 
   @override
   String get chapterProgressInNotificationIos =>
-      'Chapter progress on lock screen & CarPlay';
+      'Progreso del capítulo en pantalla de bloqueo y CarPlay';
 
   @override
   String get chapterProgressOnSubtitleIos =>
-      'On - lock screen & CarPlay show chapter progress';
+      'Sí: la pantalla de bloqueo y CarPlay muestran el progreso del capítulo';
 
   @override
   String get chapterProgressInNowPlayingBar =>
-      'Chapter progress in now playing bar';
+      'Progreso del capítulo en la barra de reproducción';
 
   @override
   String get chapterProgressInNowPlayingBarOnSubtitle =>
-      'On - the bottom player shows current chapter progress';
+      'Sí: el reproductor inferior muestra el progreso del capítulo';
 
   @override
   String get chapterProgressInNowPlayingBarOffSubtitle =>
-      'Off - the bottom player shows full book progress';
+      'No: el reproductor inferior muestra el progreso de todo el libro';
 
   @override
-  String get nowPlayingText => 'Now playing text';
+  String get nowPlayingText => 'Texto de reproducción';
 
   @override
   String get nowPlayingTextSubtitle =>
-      'Choose what the media controls show on each line';
+      'Elige qué muestran los controles multimedia en cada línea';
 
   @override
-  String get nowPlayingTopLine => 'Top line';
+  String get nowPlayingTopLine => 'Línea superior';
 
   @override
-  String get nowPlayingSecondLine => 'Second line';
+  String get nowPlayingSecondLine => 'Segunda línea';
 
   @override
-  String get nowPlayingNotShown => 'Not shown';
+  String get nowPlayingNotShown => 'No se muestra';
 
   @override
   String get nowPlayingTopLineRequired =>
-      'The top line needs at least one item';
+      'La línea superior necesita al menos un elemento';
 
   @override
-  String get nowPlayingPieceChapter => 'Chapter';
+  String get nowPlayingPieceChapter => 'Capítulo';
 
   @override
-  String get nowPlayingPieceTitle => 'Book title';
+  String get nowPlayingPieceTitle => 'Título del libro';
 
   @override
-  String get nowPlayingPieceNarrator => 'Narrator';
+  String get nowPlayingPieceNarrator => 'Narrador';
 
   @override
-  String get nowPlayingPieceSeries => 'Series';
+  String get nowPlayingPieceSeries => 'Serie';
 
   @override
-  String get nowPlayingPiecePercent => 'Book percentage';
+  String get nowPlayingPiecePercent => 'Porcentaje del libro';
 
   @override
-  String get nowPlayingPieceChapterNumber => 'Chapter number';
+  String get nowPlayingPieceChapterNumber => 'Número de capítulo';
 
   @override
-  String get nowPlayingPieceTimeLeft => 'Time left';
+  String get nowPlayingPieceTimeLeft => 'Tiempo restante';
 
   @override
   String nowPlayingChapterNumber(int number, int total) {
-    return 'Ch. $number/$total';
+    return 'Cap. $number/$total';
   }
 
   @override
   String nowPlayingTimeLeft(String time) {
-    return '$time left';
+    return 'Quedan $time';
   }
 
   @override
-  String get bookDockBadgePending => 'Pending';
+  String get bookDockBadgePending => 'Pendiente';
 
   @override
-  String get bookDockBadgeExtracting => 'Reading file';
+  String get bookDockBadgeExtracting => 'Leyendo archivo';
 
   @override
-  String get bookDockBadgeFetching => 'Looking up';
+  String get bookDockBadgeFetching => 'Buscando';
 
   @override
   String get bookDockBadgeError => 'Error';
 
   @override
-  String get bookDockNeedsReview => 'Needs review';
+  String get bookDockNeedsReview => 'Requiere revisión';
 
   @override
-  String get bookDockNoMatch => 'No match';
+  String get bookDockNoMatch => 'Sin coincidencia';
 
   @override
-  String get bookDockApplied => 'Applied';
+  String get bookDockApplied => 'Aplicado';
 
   @override
-  String get bookDockNotApplied => 'Found details not used';
+  String get bookDockNotApplied => 'Datos encontrados sin usar';
 
   @override
-  String get bookDockNoDestination => 'No destination set';
+  String get bookDockNoDestination => 'Sin destino';
 
   @override
-  String get bookDockNoAuthor => 'No author yet';
+  String get bookDockNoAuthor => 'Sin autor aún';
 
   @override
-  String get bookDockLookUpAgain => 'Look up again';
+  String get bookDockLookUpAgain => 'Buscar de nuevo';
 
   @override
-  String get bookDockLookingUp => 'Looking up details again';
+  String get bookDockLookingUp => 'Buscando datos de nuevo';
 
   @override
-  String get bookDockLookUpFailed => 'Couldn\'t look up details';
+  String get bookDockLookUpFailed => 'No se han podido buscar los datos';
 
   @override
-  String get bookDockProposedChanges => 'Proposed changes';
+  String get bookDockProposedChanges => 'Cambios propuestos';
 
   @override
-  String get bookDockNoChanges => 'No details found online yet';
+  String get bookDockNoChanges => 'Aún no se han encontrado datos en internet';
 
   @override
-  String get bookDockStillReading => 'The server is still reading this file';
+  String get bookDockStillReading =>
+      'El servidor aún está leyendo este archivo';
 
   @override
-  String get bookDockRoleBook => 'Book';
+  String get bookDockRoleBook => 'Libro';
 
   @override
-  String get bookDockRoleCover => 'Cover';
+  String get bookDockRoleCover => 'Portada';
 
   @override
-  String get bookDockRoleMetadata => 'Metadata';
+  String get bookDockRoleMetadata => 'Metadatos';
 
   @override
   String get bookDockRoleExtra => 'Extra';
 
   @override
-  String get bookDockFieldTitle => 'Title';
+  String get bookDockFieldTitle => 'Título';
 
   @override
-  String get bookDockFieldSubtitle => 'Subtitle';
+  String get bookDockFieldSubtitle => 'Subtítulo';
 
   @override
-  String get bookDockFieldAuthors => 'Authors';
+  String get bookDockFieldAuthors => 'Autores';
 
   @override
-  String get bookDockFieldSeries => 'Series';
+  String get bookDockFieldSeries => 'Serie';
 
   @override
-  String get bookDockFieldPublisher => 'Publisher';
+  String get bookDockFieldPublisher => 'Editorial';
 
   @override
-  String get bookDockFieldYear => 'Year';
+  String get bookDockFieldYear => 'Año';
 
   @override
-  String get bookDockFieldLanguage => 'Language';
+  String get bookDockFieldLanguage => 'Idioma';
 
   @override
   String get bookDockFieldIsbn => 'ISBN';
 
   @override
   String bookDockMatch(int percent) {
-    return '$percent% match';
+    return '$percent% de coincidencia';
   }
 
   @override
@@ -2285,15 +2304,15 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count files',
-      one: '1 file',
+      other: '$count archivos',
+      one: '1 archivo',
     );
     return '$_temp0';
   }
 
   @override
   String bookDockGoesTo(String library) {
-    return 'Goes to $library';
+    return 'Va a $library';
   }
 
   @override
@@ -2301,8 +2320,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count fields',
-      one: '1 field',
+      other: '$count campos',
+      one: '1 campo',
     );
     return '$_temp0';
   }
@@ -2312,39 +2331,39 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count files in this entry',
-      one: 'File in this entry',
+      other: '$count archivos en esta entrada',
+      one: 'Archivo de esta entrada',
     );
     return '$_temp0';
   }
 
   @override
   String bookDockAdded(String date) {
-    return 'Added $date';
+    return 'Añadido el $date';
   }
 
   @override
-  String get bookDockAddToLibrary => 'Add to library';
+  String get bookDockAddToLibrary => 'Añadir a la biblioteca';
 
   @override
   String bookDockBulkFiled(int count, String library) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Added $count files to $library',
-      one: 'Added 1 file to $library',
+      other: '$count archivos añadidos a $library',
+      one: '1 archivo añadido a $library',
     );
     return '$_temp0';
   }
 
   @override
   String bookDockBulkFiledSome(int added, int total, String library) {
-    return 'Added $added of $total to $library';
+    return 'Añadidos $added de $total a $library';
   }
 
   @override
   String bookDockBulkUsedFound(int used, int total) {
-    return 'Used the found details on $used of $total';
+    return 'Datos encontrados usados en $used de $total';
   }
 
   @override
@@ -2352,8 +2371,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Looking up details for $count files',
-      one: 'Looking up details for 1 file',
+      other: 'Buscando datos de $count archivos',
+      one: 'Buscando datos de 1 archivo',
     );
     return '$_temp0';
   }
@@ -2363,8 +2382,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'This deletes $count files from the server.',
-      one: 'This deletes 1 file from the server.',
+      other: 'Se borrarán $count archivos del servidor.',
+      one: 'Se borrará 1 archivo del servidor.',
     );
     return '$_temp0';
   }
@@ -2374,166 +2393,167 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Removed $count files from Book Dock',
-      one: 'Removed 1 file from Book Dock',
+      other: '$count archivos eliminados de Book Dock',
+      one: '1 archivo eliminado de Book Dock',
     );
     return '$_temp0';
   }
 
   @override
   String bookDockBulkRemovedSome(int removed, int total) {
-    return 'Removed $removed of $total from Book Dock';
+    return 'Eliminados $removed de $total de Book Dock';
   }
 
   @override
-  String get bookDockUseFound => 'Use found details';
+  String get bookDockUseFound => 'Usar datos encontrados';
 
   @override
-  String get bookDockRemoveTitle => 'Remove from Book Dock?';
+  String get bookDockRemoveTitle => '¿Eliminar de Book Dock?';
 
   @override
-  String get bookDockRemoveFailed => 'Couldn\'t remove this file';
+  String get bookDockRemoveFailed => 'No se ha podido eliminar este archivo';
 
   @override
-  String get bookDockPickLibrary => 'Add to which library?';
+  String get bookDockPickLibrary => '¿A qué biblioteca lo añado?';
 
   @override
   String get bookDockNoLibraries =>
-      'Your account can\'t add books to a library';
+      'Tu cuenta no puede añadir libros a ninguna biblioteca';
 
   @override
-  String get bookDockFileFailed => 'Couldn\'t add this file to the library';
+  String get bookDockFileFailed =>
+      'No se ha podido añadir este archivo a la biblioteca';
 
   @override
   String get bookDockDuplicateBody =>
-      'A file with this name is already in that library. Remove it from Book Dock?';
+      'Ya hay un archivo con este nombre en esa biblioteca. ¿Eliminarlo de Book Dock?';
 
   @override
-  String get bookDockDetailsUpdated => 'Details updated';
+  String get bookDockDetailsUpdated => 'Datos actualizados';
 
   @override
-  String get bookDockUseFoundFailed => 'No found details to use';
+  String get bookDockUseFoundFailed => 'No hay datos encontrados que usar';
 
   @override
   String bookDockRemoveBody(String title) {
-    return 'This deletes $title from the server.';
+    return 'Se borrará $title del servidor.';
   }
 
   @override
   String bookDockRemoved(String title) {
-    return 'Removed $title from Book Dock';
+    return '$title eliminado de Book Dock';
   }
 
   @override
   String bookDockFiled(String title, String library) {
-    return 'Added $title to $library';
+    return '$title añadido a $library';
   }
 
   @override
   String bookDockFileFailedReason(String reason) {
-    return 'Couldn\'t add this file: $reason';
+    return 'No se ha podido añadir este archivo: $reason';
   }
 
   @override
   String bookDockDuplicateTitle(String library) {
-    return 'Already in $library';
+    return 'Ya está en $library';
   }
 
   @override
-  String get bomatchSearchAll => 'Search all sources';
+  String get bomatchSearchAll => 'Buscar en todas las fuentes';
 
   @override
-  String get bomatchSearching => 'Searching...';
+  String get bomatchSearching => 'Buscando...';
 
   @override
   String get bomatchSearchFailed =>
-      'Couldn\'t search for matches. Check your connection and try again.';
+      'No se han podido buscar coincidencias. Comprueba tu conexión e inténtalo de nuevo.';
 
   @override
-  String get bomatchNoResults => 'No matches found';
+  String get bomatchNoResults => 'No hay coincidencias';
 
   @override
-  String get bomatchStrong => 'Strong matches';
+  String get bomatchStrong => 'Coincidencias claras';
 
   @override
-  String get bomatchPossible => 'Possible matches';
+  String get bomatchPossible => 'Posibles coincidencias';
 
   @override
-  String get bomatchSourceTimeout => 'timed out';
+  String get bomatchSourceTimeout => 'sin respuesta';
 
   @override
-  String get bomatchSourceBusy => 'busy';
+  String get bomatchSourceBusy => 'ocupada';
 
   @override
-  String get bomatchSourceFailed => 'failed';
+  String get bomatchSourceFailed => 'con error';
 
   @override
-  String get bomatchLinked => 'Linked';
+  String get bomatchLinked => 'Vinculado';
 
   @override
-  String get bomatchSameIsbn => 'Same ISBN';
+  String get bomatchSameIsbn => 'Mismo ISBN';
 
   @override
-  String get bomatchFewDetails => 'Few details';
+  String get bomatchFewDetails => 'Pocos datos';
 
   @override
-  String get bomatchBack => 'All results';
+  String get bomatchBack => 'Todos los resultados';
 
   @override
-  String get bomatchFillEmpty => 'Fill empty';
+  String get bomatchFillEmpty => 'Rellenar vacíos';
 
   @override
-  String get bomatchTakeAll => 'Take all';
+  String get bomatchTakeAll => 'Coger todo';
 
   @override
-  String get bomatchOnlyDifferences => 'Only differences';
+  String get bomatchOnlyDifferences => 'Solo diferencias';
 
   @override
-  String get bomatchNow => 'Now';
+  String get bomatchNow => 'Actual';
 
   @override
-  String get bomatchEmpty => 'Empty';
+  String get bomatchEmpty => 'Vacío';
 
   @override
-  String get bomatchKindNew => 'New';
+  String get bomatchKindNew => 'Nuevo';
 
   @override
-  String get bomatchKindChange => 'Change';
+  String get bomatchKindChange => 'Cambio';
 
   @override
-  String get bomatchKindSmall => 'Small change';
+  String get bomatchKindSmall => 'Cambio menor';
 
   @override
-  String get bomatchKindSame => 'Same';
+  String get bomatchKindSame => 'Igual';
 
   @override
-  String get bomatchKindNone => 'Not in result';
+  String get bomatchKindNone => 'No está en el resultado';
 
   @override
-  String get bomatchKeep => 'Keep';
+  String get bomatchKeep => 'Mantener';
 
   @override
-  String get bomatchUse => 'Use';
+  String get bomatchUse => 'Usar';
 
   @override
-  String get bomatchMerge => 'Merge';
+  String get bomatchMerge => 'Combinar';
 
   @override
-  String get bomatchReplace => 'Replace';
+  String get bomatchReplace => 'Reemplazar';
 
   @override
-  String get bomatchUseThis => 'Use this';
+  String get bomatchUseThis => 'Usar este';
 
   @override
-  String get bomatchChosen => 'Chosen';
+  String get bomatchChosen => 'Elegido';
 
   @override
   String bomatchOther(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count other books',
-      one: '1 other book',
+      other: '$count libros más',
+      one: '1 libro más',
     );
     return '$_temp0';
   }
@@ -2543,8 +2563,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count changes',
-      one: '1 change',
+      other: '$count cambios',
+      one: '1 cambio',
     );
     return '$_temp0';
   }
@@ -2554,8 +2574,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count new',
-      one: '1 new',
+      other: '$count nuevos',
+      one: '1 nuevo',
     );
     return '$_temp0';
   }
@@ -2565,9 +2585,9 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Apply $count changes',
-      one: 'Apply 1 change',
-      zero: 'Apply',
+      other: 'Aplicar $count cambios',
+      one: 'Aplicar 1 cambio',
+      zero: 'Aplicar',
     );
     return '$_temp0';
   }
@@ -2577,291 +2597,291 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count other sources',
-      one: '1 other source',
+      other: '$count fuentes más',
+      one: '1 fuente más',
     );
     return '$_temp0';
   }
 
   @override
   String bomatchFrom(String source) {
-    return 'From $source';
+    return 'De $source';
   }
 
   @override
-  String get breqTitle => 'Book requests';
+  String get breqTitle => 'Peticiones de libros';
 
   @override
-  String get breqTabRequest => 'Request a book';
+  String get breqTabRequest => 'Pedir un libro';
 
   @override
-  String get breqTabMine => 'My requests';
+  String get breqTabMine => 'Mis peticiones';
 
   @override
-  String get breqTabAll => 'All requests';
+  String get breqTabAll => 'Todas las peticiones';
 
   @override
   String get breqNoAccess =>
-      'Your account can\'t request books on this server.';
+      'Tu cuenta no puede pedir libros en este servidor.';
 
   @override
-  String get breqTitleHint => 'Book title';
+  String get breqTitleHint => 'Título del libro';
 
   @override
-  String get breqAuthorHint => 'Author';
+  String get breqAuthorHint => 'Autor';
 
   @override
-  String get breqKindAudiobook => 'Audiobook';
+  String get breqKindAudiobook => 'Audiolibro';
 
   @override
-  String get breqKindEbook => 'E-book';
+  String get breqKindEbook => 'Ebook';
 
   @override
-  String get breqKindComic => 'Comic';
+  String get breqKindComic => 'Cómic';
 
   @override
-  String get breqSearch => 'Search';
+  String get breqSearch => 'Buscar';
 
   @override
-  String get breqSearching => 'Searching...';
+  String get breqSearching => 'Buscando...';
 
   @override
   String get breqSearchFailed =>
-      'Couldn\'t search. Check your connection and try again.';
+      'No se ha podido buscar. Comprueba tu conexión e inténtalo de nuevo.';
 
   @override
   String get breqSearchPrompt =>
-      'Search for a book the library does not have yet to request it.';
+      'Busca un libro que aún no esté en la biblioteca para pedirlo.';
 
   @override
-  String get breqNoResults => 'No matching books found';
+  String get breqNoResults => 'No se han encontrado libros';
 
   @override
-  String get breqInLibrary => 'In your library';
+  String get breqInLibrary => 'En tu biblioteca';
 
   @override
-  String get breqYouAsked => 'You requested this';
+  String get breqYouAsked => 'Ya lo has pedido';
 
   @override
-  String get breqSomeoneAsked => 'Already requested by someone else';
+  String get breqSomeoneAsked => 'Ya lo ha pedido otra persona';
 
   @override
-  String get breqView => 'View';
+  String get breqView => 'Ver';
 
   @override
-  String get breqRequest => 'Request';
+  String get breqRequest => 'Pedir';
 
   @override
-  String get breqRequested => 'Requested';
+  String get breqRequested => 'Pedido';
 
   @override
-  String get breqAddMeToo => 'Add me too';
+  String get breqAddMeToo => 'Apuntarme';
 
   @override
-  String get breqLibrary => 'Library';
+  String get breqLibrary => 'Biblioteca';
 
   @override
-  String get breqLibraryApprover => 'Let the approver decide';
+  String get breqLibraryApprover => 'Que decida quien apruebe';
 
   @override
-  String get breqLibraryChoose => 'Choose a library';
+  String get breqLibraryChoose => 'Elige una biblioteca';
 
   @override
-  String get breqNote => 'Note for the approver';
+  String get breqNote => 'Nota para quien apruebe';
 
   @override
-  String get breqNoteHint => 'Anything worth knowing about this request';
+  String get breqNoteHint => 'Cualquier cosa útil sobre esta petición';
 
   @override
-  String get breqAutoApproved => 'Your requests are approved right away.';
+  String get breqAutoApproved => 'Tus peticiones se aprueban al momento.';
 
   @override
-  String get breqSubmitted => 'Request submitted';
+  String get breqSubmitted => 'Petición enviada';
 
   @override
-  String get breqJoined => 'Added you to the existing request';
+  String get breqJoined => 'Te has sumado a la petición existente';
 
   @override
-  String get breqFailed => 'Couldn\'t send the request';
+  String get breqFailed => 'No se ha podido enviar la petición';
 
   @override
-  String get breqStatusPending => 'Pending';
+  String get breqStatusPending => 'Pendiente';
 
   @override
-  String get breqStatusApproved => 'Approved';
+  String get breqStatusApproved => 'Aprobada';
 
   @override
-  String get breqStatusRejected => 'Rejected';
+  String get breqStatusRejected => 'Rechazada';
 
   @override
-  String get breqStatusCancelled => 'Cancelled';
+  String get breqStatusCancelled => 'Cancelada';
 
   @override
-  String get breqStatusSearching => 'Searching';
+  String get breqStatusSearching => 'Buscando';
 
   @override
-  String get breqStatusGrabbed => 'Release found';
+  String get breqStatusGrabbed => 'Release encontrada';
 
   @override
-  String get breqStatusDownloading => 'Downloading';
+  String get breqStatusDownloading => 'Descargando';
 
   @override
-  String get breqStatusImporting => 'Importing';
+  String get breqStatusImporting => 'Importando';
 
   @override
-  String get breqStatusNeedsReview => 'Needs review';
+  String get breqStatusNeedsReview => 'Requiere revisión';
 
   @override
-  String get breqStatusAvailable => 'Available';
+  String get breqStatusAvailable => 'Disponible';
 
   @override
-  String get breqStatusFailed => 'Failed';
+  String get breqStatusFailed => 'Fallida';
 
   @override
-  String get breqWaitingApproval => 'Waiting for approval';
+  String get breqWaitingApproval => 'Esperando aprobación';
 
   @override
-  String get breqWaitingRelease => 'Waiting for a release to be picked';
+  String get breqWaitingRelease => 'Esperando a que se elija una release';
 
   @override
-  String get breqLookingForRelease => 'Looking for a release';
+  String get breqLookingForRelease => 'Buscando una release';
 
   @override
-  String get breqStartingDownload => 'Starting the download';
+  String get breqStartingDownload => 'Iniciando la descarga';
 
   @override
-  String get breqAddingToLibrary => 'Adding to the library';
+  String get breqAddingToLibrary => 'Añadiendo a la biblioteca';
 
   @override
-  String get breqWaitingCheck => 'Waiting for a manual check';
+  String get breqWaitingCheck => 'Esperando una revisión manual';
 
   @override
-  String get breqReady => 'Ready in your library';
+  String get breqReady => 'Listo en tu biblioteca';
 
   @override
-  String get breqSomethingWrong => 'Something went wrong';
+  String get breqSomethingWrong => 'Algo ha ido mal';
 
   @override
-  String get breqShowHidden => 'Show hidden';
+  String get breqShowHidden => 'Mostrar ocultas';
 
   @override
-  String get yirShareWeek => 'Share your week';
+  String get yirShareWeek => 'Comparte tu semana';
 
   @override
-  String get yirShareMonth => 'Share your month';
+  String get yirShareMonth => 'Comparte tu mes';
 
   @override
-  String get yirShareYear => 'Share your year';
+  String get yirShareYear => 'Comparte tu año';
 
   @override
-  String get yirTotalTime => 'Total time';
+  String get yirTotalTime => 'Tiempo total';
 
   @override
-  String get yirDailyAverage => 'Daily average';
+  String get yirDailyAverage => 'Media diaria';
 
   @override
-  String get yirSessions => 'Sessions';
+  String get yirSessions => 'Sesiones';
 
   @override
-  String get yirParts => 'What\'s on it';
+  String get yirParts => 'Qué incluye';
 
   @override
-  String get yirPartsHint => 'Drag to change the order';
+  String get yirPartsHint => 'Arrastra para cambiar el orden';
 
   @override
-  String get yirNumbers => 'Numbers';
+  String get yirNumbers => 'Cifras';
 
   @override
-  String get yirChart => 'Chart';
+  String get yirChart => 'Gráfico';
 
   @override
-  String get yirHowManyBooks => 'How many books';
+  String get yirHowManyBooks => 'Cuántos libros';
 
   @override
-  String get yirBackground => 'Background';
+  String get yirBackground => 'Fondo';
 
   @override
   String get yirBackgroundColor => 'Color';
 
   @override
-  String get yirBackgroundCover => 'Book cover';
+  String get yirBackgroundCover => 'Portada';
 
   @override
-  String get yirBackgroundPlain => 'Plain';
+  String get yirBackgroundPlain => 'Liso';
 
   @override
-  String get yirOwnTitle => 'Your own title';
+  String get yirOwnTitle => 'Tu propio título';
 
   @override
-  String get yirBookOrder => 'Book order';
+  String get yirBookOrder => 'Orden de los libros';
 
   @override
-  String get yirOrderTime => 'Most time';
+  String get yirOrderTime => 'Más tiempo';
 
   @override
-  String get yirOrderRating => 'Your rating';
+  String get yirOrderRating => 'Tu valoración';
 
   @override
-  String get yirOrderMine => 'My order';
+  String get yirOrderMine => 'Mi orden';
 
   @override
-  String get yirArrangeBooks => 'Arrange books';
+  String get yirArrangeBooks => 'Ordenar libros';
 
   @override
-  String get yirArrangeHint => 'Drag your favorites to the top';
+  String get yirArrangeHint => 'Arrastra tus favoritos arriba';
 
   @override
-  String get yirMoveToTop => 'Move to top';
+  String get yirMoveToTop => 'Mover arriba';
 
   @override
-  String get yirShareStats => 'Share your stats';
+  String get yirShareStats => 'Comparte tus estadísticas';
 
   @override
-  String get yirWeek => 'Week';
+  String get yirWeek => 'Semana';
 
   @override
-  String get yirMonth => 'Month';
+  String get yirMonth => 'Mes';
 
   @override
-  String get yirYear => 'Year';
+  String get yirYear => 'Año';
 
   @override
-  String get yirPastWeek => 'Past 7 days';
+  String get yirPastWeek => 'Últimos 7 días';
 
   @override
-  String get yirPastMonth => 'Past 30 days';
+  String get yirPastMonth => 'Últimos 30 días';
 
   @override
-  String get yirPastYear => 'Past 12 months';
+  String get yirPastYear => 'Últimos 12 meses';
 
   @override
-  String get yirWeekInReview => 'Week in Review';
+  String get yirWeekInReview => 'Resumen de la semana';
 
   @override
-  String get yirMonthInReview => 'Month in Review';
+  String get yirMonthInReview => 'Resumen del mes';
 
   @override
-  String get yirLayoutDays => 'Days';
+  String get yirLayoutDays => 'Días';
 
   @override
-  String get yirTopDay => 'Busiest day';
+  String get yirTopDay => 'Día más activo';
 
   @override
-  String get yirBooks => 'Books';
+  String get yirBooks => 'Libros';
 
   @override
-  String get yirLoadFailedHere => 'Couldn\'t load your stats';
+  String get yirLoadFailedHere => 'No se han podido cargar tus estadísticas';
 
   @override
-  String get yirNothingHere => 'Nothing in these dates yet';
+  String get yirNothingHere => 'Aún no hay nada en estas fechas';
 
   @override
   String yirBooksCount(int n) {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
-      other: '$n books',
-      one: '1 book',
+      other: '$n libros',
+      one: '1 libro',
     );
     return '$_temp0';
   }
@@ -2871,8 +2891,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
-      other: 'minutes listened',
-      one: 'minute listened',
+      other: 'minutos escuchados',
+      one: 'minuto escuchado',
     );
     return '$_temp0';
   }
@@ -2882,8 +2902,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
-      other: 'minutes read',
-      one: 'minute read',
+      other: 'minutos leídos',
+      one: 'minuto leído',
     );
     return '$_temp0';
   }
@@ -2893,137 +2913,137 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
-      other: 'minutes listening and reading',
-      one: 'minute listening and reading',
+      other: 'minutos de escucha y lectura',
+      one: 'minuto de escucha y lectura',
     );
     return '$_temp0';
   }
 
   @override
-  String get yirLayout => 'Layout';
+  String get yirLayout => 'Diseño';
 
   @override
-  String get yirLayoutHighlights => 'Highlights';
+  String get yirLayoutHighlights => 'Destacados';
 
   @override
-  String get yirLayoutCovers => 'Covers';
+  String get yirLayoutCovers => 'Portadas';
 
   @override
-  String get yirLayoutTopBooks => 'Top books';
+  String get yirLayoutTopBooks => 'Mejores libros';
 
   @override
-  String get yirLayoutMonths => 'Months';
+  String get yirLayoutMonths => 'Meses';
 
   @override
-  String get yirShape => 'Shape';
+  String get yirShape => 'Forma';
 
   @override
-  String get yirShapeSquare => 'Square';
+  String get yirShapeSquare => 'Cuadrada';
 
   @override
-  String get yirShapeTall => 'Tall';
+  String get yirShapeTall => 'Alta';
 
   @override
   String get yirColor => 'Color';
 
   @override
-  String get yirColorApp => 'App color';
+  String get yirColorApp => 'Color de la app';
 
   @override
-  String get yirLightBackground => 'Light background';
+  String get yirLightBackground => 'Fondo claro';
 
   @override
-  String get yirShow => 'Show';
+  String get yirShow => 'Mostrar';
 
   @override
-  String get yirShowSplit => 'Listening and reading split';
+  String get yirShowSplit => 'Reparto de escucha y lectura';
 
   @override
-  String get yirShowMark => 'Absorb name';
+  String get yirShowMark => 'Nombre de Karbook';
 
   @override
-  String get yirCount => 'Count';
+  String get yirCount => 'Contar';
 
   @override
-  String get yirCountAll => 'Everything';
+  String get yirCountAll => 'Todo';
 
   @override
-  String get yirCountListening => 'Listening';
+  String get yirCountListening => 'Escucha';
 
   @override
-  String get yirCountReading => 'Reading';
+  String get yirCountReading => 'Lectura';
 
   @override
-  String get yirCountPodcasts => 'Count podcasts';
+  String get yirCountPodcasts => 'Contar podcasts';
 
   @override
-  String get yirShortBooks => 'Leave out short books';
+  String get yirShortBooks => 'Excluir libros cortos';
 
   @override
   String get yirShortBooksHelp =>
-      'Books with less time than this are left out.';
+      'Se excluyen los libros con menos tiempo que este.';
 
   @override
-  String get yirShortOff => 'Keep all';
+  String get yirShortOff => 'Incluir todos';
 
   @override
-  String get yirHoursListened => 'hours listened';
+  String get yirHoursListened => 'horas escuchadas';
 
   @override
-  String get yirHoursRead => 'hours read';
+  String get yirHoursRead => 'horas leídas';
 
   @override
-  String get yirHoursBoth => 'hours listening and reading';
+  String get yirHoursBoth => 'horas de escucha y lectura';
 
   @override
-  String get yirBooksFinished => 'Books finished';
+  String get yirBooksFinished => 'Libros terminados';
 
   @override
-  String get yirDaysActive => 'Days active';
+  String get yirDaysActive => 'Días activos';
 
   @override
-  String get yirLongestStreak => 'Longest streak';
+  String get yirLongestStreak => 'Racha más larga';
 
   @override
-  String get yirTopMonth => 'Top month';
+  String get yirTopMonth => 'Mejor mes';
 
   @override
-  String get yirListened => 'Listened';
+  String get yirListened => 'Escuchado';
 
   @override
-  String get yirTopAuthors => 'Top authors';
+  String get yirTopAuthors => 'Autores principales';
 
   @override
-  String get yirTopBook => 'Top book';
+  String get yirTopBook => 'Libro principal';
 
   @override
-  String get yirBooksListened => 'Books listened';
+  String get yirBooksListened => 'Libros escuchados';
 
   @override
-  String get yirTopNarrator => 'Top narrator';
+  String get yirTopNarrator => 'Narrador principal';
 
   @override
-  String get yirLongestFinished => 'Longest finished';
+  String get yirLongestFinished => 'Terminado más largo';
 
   @override
-  String get yirShare => 'Share';
+  String get yirShare => 'Compartir';
 
   @override
-  String get yirSavePicture => 'Save picture';
+  String get yirSavePicture => 'Guardar imagen';
 
   @override
-  String get yirSaved => 'Saved to Downloads';
+  String get yirSaved => 'Guardado en Descargas';
 
   @override
-  String get yirPictureFailed => 'Couldn\'t make the picture';
+  String get yirPictureFailed => 'No se ha podido crear la imagen';
 
   @override
   String get yirMissingWeeks =>
-      'Some weeks didn\'t load, so the times may be short.';
+      'Algunas semanas no se han cargado, así que los tiempos pueden quedarse cortos.';
 
   @override
   String yirUnderMinutes(int n) {
-    return 'Under $n min';
+    return 'Menos de $n min';
   }
 
   @override
@@ -3031,8 +3051,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
-      other: 'Under $n hours',
-      one: 'Under 1 hour',
+      other: 'Menos de $n horas',
+      one: 'Menos de 1 hora',
     );
     return '$_temp0';
   }
@@ -3042,8 +3062,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
-      other: '$n days',
-      one: '1 day',
+      other: '$n días',
+      one: '1 día',
     );
     return '$_temp0';
   }
@@ -3053,177 +3073,178 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
-      other: '$n books finished',
-      one: '1 book finished',
+      other: '$n libros terminados',
+      one: '1 libro terminado',
     );
     return '$_temp0';
   }
 
   @override
   String yirDurH(int h) {
-    return '${h}h';
+    return '$h h';
   }
 
   @override
   String yirDurHM(int h, int m) {
-    return '${h}h ${m}m';
+    return '$h h $m min';
   }
 
   @override
   String yirDurM(int m) {
-    return '${m}m';
+    return '$m min';
   }
 
   @override
-  String get breqSort => 'Sort';
+  String get breqSort => 'Ordenar';
 
   @override
-  String get breqSortStatus => 'By status';
+  String get breqSortStatus => 'Por estado';
 
   @override
-  String get breqSortDate => 'By date';
+  String get breqSortDate => 'Por fecha';
 
   @override
-  String get breqHidden => 'Hidden';
+  String get breqHidden => 'Ocultas';
 
   @override
-  String get breqMineEmpty => 'You haven\'t requested any books yet.';
+  String get breqMineEmpty => 'Aún no has pedido ningún libro.';
 
   @override
-  String get breqAllEmpty => 'No requests yet.';
+  String get breqAllEmpty => 'Aún no hay peticiones.';
 
   @override
-  String get breqLoadFailed => 'Couldn\'t load requests.';
+  String get breqLoadFailed => 'No se han podido cargar las peticiones.';
 
   @override
-  String get breqLoadMore => 'Load more';
+  String get breqLoadMore => 'Cargar más';
 
   @override
-  String get breqApprove => 'Approve';
+  String get breqApprove => 'Aprobar';
 
   @override
-  String get breqReject => 'Reject';
+  String get breqReject => 'Rechazar';
 
   @override
-  String get breqCancel => 'Cancel request';
+  String get breqCancel => 'Cancelar petición';
 
   @override
-  String get breqHide => 'Hide from my list';
+  String get breqHide => 'Ocultar de mi lista';
 
   @override
-  String get breqUnhide => 'Show in my list';
+  String get breqUnhide => 'Mostrar en mi lista';
 
   @override
-  String get breqLeave => 'Leave request';
+  String get breqLeave => 'Abandonar petición';
 
   @override
-  String get breqDelete => 'Delete request';
+  String get breqDelete => 'Borrar petición';
 
   @override
-  String get breqOpenBook => 'Open book';
+  String get breqOpenBook => 'Abrir libro';
 
   @override
-  String get breqInLibraryAction => 'Already in the library';
+  String get breqInLibraryAction => 'Ya está en la biblioteca';
 
   @override
-  String get breqInLibraryTitle => 'Already in the library';
+  String get breqInLibraryTitle => 'Ya está en la biblioteca';
 
   @override
   String get breqInLibraryBody =>
-      'Pick the book that fills this request. The request is closed and any download for it is stopped.';
+      'Elige el libro que cubre esta petición. La petición se cierra y se detiene cualquier descarga asociada.';
 
   @override
-  String get breqInLibraryNothing => 'No books found';
+  String get breqInLibraryNothing => 'No se han encontrado libros';
 
   @override
-  String get breqInLibraryConfirm => 'Close request';
+  String get breqInLibraryConfirm => 'Cerrar petición';
 
   @override
-  String get breqInLibraryToast => 'Request closed';
+  String get breqInLibraryToast => 'Petición cerrada';
 
   @override
   String get breqCancelConfirm =>
-      'Cancel this request? A download in progress stops too.';
+      '¿Cancelar esta petición? La descarga en curso también se detendrá.';
 
   @override
-  String get breqDeleteConfirm => 'Delete this request? This can\'t be undone.';
+  String get breqDeleteConfirm =>
+      '¿Borrar esta petición? No se puede deshacer.';
 
   @override
-  String get breqRejectTitle => 'Reject request';
+  String get breqRejectTitle => 'Rechazar petición';
 
   @override
-  String get breqRejectReason => 'Reason (optional)';
+  String get breqRejectReason => 'Motivo (opcional)';
 
   @override
-  String get breqApproveTitle => 'Approve request';
+  String get breqApproveTitle => 'Aprobar petición';
 
   @override
   String get breqApproveLibraryNeeded =>
-      'Choose the library this book goes into.';
+      'Elige la biblioteca a la que irá este libro.';
 
   @override
-  String get breqApprovedToast => 'Request approved';
+  String get breqApprovedToast => 'Petición aprobada';
 
   @override
-  String get breqRejectedToast => 'Request rejected';
+  String get breqRejectedToast => 'Petición rechazada';
 
   @override
-  String get breqCancelledToast => 'Request cancelled';
+  String get breqCancelledToast => 'Petición cancelada';
 
   @override
-  String get breqHiddenToast => 'Hidden from your list';
+  String get breqHiddenToast => 'Oculta de tu lista';
 
   @override
-  String get breqRestoredToast => 'Back on your list';
+  String get breqRestoredToast => 'De vuelta en tu lista';
 
   @override
-  String get breqDeletedToast => 'Request deleted';
+  String get breqDeletedToast => 'Petición borrada';
 
   @override
-  String get breqLeftToast => 'You left this request';
+  String get breqLeftToast => 'Has abandonado esta petición';
 
   @override
-  String get breqActionFailed => 'Couldn\'t update the request';
+  String get breqActionFailed => 'No se ha podido actualizar la petición';
 
   @override
-  String get breqFactRequestedBy => 'Requested by';
+  String get breqFactRequestedBy => 'Pedido por';
 
   @override
-  String get breqFactRequestedOn => 'Requested on';
+  String get breqFactRequestedOn => 'Pedido el';
 
   @override
-  String get breqFactLibrary => 'Library';
+  String get breqFactLibrary => 'Biblioteca';
 
   @override
-  String get breqFactDecidedBy => 'Decided by';
+  String get breqFactDecidedBy => 'Decidido por';
 
   @override
-  String get breqFactNote => 'Note from the requester';
+  String get breqFactNote => 'Nota de quien lo pide';
 
   @override
-  String get breqFactDecisionNote => 'Decision note';
+  String get breqFactDecisionNote => 'Nota de la decisión';
 
   @override
-  String get breqFactAlsoWanted => 'Also wanted by';
+  String get breqFactAlsoWanted => 'También lo quiere';
 
   @override
-  String get breqLibraryCta => 'Request a book';
+  String get breqLibraryCta => 'Pedir un libro';
 
   @override
   String get breqSettingsSubtitle =>
-      'Ask for books the library does not have yet';
+      'Pide libros que aún no estén en la biblioteca';
 
   @override
-  String get navHoldBookRequests => 'Book requests';
+  String get navHoldBookRequests => 'Peticiones de libros';
 
   @override
   String breqLibraryDefault(String library) {
-    return 'Default ($library)';
+    return 'Predeterminada ($library)';
   }
 
   @override
   String breqFailedReason(String reason) {
-    return 'Couldn\'t send the request: $reason';
+    return 'No se ha podido enviar la petición: $reason';
   }
 
   @override
@@ -3231,45 +3252,45 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books',
-      one: '1 book',
+      other: '$count libros',
+      one: '1 libro',
     );
     return '$_temp0';
   }
 
   @override
   String breqDownloadingPercent(int percent) {
-    return 'Downloading, $percent%';
+    return 'Descargando, $percent%';
   }
 
   @override
   String breqAddedTo(String library) {
-    return 'Added to $library';
+    return 'Añadido a $library';
   }
 
   @override
   String breqRejectedWithNote(String note) {
-    return 'Rejected: $note';
+    return 'Rechazada: $note';
   }
 
   @override
   String breqFailedWithReason(String reason) {
-    return 'Failed: $reason';
+    return 'Fallida: $reason';
   }
 
   @override
   String breqRequestedBy(String name) {
-    return 'Requested by $name';
+    return 'Pedido por $name';
   }
 
   @override
   String breqActionFailedReason(String reason) {
-    return 'Couldn\'t update the request: $reason';
+    return 'No se ha podido actualizar la petición: $reason';
   }
 
   @override
   String breqFooterCta(String query) {
-    return 'Request \"$query\"';
+    return 'Pedir \"$query\"';
   }
 
   @override
@@ -3277,206 +3298,209 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count requests',
-      one: '1 request',
-      zero: 'No requests',
+      other: '$count peticiones',
+      one: '1 petición',
+      zero: 'Sin peticiones',
     );
     return '$_temp0';
   }
 
   @override
-  String get breqFindRelease => 'Find a release';
+  String get breqFindRelease => 'Buscar una release';
 
   @override
-  String get breqTryAnotherRelease => 'Try another release';
+  String get breqTryAnotherRelease => 'Probar otra release';
 
   @override
-  String get breqApproveAndFind => 'Approve and find a release';
+  String get breqApproveAndFind => 'Aprobar y buscar release';
 
   @override
-  String get breqReviewButton => 'Review download';
+  String get breqReviewButton => 'Revisar descarga';
 
   @override
-  String get breqStopDownload => 'Stop download';
+  String get breqStopDownload => 'Detener descarga';
 
   @override
   String get breqStopDownloadConfirm =>
-      'Stop this download? The request goes back to approved so another release can be picked.';
+      '¿Detener esta descarga? La petición vuelve a aprobada para poder elegir otra release.';
 
   @override
-  String get breqDiscardImport => 'Discard download';
+  String get breqDiscardImport => 'Descartar descarga';
 
   @override
   String get breqDiscardConfirm =>
-      'Discard this download? The request is marked failed and can be tried again with another release.';
+      '¿Descartar esta descarga? La petición se marca como fallida y se puede reintentar con otra release.';
 
   @override
-  String get breqFileAnyway => 'Add to library';
+  String get breqFileAnyway => 'Añadir a la biblioteca';
 
   @override
-  String get breqFiledToast => 'Added to the library';
+  String get breqFiledToast => 'Añadido a la biblioteca';
 
   @override
-  String get breqDiscardedToast => 'Download discarded';
+  String get breqDiscardedToast => 'Descarga descartada';
 
   @override
-  String get breqStoppedToast => 'Download stopped';
+  String get breqStoppedToast => 'Descarga detenida';
 
   @override
-  String get breqGrabTitle => 'Download this release?';
+  String get breqGrabTitle => '¿Descargar esta release?';
 
   @override
-  String get breqGrab => 'Download';
+  String get breqGrab => 'Descargar';
 
   @override
-  String get breqGrabbed => 'Download started';
+  String get breqGrabbed => 'Descarga iniciada';
 
   @override
-  String get breqGrabFailed => 'Couldn\'t start that download';
+  String get breqGrabFailed => 'No se ha podido iniciar esa descarga';
 
   @override
   String get breqReleaseVipWarning =>
-      'This tracker only lets VIP accounts download it.';
+      'Este tracker solo permite descargarlo a cuentas VIP.';
 
   @override
   String get breqReleaseNoBookFile =>
-      'This release has no book file BookOrbit can add to a library.';
+      'Esta release no tiene ningún archivo de libro que BookOrbit pueda añadir a una biblioteca.';
 
   @override
   String get breqReleaseCheckFailed =>
-      'Couldn\'t check what\'s in this release. Try again or pick another one.';
+      'No se ha podido comprobar el contenido de esta release. Inténtalo de nuevo o elige otra.';
 
   @override
-  String get breqCheckingRelease => 'Checking the files...';
+  String get breqCheckingRelease => 'Comprobando los archivos...';
 
   @override
-  String get breqSearchAgain => 'Search again';
+  String get breqSearchAgain => 'Buscar de nuevo';
 
   @override
-  String get breqSearchTerms => 'Search terms';
+  String get breqSearchTerms => 'Términos de búsqueda';
 
   @override
-  String get breqIsbnHint => 'Leave empty to search by title and author';
+  String get breqIsbnHint => 'Déjalo vacío para buscar por título y autor';
 
   @override
   String get breqSearchingIndexers =>
-      'Searching your indexers. This can take up to a minute.';
+      'Buscando en tus indexadores. Puede tardar hasta un minuto.';
 
   @override
-  String get breqReleasesFailed => 'Couldn\'t search for releases.';
+  String get breqReleasesFailed => 'No se han podido buscar releases.';
 
   @override
-  String get breqNoSourcesSetUp => 'No search sources are set up in BookOrbit.';
+  String get breqNoSourcesSetUp =>
+      'No hay fuentes de búsqueda configuradas en BookOrbit.';
 
   @override
   String get breqNoSourcesOn =>
-      'Every search source is switched off in BookOrbit.';
+      'Todas las fuentes de búsqueda están desactivadas en BookOrbit.';
 
   @override
   String get breqNoSourceCarries =>
-      'None of your search sources carry this kind of book.';
+      'Ninguna de tus fuentes de búsqueda ofrece este tipo de libro.';
 
   @override
-  String get breqNoReleases => 'No releases found. Try different search terms.';
+  String get breqNoReleases =>
+      'No se han encontrado releases. Prueba otros términos de búsqueda.';
 
   @override
-  String get breqFromCache => 'from a recent search';
+  String get breqFromCache => 'de una búsqueda reciente';
 
   @override
-  String get breqIndexerUnauthorized => 'sign-in failed';
+  String get breqIndexerUnauthorized => 'error de acceso';
 
   @override
-  String get breqIndexerThrottled => 'busy';
+  String get breqIndexerThrottled => 'ocupado';
 
   @override
-  String get breqIndexerTimeout => 'timed out';
+  String get breqIndexerTimeout => 'sin respuesta';
 
   @override
-  String get breqIndexerUnreachable => 'unreachable';
+  String get breqIndexerUnreachable => 'inaccesible';
 
   @override
-  String get breqIndexerNoMedium => 'does not carry this';
+  String get breqIndexerNoMedium => 'no ofrece este tipo';
 
   @override
-  String get breqIndexerError => 'failed';
+  String get breqIndexerError => 'con error';
 
   @override
-  String get breqSortBest => 'Best match';
+  String get breqSortBest => 'Mejor coincidencia';
 
   @override
   String get breqSortSeeders => 'Seeders';
 
   @override
-  String get breqSortSize => 'Size';
+  String get breqSortSize => 'Tamaño';
 
   @override
-  String get breqSortNewest => 'Newest';
+  String get breqSortNewest => 'Más recientes';
 
   @override
   String get breqFreeleech => 'Freeleech';
 
   @override
-  String get breqVipOnly => 'VIP only';
+  String get breqVipOnly => 'Solo VIP';
 
   @override
-  String get breqAlreadyGrabbed => 'Downloaded before';
+  String get breqAlreadyGrabbed => 'Ya descargada';
 
   @override
   String get breqReasonIsbn => 'ISBN';
 
   @override
-  String get breqReasonTitle => 'Title';
+  String get breqReasonTitle => 'Título';
 
   @override
-  String get breqReasonAuthor => 'Author';
+  String get breqReasonAuthor => 'Autor';
 
   @override
-  String get breqReasonUnknownFormat => 'Unknown format';
+  String get breqReasonUnknownFormat => 'Formato desconocido';
 
   @override
-  String get breqReasonExpectedSize => 'Size';
+  String get breqReasonExpectedSize => 'Tamaño';
 
   @override
-  String get breqReasonSuspiciousSize => 'Unusual size';
+  String get breqReasonSuspiciousSize => 'Tamaño inusual';
 
   @override
   String get breqReasonFreeleech => 'Freeleech';
 
   @override
-  String get breqReasonSeveralBooks => 'Several books';
+  String get breqReasonSeveralBooks => 'Varios libros';
 
   @override
-  String get breqReviewTitle => 'Download waiting for a check';
+  String get breqReviewTitle => 'Descarga pendiente de revisión';
 
   @override
-  String get breqReviewFailed => 'Couldn\'t load the download details.';
+  String get breqReviewFailed =>
+      'No se han podido cargar los datos de la descarga.';
 
   @override
   String get breqReviewDockGone =>
-      'The downloaded files are no longer in the Book Dock.';
+      'Los archivos descargados ya no están en Book Dock.';
 
   @override
   String get breqReviewNoLibrary =>
-      'This request has no library to add the book to.';
+      'Esta petición no tiene biblioteca a la que añadir el libro.';
 
   @override
   String breqGrabFailedReason(String reason) {
-    return 'Couldn\'t start that download: $reason';
+    return 'No se ha podido iniciar esa descarga: $reason';
   }
 
   @override
   String breqReleaseCheckFailedReason(String reason) {
-    return 'Couldn\'t check what\'s in this release: $reason';
+    return 'No se ha podido comprobar el contenido de esta release: $reason';
   }
 
   @override
   String breqReleasesFailedReason(String reason) {
-    return 'Couldn\'t search for releases: $reason';
+    return 'No se han podido buscar releases: $reason';
   }
 
   @override
   String breqReviewFailedReason(String reason) {
-    return 'Couldn\'t load the download details: $reason';
+    return 'No se han podido cargar los datos de la descarga: $reason';
   }
 
   @override
@@ -3486,7 +3510,7 @@ class AppLocalizationsEs extends AppLocalizations {
       locale: localeName,
       other: '$count releases',
       one: '1 release',
-      zero: 'No releases',
+      zero: 'Sin releases',
     );
     return '$_temp0';
   }
@@ -3496,8 +3520,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count files',
-      one: '1 file',
+      other: '$count archivos',
+      one: '1 archivo',
     );
     return '$_temp0';
   }
@@ -3507,8 +3531,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count files',
-      one: '1 file',
+      other: '$count archivos',
+      one: '1 archivo',
     );
     return '$_temp0';
   }
@@ -3520,12 +3544,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String breqScore(int score) {
-    return 'Score $score';
+    return 'Puntuación $score';
   }
 
   @override
   String breqReasonPreferredFormat(String format) {
-    return 'Preferred $format';
+    return '$format preferido';
   }
 
   @override
@@ -3540,163 +3564,164 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String breqReviewScore(int score, int threshold) {
-    return 'Match score $score. Downloads scoring $threshold or more are added on their own.';
+    return 'Puntuación de coincidencia $score. Las descargas con $threshold o más se añaden solas.';
   }
 
   @override
   String breqReviewRequested(String value) {
-    return 'Requested: $value';
+    return 'Pedido: $value';
   }
 
   @override
   String breqReviewImported(String value) {
-    return 'Downloaded: $value';
+    return 'Descargado: $value';
   }
 
   @override
-  String get breqKindBoth => 'Both';
+  String get breqKindBoth => 'Ambos';
 
   @override
-  String get breqEbookLibrary => 'E-book library';
+  String get breqEbookLibrary => 'Biblioteca de ebooks';
 
   @override
-  String get breqAudiobookLibrary => 'Audiobook library';
+  String get breqAudiobookLibrary => 'Biblioteca de audiolibros';
 
   @override
-  String get breqRequestBoth => 'Request both';
+  String get breqRequestBoth => 'Pedir ambos';
 
   @override
-  String get breqAddMeToBoth => 'Add me to both';
+  String get breqAddMeToBoth => 'Apuntarme a ambos';
 
   @override
-  String get breqRequestEbook => 'Request e-book';
+  String get breqRequestEbook => 'Pedir ebook';
 
   @override
-  String get breqRequestAudiobook => 'Request audiobook';
+  String get breqRequestAudiobook => 'Pedir audiolibro';
 
   @override
-  String get breqAddMeEbook => 'Add me to the e-book request';
+  String get breqAddMeEbook => 'Apuntarme a la petición del ebook';
 
   @override
-  String get breqAddMeAudiobook => 'Add me to the audiobook request';
+  String get breqAddMeAudiobook => 'Apuntarme a la petición del audiolibro';
 
   @override
-  String get breqPairSubmitted => 'Requested the e-book and the audiobook';
+  String get breqPairSubmitted => 'Has pedido el ebook y el audiolibro';
 
   @override
   String get breqPairOneJoined =>
-      'Requested both. One was already on its way, so you were added to that request';
+      'Has pedido ambos. Uno ya estaba en marcha, así que te has sumado a esa petición';
 
   @override
-  String get breqJoinedBoth => 'Added you to both requests';
+  String get breqJoinedBoth => 'Te has sumado a ambas peticiones';
 
   @override
   String get breqJoinsOwned =>
-      'Requested. It will join the copy already in your library';
+      'Pedido. Se unirá a la copia que ya hay en tu biblioteca';
 
   @override
-  String get speedBookmarkInControls => 'Speed & bookmark in media controls';
+  String get speedBookmarkInControls =>
+      'Velocidad y marcador en controles multimedia';
 
   @override
   String get speedBookmarkOnSubtitle =>
-      'On - notification shows speed & bookmark; chapter skip stays in Android Auto';
+      'Sí: la notificación muestra velocidad y marcador; el salto de capítulo sigue en Android Auto';
 
   @override
   String get speedBookmarkOffSubtitle =>
-      'Off - notification shows chapter skip; speed & bookmark stay in Android Auto';
+      'No: la notificación muestra el salto de capítulo; velocidad y marcador siguen en Android Auto';
 
   @override
-  String get lockSeekBar => 'Lock the seek bar';
+  String get lockSeekBar => 'Bloquear barra de avance';
 
   @override
   String get lockSeekBarOnSubtitle =>
-      'On - the scrubber in the notification, lockscreen and car shows progress but can\'t be dragged';
+      'Sí: la barra de la notificación, la pantalla de bloqueo y el coche muestra el progreso pero no se puede arrastrar';
 
   @override
   String get lockSeekBarOffSubtitle =>
-      'Off - drag the scrubber in the notification, lockscreen and car to jump around';
+      'No: arrastra la barra de la notificación, la pantalla de bloqueo y el coche para moverte';
 
   @override
-  String get autoRewindOnResume => 'Auto-rewind on resume';
+  String get autoRewindOnResume => 'Retroceder al reanudar';
 
   @override
   String autoRewindOnSubtitle(String min, String max) {
-    return 'On - ${min}s to ${max}s based on pause length';
+    return 'Sí: de ${min}s a ${max}s según la duración de la pausa';
   }
 
   @override
-  String get autoRewindOffSubtitle => 'Off';
+  String get autoRewindOffSubtitle => 'No';
 
   @override
-  String get rewindRange => 'Rewind range';
+  String get rewindRange => 'Rango de retroceso';
 
   @override
-  String get rewindAfterPausedFor => 'Rewind after paused for';
+  String get rewindAfterPausedFor => 'Retroceder tras una pausa de';
 
   @override
-  String get rewindAnyPause => 'Any pause';
+  String get rewindAnyPause => 'Cualquier pausa';
 
   @override
-  String get rewindAlwaysLabel => 'Always';
+  String get rewindAlwaysLabel => 'Siempre';
 
   @override
   String get rewindAlwaysDescription =>
-      'Rewinds every time you resume, even after quick interruptions';
+      'Retrocede cada vez que reanudas, incluso tras interrupciones breves';
 
   @override
   String rewindAfterDescription(String seconds) {
-    return 'Only rewinds if paused for $seconds+ seconds';
+    return 'Solo retrocede si la pausa dura $seconds segundos o más';
   }
 
   @override
-  String get chapterBarrier => 'Chapter barrier';
+  String get chapterBarrier => 'Límite de capítulo';
 
   @override
   String get chapterBarrierSubtitle =>
-      'Don\'t auto-rewind past the start of the current chapter';
+      'No retroceder más allá del inicio del capítulo actual';
 
   @override
-  String get rewindInstant => 'Instant';
+  String get rewindInstant => 'Al instante';
 
   @override
   String rewindPause(String duration) {
-    return '$duration pause';
+    return 'Pausa de $duration';
   }
 
   @override
-  String get rewindNoRewind => 'no rewind';
+  String get rewindNoRewind => 'sin retroceso';
 
   @override
   String rewindSeconds(String seconds) {
-    return '${seconds}s rewind';
+    return 'retroceso de ${seconds}s';
   }
 
   @override
-  String get sectionSleepTimer => 'Sleep Timer';
+  String get sectionSleepTimer => 'Temporizador de apagado';
 
   @override
-  String get sleep => 'Sleep';
+  String get sleep => 'Dormir';
 
   @override
-  String get sleepTimer => 'Sleep Timer';
+  String get sleepTimer => 'Temporizador de apagado';
 
   @override
-  String get shakeDuringSleepTimer => 'Shake during sleep timer';
+  String get shakeDuringSleepTimer => 'Agitar durante el temporizador';
 
   @override
-  String get shakeOff => 'Off';
+  String get shakeOff => 'No';
 
   @override
-  String get shakeAddTime => 'Add Time';
+  String get shakeAddTime => 'Añadir tiempo';
 
   @override
-  String get shakeReset => 'Reset';
+  String get shakeReset => 'Reiniciar';
 
   @override
-  String get shakeAdds => 'Shake adds';
+  String get shakeAdds => 'Agitar añade';
 
   @override
-  String get sleepAddAmount => 'Add time amount';
+  String get sleepAddAmount => 'Tiempo que se añade';
 
   @override
   String shakeAddsValue(int minutes) {
@@ -3704,54 +3729,55 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get shakeSensitivity => 'Shake sensitivity';
+  String get shakeSensitivity => 'Sensibilidad al agitar';
 
   @override
-  String get shakeSensitivityVeryLow => 'Very low';
+  String get shakeSensitivityVeryLow => 'Muy baja';
 
   @override
-  String get shakeSensitivityLow => 'Low';
+  String get shakeSensitivityLow => 'Baja';
 
   @override
-  String get shakeSensitivityMedium => 'Medium';
+  String get shakeSensitivityMedium => 'Media';
 
   @override
-  String get shakeSensitivityHigh => 'High';
+  String get shakeSensitivityHigh => 'Alta';
 
   @override
-  String get shakeSensitivityVeryHigh => 'Very high';
+  String get shakeSensitivityVeryHigh => 'Muy alta';
 
   @override
-  String get buttonDuringSleepTimer => 'Headphone button during wind-down';
+  String get buttonDuringSleepTimer =>
+      'Botón de auriculares al final del temporizador';
 
   @override
   String get buttonDuringSleepTimerHint =>
-      'In the final wind-down moments, one press resets the timer instead of pausing. Double press still skips.';
+      'En los últimos momentos, una pulsación reinicia el temporizador en vez de pausar. La doble pulsación sigue saltando.';
 
   @override
-  String get resetTimerOnPause => 'Reset timer on pause';
+  String get resetTimerOnPause => 'Reiniciar temporizador al pausar';
 
   @override
   String get resetTimerOnPauseOnSubtitle =>
-      'Timer restarts from full duration when you resume';
+      'El temporizador vuelve a la duración completa al reanudar';
 
   @override
   String get resetTimerOnPauseOffSubtitle =>
-      'Timer continues from where it left off';
+      'El temporizador sigue donde se quedó';
 
   @override
-  String get fadeVolumeBeforeSleep => 'Fade volume before sleep';
+  String get fadeVolumeBeforeSleep => 'Bajar volumen antes de apagar';
 
   @override
   String get fadeVolumeOnSubtitle =>
-      'Gradually lowers volume during the last 30 seconds';
+      'Baja el volumen poco a poco en los últimos 30 segundos';
 
   @override
   String get fadeVolumeOffSubtitle =>
-      'Playback stops immediately when timer ends';
+      'La reproducción se detiene de golpe al acabar el temporizador';
 
   @override
-  String get autoSleepTimer => 'Auto sleep timer';
+  String get autoSleepTimer => 'Temporizador automático';
 
   @override
   String autoSleepTimerOnSubtitle(String start, String end, int duration) {
@@ -3760,405 +3786,411 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get autoSleepTimerOffSubtitle =>
-      'Automatically start a sleep timer during a time window';
+      'Activa un temporizador de apagado automáticamente en una franja horaria';
 
   @override
-  String get windowStart => 'Window start';
+  String get windowStart => 'Inicio de la franja';
 
   @override
-  String get windowEnd => 'Window end';
+  String get windowEnd => 'Fin de la franja';
 
   @override
-  String get timerDuration => 'Timer duration';
+  String get timerDuration => 'Duración del temporizador';
 
   @override
-  String get timer => 'Timer';
+  String get timer => 'Temporizador';
 
   @override
-  String get endOfChapter => 'End of Chapter';
+  String get endOfChapter => 'Fin del capítulo';
 
   @override
   String startMinTimer(int minutes) {
-    return 'Start $minutes min timer';
+    return 'Iniciar temporizador de $minutes min';
   }
 
   @override
   String sleepAfterChapters(int count, String label) {
-    return 'Sleep after $count $label';
+    return 'Apagar tras $count $label';
   }
 
   @override
-  String get addMoreTime => 'Add more time';
+  String get addMoreTime => 'Añadir más tiempo';
 
   @override
-  String get cancelTimer => 'Cancel timer';
+  String get cancelTimer => 'Cancelar temporizador';
 
   @override
   String chaptersLeftCount(int count) {
-    return '$count ch left';
+    return 'Quedan $count cap.';
   }
 
   @override
   String chaptersShortCount(int count) {
-    return '$count ch';
+    return '$count cap.';
   }
 
   @override
-  String get sectionDownloadsAndStorage => 'Downloads & Storage';
+  String get sectionDownloadsAndStorage => 'Descargas y almacenamiento';
 
   @override
-  String get downloadOverWifiOnly => 'Download network';
+  String get downloadOverWifiOnly => 'Red para descargas';
 
   @override
-  String get downloadOverWifiOnSubtitle => 'Wi-Fi only';
+  String get downloadOverWifiOnSubtitle => 'Solo Wi-Fi';
 
   @override
-  String get downloadOverWifiOffSubtitle => 'Any connection';
+  String get downloadOverWifiOffSubtitle => 'Cualquier conexión';
 
   @override
-  String get autoDownloadOnWifi => 'Auto-download books you start';
+  String get autoDownloadOnWifi => 'Descargar los libros que empieces';
 
   @override
-  String get autoDownloadOnWifiInfoTitle => 'Auto-Download Books You Start';
+  String get autoDownloadOnWifiInfoTitle => 'Descargar los libros que empieces';
 
   @override
   String get autoDownloadOnWifiInfoContent =>
-      'When you start streaming a book, the full book downloads in the background so you\'ll have it offline without starting the download yourself. These downloads follow your Download network setting above, so set it to Any connection if you want them to run on mobile data too.';
+      'Al empezar a escuchar un libro en streaming, se descarga entero en segundo plano para tenerlo sin conexión sin iniciar tú la descarga. Estas descargas siguen el ajuste Red para descargas de arriba, así que elige Cualquier conexión si quieres que usen también los datos móviles.';
 
   @override
   String get autoDownloadOnWifiOnSubtitle =>
-      'Streamed books download in the background automatically';
+      'Los libros en streaming se descargan solos en segundo plano';
 
   @override
-  String get autoDownloadOnWifiOffSubtitle => 'Off';
+  String get autoDownloadOnWifiOffSubtitle => 'No';
 
   @override
-  String get concurrentDownloads => 'Concurrent downloads';
+  String get concurrentDownloads => 'Descargas simultáneas';
 
   @override
-  String get autoDownload => 'Auto-download';
+  String get autoDownload => 'Descarga automática';
 
   @override
   String get autoDownloadSubtitle =>
-      'Enable per series, podcast, playlist or collection from their detail pages';
+      'Actívala por serie, podcast, lista o colección desde su ficha';
 
   @override
-  String get autoDownloadEnabledFor => 'Turned on for';
+  String get autoDownloadEnabledFor => 'Activada para';
 
   @override
-  String get autoDownloadEnabledForNone => 'Nothing yet';
+  String get autoDownloadEnabledForNone => 'Nada todavía';
 
   @override
-  String get autoDownloadSourceUnnamed => 'Not loaded yet';
+  String get autoDownloadSourceUnnamed => 'Sin cargar aún';
 
   @override
-  String get keepNext => 'Keep next';
+  String get keepNext => 'Mantener siguientes';
 
   @override
-  String get keepNextInfoTitle => 'Keep Next';
+  String get keepNextInfoTitle => 'Mantener siguientes';
 
   @override
   String get keepNextInfoContent =>
-      'The number of items to keep downloaded, including the one you\'re currently listening to. For example, \"Keep next 3\" means the current book plus the next 2 in that series, podcast, playlist or collection will stay downloaded. This applies to every auto-download you turn on.';
+      'Número de elementos que se mantienen descargados, incluido el que estás escuchando. Por ejemplo, \"Mantener siguientes 3\" conserva el libro actual y los 2 siguientes de esa serie, podcast, lista o colección. Se aplica a todas las descargas automáticas que actives.';
 
   @override
-  String get deleteAbsorbedDownloads => 'Delete absorbed downloads';
+  String get deleteAbsorbedDownloads => 'Borrar descargas terminadas';
 
   @override
-  String get deleteAbsorbedDownloadsInfoTitle => 'Delete Absorbed Downloads';
+  String get deleteAbsorbedDownloadsInfoTitle => 'Borrar descargas terminadas';
 
   @override
   String get deleteAbsorbedDownloadsInfoContent =>
-      'When enabled, downloaded books or episodes are automatically deleted from this device after you finish them in Absorb. Finishing an item on the web or another device won’t delete its download here, unless Also when finished elsewhere is turned on.';
+      'Si está activado, los libros o episodios descargados se borran automáticamente de este dispositivo al terminarlos en Karbook. Terminar un elemento en la web o en otro dispositivo no borrará aquí su descarga, salvo que actives También al terminar en otro sitio.';
 
   @override
   String get deleteAbsorbedOnSubtitle =>
-      'Finished items are removed to save space';
+      'Los elementos terminados se eliminan para ahorrar espacio';
 
   @override
-  String get deleteAbsorbedOffSubtitle => 'Off - finished downloads kept';
+  String get deleteAbsorbedOffSubtitle =>
+      'No: se conservan las descargas terminadas';
 
   @override
-  String get downloadLocation => 'Download location';
+  String get downloadLocation => 'Ubicación de descarga';
 
   @override
-  String get storageUsed => 'Storage used';
+  String get storageUsed => 'Almacenamiento usado';
 
   @override
   String storageUsedByDownloads(String size) {
-    return '$size used by downloads';
+    return '$size ocupados por descargas';
   }
 
   @override
   String storageFreeOfTotal(String free, String total) {
-    return '$free free of $total';
+    return '$free libres de $total';
   }
 
   @override
-  String get manageDownloads => 'Manage downloads';
+  String get manageDownloads => 'Gestionar descargas';
 
   @override
-  String get streamingCache => 'Streaming cache';
+  String get streamingCache => 'Caché de streaming';
 
   @override
-  String get streamingCacheInfoTitle => 'Streaming Cache';
+  String get streamingCacheInfoTitle => 'Caché de streaming';
 
   @override
   String get streamingCacheInfoContent =>
-      'Caches streamed audio to disk so it doesn\'t need to be re-downloaded if you seek back or re-listen to sections. The cache is automatically managed - oldest files are removed when the size limit is reached. This is separate from fully downloaded books.';
+      'Guarda en disco el audio en streaming para no volver a descargarlo si retrocedes o repites partes. La caché se gestiona sola: al llegar al límite se borran los archivos más antiguos. Es independiente de los libros descargados por completo.';
 
   @override
-  String get streamingCacheOff => 'Off';
+  String get streamingCacheOff => 'Desactivada';
 
   @override
-  String get streamingCacheOffSubtitle =>
-      'Off - audio is streamed without caching';
+  String get streamingCacheOffSubtitle => 'No: el audio se reproduce sin caché';
 
   @override
   String streamingCacheOnSubtitle(int size) {
-    return '$size MB - recently streamed audio is cached to disk';
+    return '$size MB: el audio reciente se guarda en caché';
   }
 
   @override
-  String get clearCache => 'Clear cache';
+  String get clearCache => 'Vaciar caché';
 
   @override
-  String get streamingCacheCleared => 'Streaming cache cleared';
+  String get streamingCacheCleared => 'Caché de streaming vaciada';
 
   @override
-  String get sectionLibrary => 'Library';
+  String get sectionLibrary => 'Biblioteca';
 
   @override
-  String get hideEbookOnlyTitles => 'Hide eBook-only titles';
+  String get hideEbookOnlyTitles => 'Ocultar títulos solo en eBook';
 
   @override
-  String get hideEbookOnlyOnSubtitle => 'Books with no audio files are hidden';
+  String get hideEbookOnlyOnSubtitle =>
+      'Los libros sin archivos de audio se ocultan';
 
   @override
-  String get hideEbookOnlyOffSubtitle => 'Off - all library items shown';
+  String get hideEbookOnlyOffSubtitle => 'No: se muestran todos los elementos';
 
   @override
-  String get audibleRatings => 'Audible ratings';
+  String get audibleRatings => 'Valoraciones de Audible';
 
   @override
   String get audibleRatingsOnSubtitle =>
-      'On - book details show the Audible rating';
+      'Sí: la ficha del libro muestra la valoración de Audible';
 
   @override
-  String get audibleRatingsOffSubtitle => 'Off - no Audible lookup or stars';
+  String get audibleRatingsOffSubtitle =>
+      'No: sin consultas a Audible ni estrellas';
 
   @override
-  String get homeCardsOpenDetails => 'Open details from Home';
+  String get homeCardsOpenDetails => 'Abrir ficha desde Inicio';
 
   @override
   String get homeCardsOpenDetailsOnSubtitle =>
-      'Tapping a Continue Listening or Continue Reading card opens its details';
+      'Al tocar una tarjeta de Continuar escuchando o Seguir leyendo se abre su ficha';
 
   @override
   String get homeCardsOpenDetailsOffSubtitle =>
-      'Tapping a Continue Listening or Continue Reading card picks up where you left off';
+      'Al tocar una tarjeta de Continuar escuchando o Seguir leyendo sigues donde lo dejaste';
 
   @override
-  String get showGoodreadsButton => 'Show Goodreads button';
+  String get showGoodreadsButton => 'Mostrar botón de Goodreads';
 
   @override
   String get showGoodreadsOnSubtitle =>
-      'Book detail sheet shows a link to Goodreads';
+      'La ficha del libro muestra un enlace a Goodreads';
 
   @override
-  String get showGoodreadsOffSubtitle => 'Off - Goodreads button hidden';
+  String get showGoodreadsOffSubtitle => 'No: botón de Goodreads oculto';
 
   @override
-  String get sectionPermissions => 'Permissions';
+  String get sectionPermissions => 'Permisos';
 
   @override
-  String get notifications => 'Notifications';
+  String get notifications => 'Notificaciones';
 
   @override
   String get notificationsSubtitle =>
-      'For download progress and playback controls';
+      'Para el progreso de descargas y los controles de reproducción';
 
   @override
-  String get notificationsAlreadyEnabled => 'Notifications already enabled';
+  String get notificationsAlreadyEnabled =>
+      'Las notificaciones ya están activadas';
 
   @override
-  String get unrestrictedBattery => 'Unrestricted battery';
+  String get unrestrictedBattery => 'Batería sin restricciones';
 
   @override
   String get unrestrictedBatterySubtitle =>
-      'Prevents Android from killing background playback';
+      'Evita que Android cierre la reproducción en segundo plano';
 
   @override
-  String get batteryAlreadyUnrestricted => 'Battery already unrestricted';
+  String get batteryAlreadyUnrestricted =>
+      'La batería ya no tiene restricciones';
 
   @override
-  String get sectionIssuesAndSupport => 'Issues & Support';
+  String get sectionIssuesAndSupport => 'Problemas y soporte';
 
   @override
-  String get bugsAndFeatureRequests => 'Bugs & Feature Requests';
+  String get bugsAndFeatureRequests => 'Errores y sugerencias';
 
   @override
-  String get bugsAndFeatureRequestsSubtitle => 'Open an issue on GitHub';
+  String get bugsAndFeatureRequestsSubtitle => 'Abre una incidencia en GitHub';
 
   @override
-  String get joinDiscord => 'Join Discord';
+  String get joinDiscord => 'Unirse a Discord';
 
   @override
-  String get joinDiscordSubtitle => 'Community, support, and updates';
+  String get joinDiscordSubtitle => 'Comunidad, ayuda y novedades';
 
   @override
-  String get contact => 'Contact';
+  String get contact => 'Contacto';
 
   @override
-  String get contactSubtitle => 'Send device info via email';
+  String get contactSubtitle => 'Enviar información del dispositivo por correo';
 
   @override
-  String get enableLogging => 'Enable logging';
+  String get enableLogging => 'Activar registros';
 
   @override
   String get enableLoggingOnSubtitle =>
-      'On - logs are being captured (restart to apply)';
+      'Sí: se están guardando registros (reinicia para aplicar)';
 
   @override
-  String get enableLoggingOffSubtitle => 'Off - no logs captured';
+  String get enableLoggingOffSubtitle => 'No: no se guardan registros';
 
   @override
   String get loggingEnabledSnackbar =>
-      'Logging enabled - restart app to start capturing';
+      'Registros activados: reinicia la app para empezar a guardarlos';
 
   @override
   String get loggingDisabledSnackbar =>
-      'Logging disabled - restart app to stop capturing';
+      'Registros desactivados: reinicia la app para dejar de guardarlos';
 
   @override
-  String get sendLogs => 'Export logs';
+  String get sendLogs => 'Exportar registros';
 
   @override
-  String get sendLogsSubtitle => 'Download or share the .txt log file';
+  String get sendLogsSubtitle =>
+      'Descarga o comparte el archivo .txt de registros';
 
   @override
   String failedToShare(String error) {
-    return 'Failed to export: $error';
+    return 'Error al exportar: $error';
   }
 
   @override
-  String get clearLogs => 'Clear logs';
+  String get clearLogs => 'Borrar registros';
 
   @override
-  String get logsCleared => 'Logs cleared';
+  String get logsCleared => 'Registros borrados';
 
   @override
-  String get clearLogsQuestion => 'Clear logs?';
+  String get clearLogsQuestion => '¿Borrar registros?';
 
   @override
   String get clearLogsContent =>
-      'This can\'t be undone. Send them first if you might want them.';
+      'No se puede deshacer. Envíalos antes si crees que los necesitarás.';
 
   @override
-  String get sectionAdvanced => 'Advanced';
+  String get sectionAdvanced => 'Avanzado';
 
   @override
-  String get localServer => 'Local server';
+  String get localServer => 'Servidor local';
 
   @override
-  String get localServerInfoTitle => 'Local Server';
+  String get localServerInfoTitle => 'Servidor local';
 
   @override
   String get localServerInfoContent =>
-      'If you run your Audiobookshelf server at home, you can set a local/LAN URL here. Absorb will automatically switch to the faster local connection when it detects you\'re on your home network, and fall back to your remote URL when you\'re away.';
+      'Si tienes tu servidor Audiobookshelf en casa, puedes indicar aquí una URL local/LAN. Karbook cambiará automáticamente a la conexión local, más rápida, cuando detecte que estás en tu red, y volverá a la URL remota cuando estés fuera.';
 
   @override
-  String get localServerOnConnectedSubtitle => 'Connected via local server';
+  String get localServerOnConnectedSubtitle =>
+      'Conectado por el servidor local';
 
   @override
-  String get localServerOnRemoteSubtitle => 'Enabled - using remote server';
+  String get localServerOnRemoteSubtitle =>
+      'Activado: usando el servidor remoto';
 
   @override
   String get localServerOffSubtitle =>
-      'Auto-switch to a LAN server on your home WiFi';
+      'Cambiar automáticamente a un servidor LAN en tu Wi-Fi de casa';
 
   @override
-  String get localServerUrlLabel => 'Local server URL';
+  String get localServerUrlLabel => 'URL del servidor local';
 
   @override
   String get localServerUrlHint => 'http://192.168.1.100:13378';
 
   @override
   String get localServerUrlSetSnackbar =>
-      'Local server URL set - will connect automatically when on your home network';
+      'URL local guardada: se conectará automáticamente cuando estés en tu red';
 
   @override
-  String get disableAudioFocus => 'Disable audio focus';
+  String get disableAudioFocus => 'Desactivar foco de audio';
 
   @override
-  String get disableAudioFocusInfoTitle => 'Audio Focus';
+  String get disableAudioFocusInfoTitle => 'Foco de audio';
 
   @override
   String get disableAudioFocusInfoContent =>
-      'By default, Android gives audio \"focus\" to one app at a time - when Absorb plays, other audio (music, videos) will pause. Disabling audio focus lets Absorb play alongside other apps. Phone calls will still pause playback regardless of this setting.';
+      'Por defecto, Android da el \"foco\" de audio a una sola app: cuando Karbook reproduce, el resto del audio (música, vídeos) se pausa. Si desactivas el foco de audio, Karbook sonará a la vez que otras apps. Las llamadas seguirán pausando la reproducción.';
 
   @override
   String get disableAudioFocusOnSubtitle =>
-      'On - plays alongside other audio (still pauses for calls)';
+      'Sí: suena junto a otro audio (se pausa con las llamadas)';
 
   @override
   String get disableAudioFocusOffSubtitle =>
-      'Off - other audio pauses when Absorb plays';
+      'No: el resto del audio se pausa cuando suena Karbook';
 
   @override
-  String get restartRequired => 'Restart Required';
+  String get restartRequired => 'Es necesario reiniciar';
 
   @override
   String get restartRequiredContent =>
-      'Audio focus change requires a full restart to take effect. Close the app now?';
+      'El cambio del foco de audio requiere un reinicio completo. ¿Cerrar la app ahora?';
 
   @override
-  String get closeApp => 'Close App';
+  String get closeApp => 'Cerrar app';
 
   @override
-  String get trustAllCertificates => 'Trust all certificates';
+  String get trustAllCertificates => 'Confiar en todos los certificados';
 
   @override
-  String get trustAllCertificatesInfoTitle => 'Self-signed Certificates';
+  String get trustAllCertificatesInfoTitle => 'Certificados autofirmados';
 
   @override
-  String get mp3IndexSeeking => 'MP3 index seeking';
+  String get mp3IndexSeeking => 'Búsqueda indexada en MP3';
 
   @override
-  String get mp3IndexSeekingInfoTitle => 'MP3 Index Seeking';
+  String get mp3IndexSeekingInfoTitle => 'Búsqueda indexada en MP3';
 
   @override
   String get mp3IndexSeekingInfoContent =>
-      'Only enable this if you have MP3 files that don\'t seek to the right position. Inaccurate seeking usually comes from variable bitrate (VBR) MP3s. Index seeking builds an exact time map as the file is read, so jumping near the end of a large MP3 can take a moment - especially when streaming, since the file has to be read up to that point. Takes effect the next time a book or podcast episode starts.';
+      'Actívalo solo si tienes MP3 que no saltan a la posición correcta. La imprecisión suele deberse a MP3 con bitrate variable (VBR). La búsqueda indexada crea un mapa de tiempo exacto según se lee el archivo, así que saltar cerca del final de un MP3 grande puede tardar un poco, sobre todo en streaming, porque hay que leer el archivo hasta ese punto. Se aplica la próxima vez que empiece un libro o episodio de podcast.';
 
   @override
-  String get mp3IndexSeekingOnSubtitle =>
-      'On - exact seeking for VBR MP3 files';
+  String get mp3IndexSeekingOnSubtitle => 'Sí: saltos exactos en MP3 VBR';
 
   @override
-  String get mp3IndexSeekingOffSubtitle => 'Off - normal seeking';
+  String get mp3IndexSeekingOffSubtitle => 'No: saltos normales';
 
   @override
   String get trustAllCertificatesInfoContent =>
-      'Enable this if your Audiobookshelf server uses a self-signed certificate or a custom root CA. When enabled, Absorb will skip TLS certificate verification for all connections. Only enable this if you trust your network.';
+      'Actívalo si tu servidor Audiobookshelf usa un certificado autofirmado o una CA raíz propia. Al activarlo, Karbook no verificará los certificados TLS en ninguna conexión. Actívalo solo si confías en tu red.';
 
   @override
   String get trustAllCertificatesOnSubtitle =>
-      'On - accepting all certificates';
+      'Sí: se aceptan todos los certificados';
 
   @override
   String get trustAllCertificatesOffSubtitle =>
-      'Off - only trusted certificates accepted';
+      'No: solo se aceptan certificados de confianza';
 
   @override
-  String get supportTheDev => 'Support the Dev';
+  String get supportTheDev => 'Apoya al desarrollador';
 
   @override
-  String get buyMeACoffee => 'Buy me a coffee';
+  String get buyMeACoffee => 'Invítame a un café';
 
   @override
   String appVersionFormat(String version) {
-    return 'Absorb v$version';
+    return 'Karbook v$version';
   }
 
   @override
@@ -4168,331 +4200,338 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String appVersionWithServerFormat(String version, String serverVersion) {
-    return 'Absorb v$version  -  Server $serverVersion';
+    return 'Karbook v$version  -  Servidor $serverVersion';
   }
 
   @override
-  String get backupAndRestore => 'Backup & Restore';
+  String get backupAndRestore => 'Copia de seguridad y restauración';
 
   @override
   String get backupAndRestoreSubtitle =>
-      'Save or restore all your settings to a file';
+      'Guarda o restaura todos tus ajustes en un archivo';
 
   @override
-  String get backUp => 'Back up';
+  String get backUp => 'Hacer copia';
 
   @override
-  String get restore => 'Restore';
+  String get restore => 'Restaurar';
 
   @override
-  String get allBookmarks => 'All Bookmarks';
+  String get allBookmarks => 'Todos los marcadores';
 
   @override
-  String get allBookmarksSubtitle => 'View bookmarks across all books';
+  String get allBookmarksSubtitle => 'Ver los marcadores de todos los libros';
 
   @override
-  String get switchAccount => 'Switch Account';
+  String get switchAccount => 'Cambiar de cuenta';
 
   @override
-  String get addAccount => 'Add Account';
+  String get addAccount => 'Añadir cuenta';
 
   @override
-  String get logOut => 'Log out';
+  String get logOut => 'Cerrar sesión';
 
   @override
-  String get includeLoginInfoTitle => 'Include login info?';
+  String get includeLoginInfoTitle => '¿Incluir datos de acceso?';
 
   @override
   String get includeLoginInfoContent =>
-      'Would you like to include login credentials for all your saved accounts in the backup?\n\nThis makes it easy to restore on a new device, but the file will contain your auth tokens.';
+      '¿Quieres incluir en la copia las credenciales de todas tus cuentas guardadas?\n\nAsí es fácil restaurar en un dispositivo nuevo, pero el archivo contendrá tus tokens de autenticación.';
 
   @override
-  String get noSettingsOnly => 'No, settings only';
+  String get noSettingsOnly => 'No, solo ajustes';
 
   @override
-  String get yesIncludeAccounts => 'Yes, include accounts';
+  String get yesIncludeAccounts => 'Sí, incluir cuentas';
 
   @override
-  String get backupSavedWithAccounts => 'Backup saved (with accounts)';
+  String get backupSavedWithAccounts => 'Copia guardada (con cuentas)';
 
   @override
-  String get backupSavedSettingsOnly => 'Backup saved (settings only)';
+  String get backupSavedSettingsOnly => 'Copia guardada (solo ajustes)';
 
   @override
   String backupFailed(String error) {
-    return 'Backup failed: $error';
+    return 'Error al hacer la copia: $error';
   }
 
   @override
-  String get restoreBackupTitle => 'Restore backup?';
+  String get restoreBackupTitle => '¿Restaurar copia de seguridad?';
 
   @override
   String get restoreBackupContent =>
-      'This will replace all your current settings with the backup values.';
+      'Todos tus ajustes actuales se sustituirán por los de la copia.';
 
   @override
   String fromAbsorbVersion(String version) {
-    return 'From Absorb v$version';
+    return 'De Karbook v$version';
   }
 
   @override
   String restoreAccountsChip(int count) {
-    return '$count account(s)';
+    return '$count cuenta(s)';
   }
 
   @override
   String restoreBookmarksChip(int count) {
-    return 'Bookmarks for $count book(s)';
+    return 'Marcadores de $count libro(s)';
   }
 
   @override
-  String get restoreCustomHeadersChip => 'Custom headers';
+  String get restoreCustomHeadersChip => 'Cabeceras personalizadas';
 
   @override
-  String get invalidBackupFile => 'Invalid backup file';
+  String get invalidBackupFile => 'Archivo de copia de seguridad no válido';
 
   @override
-  String get settingsRestoredSuccessfully => 'Settings restored successfully';
+  String get settingsRestoredSuccessfully =>
+      'Ajustes restaurados correctamente';
 
   @override
   String restoreFailed(String error) {
-    return 'Restore failed: $error';
+    return 'Error al restaurar: $error';
   }
 
   @override
-  String get logOutTitle => 'Log out?';
+  String get logOutTitle => '¿Cerrar sesión?';
 
   @override
   String get logOutContent =>
-      'This will sign you out. Your downloads will stay on this device.';
+      'Se cerrará tu sesión. Tus descargas seguirán en este dispositivo.';
 
   @override
-  String get signOut => 'Sign Out';
+  String get signOut => 'Cerrar sesión';
 
   @override
-  String get changePasswordTitle => 'Change Password';
+  String get changePasswordTitle => 'Cambiar contraseña';
 
   @override
   String get changePasswordSubtitle =>
-      'Update your Audiobookshelf password safely';
+      'Actualiza tu contraseña de Audiobookshelf de forma segura';
 
   @override
-  String get currentPassword => 'Current password';
+  String get currentPassword => 'Contraseña actual';
 
   @override
-  String get newPassword => 'New password';
+  String get newPassword => 'Nueva contraseña';
 
   @override
-  String get confirmNewPassword => 'Confirm new password';
+  String get confirmNewPassword => 'Confirma la nueva contraseña';
 
   @override
   String get passwordChangeEffect =>
-      'Changing your password signs out your other Audiobookshelf sessions. This device stays signed in.';
+      'Al cambiar la contraseña se cierran tus otras sesiones de Audiobookshelf. Este dispositivo sigue conectado.';
 
   @override
-  String get passwordFieldsRequired => 'Fill in all password fields';
+  String get passwordFieldsRequired => 'Rellena todos los campos de contraseña';
 
   @override
-  String get passwordsDoNotMatch => 'New passwords do not match';
+  String get passwordsDoNotMatch => 'Las nuevas contraseñas no coinciden';
 
   @override
   String get passwordChanged =>
-      'Password changed. Other signed-in devices were disconnected.';
+      'Contraseña cambiada. Se han desconectado los demás dispositivos.';
 
   @override
-  String get passwordInvalid => 'The current password is incorrect';
+  String get passwordInvalid => 'La contraseña actual no es correcta';
 
   @override
   String get passwordChangeUnsupported =>
-      'This server version does not support safe password changes in Absorb';
+      'Esta versión del servidor no permite cambiar la contraseña de forma segura en Karbook';
 
   @override
-  String get passwordChangeFailed => 'Could not change your password';
+  String get passwordChangeFailed => 'No se ha podido cambiar la contraseña';
 
   @override
   String get otherUserPasswordResetWarning =>
-      'Changing this password signs the user out on every device.';
+      'Al cambiar esta contraseña, se cerrará la sesión del usuario en todos sus dispositivos.';
 
   @override
-  String get manageSessionsTitle => 'Signed-in Devices';
+  String get manageSessionsTitle => 'Dispositivos conectados';
 
   @override
   String get manageSessionsSubtitle =>
-      'Review and remove Audiobookshelf sessions';
+      'Revisa y elimina sesiones de Audiobookshelf';
 
   @override
-  String get sessionsCurrent => 'Current device';
+  String get sessionsCurrent => 'Este dispositivo';
 
   @override
-  String get sessionsUnknownDevice => 'Unknown device';
+  String get sessionsUnknownDevice => 'Dispositivo desconocido';
 
   @override
   String sessionsLastActive(String date) {
-    return 'Last active $date';
+    return 'Última actividad: $date';
   }
 
   @override
-  String get sessionsNone => 'No active sessions';
+  String get sessionsNone => 'No hay sesiones activas';
 
   @override
-  String get sessionsLoadMore => 'Load more';
+  String get sessionsLoadMore => 'Cargar más';
 
   @override
   String get sessionsUnsupported =>
-      'Session management requires Audiobookshelf 2.36 or newer.';
+      'La gestión de sesiones requiere Audiobookshelf 2.36 o posterior.';
 
   @override
-  String get sessionsLoadFailed => 'Could not load signed-in devices';
+  String get sessionsLoadFailed =>
+      'No se han podido cargar los dispositivos conectados';
 
   @override
   String get sessionsLegacyNotice =>
-      'This login does not have a refresh session, so Absorb cannot identify this device in the list.';
+      'Este inicio de sesión no tiene sesión de renovación, así que Karbook no puede identificar este dispositivo en la lista.';
 
   @override
-  String get sessionsRemove => 'Sign out device';
+  String get sessionsRemove => 'Cerrar sesión del dispositivo';
 
   @override
-  String get sessionsRemoveTitle => 'Sign out this device?';
+  String get sessionsRemoveTitle => '¿Cerrar sesión en este dispositivo?';
 
   @override
   String get sessionsRemoveContent =>
-      'This removes its refresh session. Its current access may keep working until that short-lived token expires.';
+      'Se elimina su sesión de renovación. El acceso actual puede seguir funcionando hasta que caduque ese token de corta duración.';
 
   @override
-  String get sessionsRemoved => 'Device signed out';
+  String get sessionsRemoved => 'Sesión cerrada en el dispositivo';
 
   @override
-  String get sessionsRemoveFailed => 'Could not sign out that device';
+  String get sessionsRemoveFailed =>
+      'No se ha podido cerrar la sesión en ese dispositivo';
 
   @override
-  String get sessionsSignOutAll => 'Sign out all devices';
+  String get sessionsSignOutAll => 'Cerrar sesión en todos';
 
   @override
-  String get sessionsSignOutAllTitle => 'Sign out everywhere?';
+  String get sessionsSignOutAllTitle => '¿Cerrar sesión en todas partes?';
 
   @override
   String get sessionsSignOutAllContent =>
-      'This removes every refresh session, including this device. Existing access tokens may work until they expire.';
+      'Se eliminan todas las sesiones de renovación, incluida la de este dispositivo. Los tokens de acceso actuales pueden funcionar hasta que caduquen.';
 
   @override
   String podcastScheduleServerTime(String timeZone) {
-    return 'Schedule uses server time ($timeZone)';
+    return 'La programación usa la hora del servidor ($timeZone)';
   }
 
   @override
-  String get podcastScheduleServerTimeUnknown => 'Schedule uses server time';
+  String get podcastScheduleServerTimeUnknown =>
+      'La programación usa la hora del servidor';
 
   @override
-  String get editServerAddressTitle => 'Edit Server Address';
+  String get editServerAddressTitle => 'Editar dirección del servidor';
 
   @override
   String editServerAddressSubtitle(String username) {
-    return 'Update the address for $username. Use this if your server\'s address changed - it\'s still the same server, just a new URL. Your stats and downloads are kept.';
+    return 'Actualiza la dirección para $username. Úsalo si ha cambiado la dirección de tu servidor: es el mismo servidor con otra URL. Se conservan tus estadísticas y descargas.';
   }
 
   @override
-  String get editServerAddressField => 'Server Address';
+  String get editServerAddressField => 'Dirección del servidor';
 
   @override
-  String get editServerAddressUpdated => 'Server address updated';
+  String get editServerAddressUpdated => 'Dirección del servidor actualizada';
 
   @override
-  String get editServerAddressFailed => 'Couldn\'t update server address';
+  String get editServerAddressFailed =>
+      'No se ha podido actualizar la dirección del servidor';
 
   @override
-  String get editServerAddressAction => 'Edit server address';
+  String get editServerAddressAction => 'Editar dirección del servidor';
 
   @override
-  String get editServerConnectionTitle => 'Edit Server Connection';
+  String get editServerConnectionTitle => 'Editar conexión al servidor';
 
   @override
   String editServerConnectionSubtitle(String username) {
-    return 'Update the server address and custom headers for $username. Your stats and downloads are kept.';
+    return 'Actualiza la dirección del servidor y las cabeceras personalizadas de $username. Se conservan tus estadísticas y descargas.';
   }
 
   @override
-  String get editServerConnectionAction => 'Edit server connection';
+  String get editServerConnectionAction => 'Editar conexión al servidor';
 
   @override
-  String get editServerConnectionUpdated => 'Server connection updated';
+  String get editServerConnectionUpdated => 'Conexión al servidor actualizada';
 
   @override
-  String get editServerConnectionFailed => 'Couldn\'t update server connection';
+  String get editServerConnectionFailed =>
+      'No se ha podido actualizar la conexión al servidor';
 
   @override
   String get editCustomHeadersDescription =>
-      'Used for Cloudflare tunnels or reverse proxies. These headers apply only to this saved account.';
+      'Para túneles de Cloudflare o proxies inversos. Estas cabeceras solo se aplican a esta cuenta guardada.';
 
   @override
-  String get removeAccountAction => 'Remove account';
+  String get removeAccountAction => 'Eliminar cuenta';
 
   @override
-  String get removeAccountTitle => 'Remove Account?';
+  String get removeAccountTitle => '¿Eliminar cuenta?';
 
   @override
   String removeAccountContent(String username, String server) {
-    return 'Remove $username on $server from saved accounts?\n\nYou can always add it back later by signing in again.';
+    return '¿Eliminar $username en $server de las cuentas guardadas?\n\nPuedes volver a añadirla iniciando sesión de nuevo.';
   }
 
   @override
-  String get switchAccountTitle => 'Switch Account?';
+  String get switchAccountTitle => '¿Cambiar de cuenta?';
 
   @override
   String switchAccountContent(String username, String server) {
-    return 'Switch to $username on $server?\n\nYour current playback will be stopped and the app will reload with the other account\'s data.';
+    return '¿Cambiar a $username en $server?\n\nSe detendrá la reproducción actual y la app se recargará con los datos de la otra cuenta.';
   }
 
   @override
-  String get switchButton => 'Switch';
+  String get switchButton => 'Cambiar';
 
   @override
-  String get downloadLocationSheetTitle => 'Download Location';
+  String get downloadLocationSheetTitle => 'Ubicación de descarga';
 
   @override
   String get downloadLocationSheetSubtitle =>
-      'Choose where audiobooks are saved';
+      'Elige dónde se guardan los audiolibros';
 
   @override
-  String get currentLocation => 'Current location';
+  String get currentLocation => 'Ubicación actual';
 
   @override
   String get existingDownloadsWarning =>
-      'Existing downloads stay in their current location. Only new downloads use the new path.';
+      'Las descargas existentes se quedan donde están. Solo las nuevas usan la nueva ruta.';
 
   @override
-  String get chooseFolder => 'Choose folder';
+  String get chooseFolder => 'Elegir carpeta';
 
   @override
-  String get openFolder => 'Open folder';
+  String get openFolder => 'Abrir carpeta';
 
   @override
-  String get chooseDownloadFolder => 'Choose download folder';
+  String get chooseDownloadFolder => 'Elegir carpeta de descargas';
 
   @override
   String get storagePermissionDenied =>
-      'Storage permission permanently denied - enable it in app settings';
+      'Permiso de almacenamiento denegado permanentemente: actívalo en los ajustes de la app';
 
   @override
-  String get openSettings => 'Open Settings';
+  String get openSettings => 'Abrir ajustes';
 
   @override
   String get storagePermissionRequired =>
-      'Storage permission is required for custom download locations';
+      'Se necesita permiso de almacenamiento para usar ubicaciones de descarga personalizadas';
 
   @override
   String get cannotWriteToFolder =>
-      'Cannot write to that folder - choose another location or grant file access in system settings';
+      'No se puede escribir en esa carpeta: elige otra ubicación o concede acceso a archivos en los ajustes del sistema';
 
   @override
   String downloadLocationSetTo(String label) {
-    return 'Download location set to $label';
+    return 'Ubicación de descarga: $label';
   }
 
   @override
-  String get resetToDefault => 'Reset to default';
+  String get resetToDefault => 'Restablecer valores predeterminados';
 
   @override
-  String get resetToDefaultStorage => 'Reset to default storage';
+  String get resetToDefaultStorage =>
+      'Restablecer almacenamiento predeterminado';
 
   @override
   String legacyDownloadsNotice(int count) {
@@ -4500,924 +4539,932 @@ class AppLocalizationsEs extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          '$count downloads are in an old custom folder that can no longer be opened. Re-download them or dismiss this notice.',
+          '$count descargas están en una carpeta personalizada antigua que ya no se puede abrir. Vuelve a descargarlas o descarta este aviso.',
       one:
-          '1 download is in an old custom folder that can no longer be opened. Re-download it or dismiss this notice.',
+          '1 descarga está en una carpeta personalizada antigua que ya no se puede abrir. Vuelve a descargarla o descarta este aviso.',
     );
     return '$_temp0';
   }
 
   @override
-  String get redownload => 'Re-download';
+  String get redownload => 'Volver a descargar';
 
   @override
-  String get redownloadStarted => 'Re-downloading';
+  String get redownloadStarted => 'Descargando de nuevo';
 
   @override
-  String get dismiss => 'Dismiss';
+  String get dismiss => 'Descartar';
 
   @override
-  String get tipsAndHiddenFeatures => 'Tips & Hidden Features';
+  String get tipsAndHiddenFeatures => 'Trucos y funciones ocultas';
 
   @override
-  String get tipsSubtitle => 'Get the most out of Absorb';
+  String get tipsSubtitle => 'Saca todo el partido a Karbook';
 
   @override
-  String get adminTitle => 'Server Admin';
+  String get adminTitle => 'Administración del servidor';
 
   @override
-  String get adminTasksTitle => 'Server activity';
+  String get adminTasksTitle => 'Actividad del servidor';
 
   @override
   String adminTasksRunning(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count tasks running',
-      one: '1 task running',
+      other: '$count tareas en curso',
+      one: '1 tarea en curso',
     );
     return '$_temp0';
   }
 
   @override
-  String get adminTasksRecent => 'Recent server activity';
+  String get adminTasksRecent => 'Actividad reciente del servidor';
 
   @override
-  String get adminTasksEmpty => 'No server tasks are running';
+  String get adminTasksEmpty => 'No hay tareas en curso en el servidor';
 
   @override
   String adminTaskScanSummary(int added, int updated, int missing) {
-    return '$added added - $updated updated - $missing missing';
+    return '$added añadidos - $updated actualizados - $missing no encontrados';
   }
 
   @override
-  String get adminServer => 'Server';
+  String get adminServer => 'Servidor';
 
   @override
-  String get adminVersion => 'Version';
+  String get adminVersion => 'Versión';
 
   @override
-  String get adminUsers => 'Users';
+  String get adminUsers => 'Usuarios';
 
   @override
-  String get adminOnline => 'Online';
+  String get adminOnline => 'En línea';
 
   @override
-  String get adminBackup => 'Backup';
+  String get adminBackup => 'Copia de seguridad';
 
   @override
-  String get adminPurgeCache => 'Purge Cache';
+  String get adminPurgeCache => 'Purgar caché';
 
   @override
-  String get adminManage => 'Manage';
+  String get adminManage => 'Gestionar';
 
   @override
   String adminUsersSubtitle(int userCount, int onlineCount) {
-    return '$userCount accounts - $onlineCount online';
+    return '$userCount cuentas - $onlineCount en línea';
   }
 
   @override
   String get adminPodcasts => 'Podcasts';
 
   @override
-  String get adminPodcastsSubtitle => 'Search, add & manage shows';
+  String get adminPodcastsSubtitle => 'Buscar, añadir y gestionar programas';
 
   @override
-  String get adminScan => 'Scan';
+  String get adminScan => 'Escanear';
 
   @override
-  String get adminScanning => 'Scanning...';
+  String get adminScanning => 'Escaneando...';
 
   @override
-  String get adminMatchAll => 'Match All';
+  String get adminMatchAll => 'Identificar todo';
 
   @override
-  String get adminMatching => 'Matching...';
+  String get adminMatching => 'Identificando...';
 
   @override
-  String get adminMatchAllTitle => 'Match All Items?';
+  String get adminMatchAllTitle => '¿Identificar todos los elementos?';
 
   @override
   String adminMatchAllContent(String name) {
-    return 'Match metadata for all items in $name? This can take a while.';
+    return '¿Buscar metadatos para todos los elementos de $name? Puede tardar un rato.';
   }
 
   @override
   String adminScanStarted(String name) {
-    return 'Scan started for $name';
+    return 'Escaneo iniciado en $name';
   }
 
   @override
-  String get adminBackupCreated => 'Backup created';
+  String get adminBackupCreated => 'Copia de seguridad creada';
 
   @override
-  String get adminBackupFailed => 'Backup failed';
+  String get adminBackupFailed => 'Error al crear la copia de seguridad';
 
   @override
-  String get adminCachePurged => 'Cache purged';
+  String get adminCachePurged => 'Caché purgada';
 
   @override
   String get adminRmab => 'ReadMeABook';
 
   @override
-  String get adminRmabSubtitle => 'Open in app';
+  String get adminRmabSubtitle => 'Abrir en la app';
 
   @override
-  String get adminRmabAdd => 'Add ReadMeABook integration';
+  String get adminRmabAdd => 'Añadir integración con ReadMeABook';
 
   @override
-  String get adminRmabUrlTitle => 'ReadMeABook URL';
+  String get adminRmabUrlTitle => 'URL de ReadMeABook';
 
   @override
   String get adminRmabUrlHelp =>
-      'Paste your URL with login token. Generate one in RMAB, Admin, Users.';
+      'Pega tu URL con el token de acceso. Genéralo en RMAB, Admin, Users.';
 
   @override
   String get adminRmabUrlHint => 'https://rmab.example.com/?token=...';
 
   @override
-  String get adminRmabInvalidUrl => 'Enter a valid http(s) URL';
+  String get adminRmabInvalidUrl => 'Introduce una URL http(s) válida';
 
   @override
-  String get adminRmabSaved => 'ReadMeABook saved';
+  String get adminRmabSaved => 'ReadMeABook guardado';
 
   @override
-  String get adminRmabRemoved => 'ReadMeABook removed';
+  String get adminRmabRemoved => 'ReadMeABook eliminado';
 
   @override
-  String get adminRmabReload => 'Reload';
+  String get adminRmabReload => 'Recargar';
 
   @override
   String get adminRmabLoadFailed =>
-      'Couldn\'t load ReadMeABook. Check your URL.';
+      'No se ha podido cargar ReadMeABook. Revisa la URL.';
 
   @override
-  String get adminRmabConnected => 'Connected';
+  String get adminRmabConnected => 'Conectado';
 
   @override
-  String get adminRmabAskAdmin => 'Get a login URL from your server admin';
+  String get adminRmabAskAdmin =>
+      'Pide una URL de acceso al administrador del servidor';
 
   @override
   String get adminRmabUrlHelpUser =>
-      'Get a login URL from your server admin. They generate one in RMAB > Admin > Users.';
+      'Pide una URL de acceso al administrador del servidor. Se genera en RMAB > Admin > Users.';
 
   @override
   String get adminRmabSettingsInfo =>
-      'ReadMeABook is a self-hosted service for requesting and downloading audiobooks. It must be installed and set up by your server admin.';
+      'ReadMeABook es un servicio autoalojado para solicitar y descargar audiolibros. El administrador del servidor tiene que instalarlo y configurarlo.';
 
   @override
-  String get rmabConfigTitle => 'Connect ReadMeABook';
+  String get rmabConfigTitle => 'Conectar ReadMeABook';
 
   @override
   String get rmabConfigExplainerAdmin =>
-      'ReadMeABook is a self-hosted service for requesting audiobooks. Generate an API token in RMAB under Admin Dashboard > Settings > API, then paste the server URL and token below. Absorb doesn\'t host or download any content, it just sends requests to your server.';
+      'ReadMeABook es un servicio autoalojado para solicitar audiolibros. Genera un token de API en RMAB, en Admin Dashboard > Settings > API, y pega abajo la URL del servidor y el token. Karbook no aloja ni descarga contenido, solo envía solicitudes a tu servidor.';
 
   @override
   String get rmabConfigExplainerUser =>
-      'ReadMeABook is a self-hosted service for requesting audiobooks. Ask your server admin for the RMAB URL and an API token. Absorb doesn\'t host or download any content, it just sends requests to your server.';
+      'ReadMeABook es un servicio autoalojado para solicitar audiolibros. Pide al administrador del servidor la URL de RMAB y un token de API. Karbook no aloja ni descarga contenido, solo envía solicitudes a tu servidor.';
 
   @override
-  String get rmabConfigLearnMore => 'Learn more about ReadMeABook';
+  String get rmabConfigLearnMore => 'Más información sobre ReadMeABook';
 
   @override
-  String get rmabConfigBaseUrlLabel => 'RMAB server URL';
+  String get rmabConfigBaseUrlLabel => 'URL del servidor RMAB';
 
   @override
   String get rmabConfigBaseUrlHint => 'https://rmab.example.com';
 
   @override
-  String get rmabConfigTokenLabel => 'API token';
+  String get rmabConfigTokenLabel => 'Token de API';
 
   @override
   String get rmabConfigTokenHint => 'rmab_...';
 
   @override
-  String get rmabConfigLegacyUrlLabel => 'Web UI login URL (optional)';
+  String get rmabConfigLegacyUrlLabel => 'URL de acceso a la web (opcional)';
 
   @override
   String get rmabConfigLegacyUrlHint => 'https://rmab.example.com/?token=...';
 
   @override
   String get rmabConfigLegacyUrlHelp =>
-      'Paste your auto-login URL so \'Open in browser view\' lands you signed in. Leave blank to use a regular login.';
+      'Pega tu URL de acceso automático para que \'Abrir en el navegador\' entre con la sesión iniciada. Déjalo en blanco para usar el inicio de sesión normal.';
 
   @override
   String get rmabConfigHeadersHelp =>
-      'Extra headers sent with every ReadMeABook request, for reverse proxies like Cloudflare Access.';
+      'Cabeceras adicionales que se envían con cada petición a ReadMeABook, para proxies inversos como Cloudflare Access.';
 
   @override
-  String get rmabConfigConnect => 'Connect';
+  String get rmabConfigConnect => 'Conectar';
 
   @override
-  String get rmabConfigDisconnect => 'Disconnect';
+  String get rmabConfigDisconnect => 'Desconectar';
 
   @override
-  String get rmabConfigOpenWebView => 'Open in browser view';
+  String get rmabConfigOpenWebView => 'Abrir en el navegador';
 
   @override
   String rmabConfigConnectedAs(String name) {
-    return 'Connected as $name';
+    return 'Conectado como $name';
   }
 
   @override
-  String get rmabConfigErrorInvalidUrl => 'Enter a valid http(s) URL';
+  String get rmabConfigErrorInvalidUrl => 'Introduce una URL http(s) válida';
 
   @override
-  String get rmabConfigErrorMissingToken => 'Enter your API token';
+  String get rmabConfigErrorMissingToken => 'Introduce tu token de API';
 
   @override
-  String get rmabConfigErrorUnauthorized => 'Token rejected by server';
+  String get rmabConfigErrorUnauthorized => 'El servidor ha rechazado el token';
 
   @override
-  String get rmabConfigErrorForbidden =>
-      'This token isn\'t allowed for that action';
+  String get rmabConfigErrorForbidden => 'Este token no permite esa acción';
 
   @override
-  String get rmabConfigErrorNetwork => 'Couldn\'t reach RMAB. Check the URL.';
+  String get rmabConfigErrorNetwork =>
+      'No se ha podido acceder a RMAB. Revisa la URL.';
 
   @override
-  String get rmabConfigErrorGeneric => 'Couldn\'t connect';
+  String get rmabConfigErrorGeneric => 'No se ha podido conectar';
 
   @override
-  String get rmabConfigSavedSnackbar => 'ReadMeABook connected';
+  String get rmabConfigSavedSnackbar => 'ReadMeABook conectado';
 
   @override
-  String get rmabConfigDisconnectedSnackbar => 'ReadMeABook disconnected';
+  String get rmabConfigDisconnectedSnackbar => 'ReadMeABook desconectado';
 
   @override
-  String get rmabRequestCta => 'Request via ReadMeABook';
+  String get rmabRequestCta => 'Solicitar con ReadMeABook';
 
   @override
-  String get rmabSearchHeader => 'Request via ReadMeABook';
+  String get rmabSearchHeader => 'Solicitar con ReadMeABook';
 
   @override
-  String get rmabSearchHint => 'Search by title or author';
+  String get rmabSearchHint => 'Busca por título o autor';
 
   @override
-  String get rmabSearchEmpty => 'No matches on your ReadMeABook server';
+  String get rmabSearchEmpty =>
+      'No hay coincidencias en tu servidor ReadMeABook';
 
   @override
-  String get rmabSearchError => 'Couldn\'t search ReadMeABook';
+  String get rmabSearchError => 'No se ha podido buscar en ReadMeABook';
 
   @override
-  String get rmabSearchPrompt => 'Type a title or author to search';
+  String get rmabSearchPrompt => 'Escribe un título o autor para buscar';
 
   @override
-  String get rmabSearchFooterPrompt => 'Looking for something else?';
+  String get rmabSearchFooterPrompt => '¿Buscas otra cosa?';
 
   @override
   String rmabSearchFooterCta(String query) {
-    return 'Search ReadMeABook for \"$query\"';
+    return 'Buscar \"$query\" en ReadMeABook';
   }
 
   @override
   String get rmabBookDetailExplainer =>
-      'This request will be sent through your ReadMeABook server. The admin will review and process it. You can track it under My Requests on the ReadMeABook tile.';
+      'La solicitud se enviará a través de tu servidor ReadMeABook. El administrador la revisará y tramitará. Puedes seguirla en Mis solicitudes, en la sección ReadMeABook.';
 
   @override
-  String get rmabBookAlreadyAvailable => 'Already in your library';
+  String get rmabBookAlreadyAvailable => 'Ya está en tu biblioteca';
 
   @override
-  String get rmabBookAlreadyRequested => 'Already requested';
+  String get rmabBookAlreadyRequested => 'Ya solicitado';
 
   @override
-  String get rmabRequestSubmitting => 'Submitting…';
+  String get rmabRequestSubmitting => 'Enviando…';
 
   @override
-  String get rmabRequestSent => 'Request sent';
+  String get rmabRequestSent => 'Solicitud enviada';
 
   @override
-  String get rmabRequestErrorAlreadyAvailable => 'Already in your library';
+  String get rmabRequestErrorAlreadyAvailable => 'Ya está en tu biblioteca';
 
   @override
-  String get rmabRequestErrorBeingProcessed => 'Already being processed';
+  String get rmabRequestErrorBeingProcessed => 'Ya se está procesando';
 
   @override
-  String get rmabRequestErrorDuplicate => 'You\'ve already requested this';
+  String get rmabRequestErrorDuplicate => 'Ya lo has solicitado';
 
   @override
-  String get rmabRequestErrorValidation => 'Couldn\'t send the request';
+  String get rmabRequestErrorValidation =>
+      'No se ha podido enviar la solicitud';
 
   @override
   String get rmabRequestErrorUserNotFound =>
-      'Token user no longer exists. Reconnect ReadMeABook.';
+      'El usuario del token ya no existe. Vuelve a conectar ReadMeABook.';
 
   @override
-  String get rmabRequestErrorIgnored => 'This book is on your ignore list';
+  String get rmabRequestErrorIgnored =>
+      'Este libro está en tu lista de ignorados';
 
   @override
-  String get rmabRequestErrorGeneric => 'Couldn\'t send the request';
+  String get rmabRequestErrorGeneric => 'No se ha podido enviar la solicitud';
 
   @override
   String get rmabRequestErrorTokenRejected =>
-      'Token rejected by server. Reconnect ReadMeABook.';
+      'El servidor ha rechazado el token. Vuelve a conectar ReadMeABook.';
 
   @override
-  String get rmabMyRequestsTab => 'My Requests';
+  String get rmabMyRequestsTab => 'Mis solicitudes';
 
   @override
-  String get rmabSetupTab => 'Setup';
+  String get rmabSetupTab => 'Configuración';
 
   @override
-  String get rmabMyRequestsEmpty => 'You haven\'t requested any books yet';
+  String get rmabMyRequestsEmpty => 'Aún no has solicitado ningún libro';
 
   @override
-  String get rmabMyRequestsError => 'Couldn\'t load requests';
+  String get rmabMyRequestsError => 'No se han podido cargar las solicitudes';
 
   @override
-  String get rmabMyRequestsRefresh => 'Refresh';
+  String get rmabMyRequestsRefresh => 'Actualizar';
 
   @override
-  String get rmabRequestDetailTitle => 'Request details';
+  String get rmabRequestDetailTitle => 'Detalles de la solicitud';
 
   @override
-  String get rmabRequestDetailStatus => 'Status';
+  String get rmabRequestDetailStatus => 'Estado';
 
   @override
-  String get rmabRequestDetailRequestedOn => 'Requested on';
+  String get rmabRequestDetailRequestedOn => 'Solicitado el';
 
   @override
-  String get rmabRequestDetailCompletedOn => 'Completed on';
+  String get rmabRequestDetailCompletedOn => 'Completado el';
 
   @override
-  String get rmabRequestDetailProgress => 'Progress';
+  String get rmabRequestDetailProgress => 'Progreso';
 
   @override
-  String get rmabStatusActive => 'In progress';
+  String get rmabStatusActive => 'En curso';
 
   @override
-  String get rmabStatusWaiting => 'Waiting';
+  String get rmabStatusWaiting => 'En espera';
 
   @override
-  String get rmabStatusAvailable => 'Available';
+  String get rmabStatusAvailable => 'Disponible';
 
   @override
-  String get rmabStatusDownloaded => 'Downloaded';
+  String get rmabStatusDownloaded => 'Descargado';
 
   @override
-  String get rmabStatusFailed => 'Failed';
+  String get rmabStatusFailed => 'Fallido';
 
   @override
-  String get rmabStatusCancelled => 'Cancelled';
+  String get rmabStatusCancelled => 'Cancelado';
 
   @override
-  String get rmabStatusDenied => 'Denied';
+  String get rmabStatusDenied => 'Denegado';
 
   @override
-  String get rmabStatusUnknown => 'Unknown';
+  String get rmabStatusUnknown => 'Desconocido';
 
   @override
   String narratedBy(String narrator) {
-    return 'Narrated by $narrator';
+    return 'Narrado por $narrator';
   }
 
   @override
-  String get onAudible => 'on Audible';
+  String get onAudible => 'en Audible';
 
   @override
   String percentComplete(String percent) {
-    return '$percent% complete';
+    return '$percent% completado';
   }
 
   @override
-  String get absorbing => 'Absorbing...';
+  String get absorbing => 'Reproduciendo...';
 
   @override
-  String get absorbAgain => 'Absorb Again';
+  String get absorbAgain => 'Reproducir de nuevo';
 
   @override
-  String get absorb => 'Absorb';
+  String get absorb => 'Reproducir';
 
   @override
-  String get ebookOnlyNoAudio => 'eBook Only - No Audio';
+  String get ebookOnlyNoAudio => 'Solo eBook, sin audio';
 
   @override
-  String get absorbAudioNotDownloaded => 'Audio not downloaded';
+  String get absorbAudioNotDownloaded => 'Audio no descargado';
 
   @override
   String get absorbAudioNotDownloadedEbookOnly =>
-      'Audio not downloaded, ebook only';
+      'Audio no descargado, solo ebook';
 
   @override
-  String get fullyAbsorbed => 'Fully Absorbed';
+  String get fullyAbsorbed => 'Terminado';
 
   @override
-  String get fullyAbsorbAction => 'Fully Absorb';
+  String get fullyAbsorbAction => 'Marcar como terminado';
 
   @override
-  String get fullyAbsorbAllAction => 'Fully Absorb All';
+  String get fullyAbsorbAllAction => 'Marcar todo como terminado';
 
   @override
-  String get removeFromAbsorbing => 'Remove from Absorbing';
+  String get removeFromAbsorbing => 'Quitar de En curso';
 
   @override
-  String get addToAbsorbing => 'Add to Absorbing';
+  String get addToAbsorbing => 'Añadir a En curso';
 
   @override
-  String get absorbNext => 'Absorb Next';
+  String get absorbNext => 'Reproducir a continuación';
 
   @override
-  String get absorbNextAdded => 'Up next in Absorbing';
+  String get absorbNextAdded => 'Siguiente en En curso';
 
   @override
-  String get absorbLast => 'Absorb Last';
+  String get absorbLast => 'Reproducir al final';
 
   @override
-  String get absorbNextHint => 'Right after what\'s playing now';
+  String get absorbNextHint => 'Justo después de lo que suena ahora';
 
   @override
-  String get absorbLastHint => 'At the end of the list';
+  String get absorbLastHint => 'Al final de la lista';
 
   @override
-  String get removedFromAbsorbing => 'Removed from Absorbing';
+  String get removedFromAbsorbing => 'Quitado de En curso';
 
   @override
-  String get addedToAbsorbing => 'Added to Absorbing';
+  String get addedToAbsorbing => 'Añadido a En curso';
 
   @override
-  String get removeFromContinueListening => 'Remove from Continue Listening';
+  String get removeFromContinueListening => 'Quitar de Continuar escuchando';
 
   @override
-  String get removedFromContinueListening => 'Removed from Continue Listening';
+  String get removedFromContinueListening => 'Quitado de Continuar escuchando';
 
   @override
-  String get removeFromContinueReading => 'Remove from Continue Reading';
+  String get removeFromContinueReading => 'Quitar de Seguir leyendo';
 
   @override
-  String get removedFromContinueReading => 'Removed from Continue Reading';
+  String get removedFromContinueReading => 'Quitado de Seguir leyendo';
 
   @override
-  String get sessionAdd => 'Add session';
+  String get sessionAdd => 'Añadir sesión';
 
   @override
   String sessionListenedFor(String duration) {
-    return 'Listened $duration';
+    return 'Escuchado: $duration';
   }
 
   @override
   String sessionReadFor(String duration) {
-    return 'Read $duration';
+    return 'Leído: $duration';
   }
 
   @override
-  String get sessionStartLabel => 'Started at';
+  String get sessionStartLabel => 'Hora de inicio';
 
   @override
-  String get sessionAdded => 'Session added';
+  String get sessionAdded => 'Sesión añadida';
 
   @override
-  String get sessionAddFailed => 'Could not add the session';
+  String get sessionAddFailed => 'No se ha podido añadir la sesión';
 
   @override
-  String get removeSeriesFromContinueSeries => 'Remove from Continue Series';
+  String get removeSeriesFromContinueSeries => 'Quitar de Continuar serie';
 
   @override
-  String get removedSeriesFromContinueSeries => 'Removed from Continue Series';
+  String get removedSeriesFromContinueSeries => 'Quitado de Continuar serie';
 
   @override
-  String get couldNotUpdate => 'Could not update, try again';
+  String get couldNotUpdate => 'No se ha podido actualizar, inténtalo de nuevo';
 
   @override
-  String get addToPlaylist => 'Add to Playlist';
+  String get addToPlaylist => 'Añadir a lista';
 
   @override
-  String get addToCollection => 'Add to Collection';
+  String get addToCollection => 'Añadir a colección';
 
   @override
-  String get downloadEbook => 'Download eBook';
+  String get downloadEbook => 'Descargar eBook';
 
   @override
-  String get downloadEbookAgain => 'Download eBook Again';
+  String get downloadEbookAgain => 'Volver a descargar eBook';
 
   @override
-  String get resetProgress => 'Reset Progress';
+  String get resetProgress => 'Restablecer progreso';
 
   @override
-  String get lookupLocalMetadata => 'Lookup Local Metadata';
+  String get lookupLocalMetadata => 'Buscar metadatos locales';
 
   @override
-  String get reLookupLocalMetadata => 'Re-Lookup Local Metadata';
+  String get reLookupLocalMetadata => 'Volver a buscar metadatos locales';
 
   @override
-  String get clearLocalMetadata => 'Clear Local Metadata';
+  String get clearLocalMetadata => 'Borrar metadatos locales';
 
   @override
-  String get searchOnGoodreads => 'Search on Goodreads';
+  String get searchOnGoodreads => 'Buscar en Goodreads';
 
   @override
-  String get editServerDetails => 'Edit Server Details';
+  String get editServerDetails => 'Editar datos en el servidor';
 
   @override
-  String get encodeTab => 'Encode';
+  String get encodeTab => 'Codificar';
 
   @override
-  String get codec => 'Codec';
+  String get codec => 'Códec';
 
   @override
   String get bitrate => 'Bitrate';
 
   @override
-  String get channels => 'Channels';
+  String get channels => 'Canales';
 
   @override
   String get mono => 'Mono';
 
   @override
-  String get stereo => 'Stereo';
+  String get stereo => 'Estéreo';
 
   @override
-  String get startM4bEncode => 'Start M4B Encode';
+  String get startM4bEncode => 'Codificar a M4B';
 
   @override
-  String get encodeStarted => 'M4B encode started';
+  String get encodeStarted => 'Codificación M4B iniciada';
 
   @override
-  String get encodeFailed => 'Failed to start encode';
+  String get encodeFailed => 'No se ha podido iniciar la codificación';
 
   @override
-  String get encodeFinished => 'M4B encode finished';
+  String get encodeFinished => 'Codificación M4B terminada';
 
   @override
-  String get currentlyLabel => 'Currently:';
+  String get currentlyLabel => 'Actualmente:';
 
   @override
   String encodeOutputPathNote(String path) {
-    return 'Finished M4B will be put into your audiobook folder at: $path/';
+    return 'El M4B terminado se guardará en la carpeta del audiolibro: $path/';
   }
 
   @override
   String encodeBackupNote(String itemId) {
-    return 'A backup of your original audio files will be stored in: /metadata/cache/items/$itemId/. Make sure to periodically purge items cache.';
+    return 'Se guardará una copia de seguridad de los audios originales en: /metadata/cache/items/$itemId/. Acuérdate de purgar la caché de elementos periódicamente.';
   }
 
   @override
-  String get encodeTimeNote => 'Encoding can take up to 30 minutes.';
+  String get encodeTimeNote => 'La codificación puede tardar hasta 30 minutos.';
 
   @override
   String get encodeRescanNote =>
-      'If you have the watcher disabled you will need to re-scan this audiobook afterwards.';
+      'Si tienes el observador desactivado, tendrás que volver a escanear este audiolibro después.';
 
   @override
-  String get aboutSection => 'About';
+  String get aboutSection => 'Acerca de';
 
   @override
   String chaptersCount(int count) {
-    return 'Chapters ($count)';
+    return 'Capítulos ($count)';
   }
 
   @override
   String audioTracksCount(int count) {
-    return 'Audio Tracks ($count)';
+    return 'Pistas de audio ($count)';
   }
 
   @override
   String libraryFilesCount(int count) {
-    return 'Library Files ($count)';
+    return 'Archivos de la biblioteca ($count)';
   }
 
   @override
-  String get chapters => 'Chapters';
+  String get chapters => 'Capítulos';
 
   @override
-  String get noChaptersBook => 'This book has no chapters';
+  String get noChaptersBook => 'Este libro no tiene capítulos';
 
   @override
-  String get noChaptersPodcast => 'This podcast has no chapters';
+  String get noChaptersPodcast => 'Este podcast no tiene capítulos';
 
   @override
-  String get failedToLoad => 'Failed to load';
+  String get failedToLoad => 'Error al cargar';
 
   @override
   String startedDate(String date) {
-    return 'Started $date';
+    return 'Empezado: $date';
   }
 
   @override
   String finishedDate(String date) {
-    return 'Finished $date';
+    return 'Terminado: $date';
   }
 
   @override
   String andCountMore(int count) {
-    return 'and $count more';
+    return 'y $count más';
   }
 
   @override
-  String get markAsFullyAbsorbedQuestion => 'Mark as Fully Absorbed?';
+  String get markAsFullyAbsorbedQuestion => '¿Marcar como terminado?';
 
   @override
   String get markAsFullyAbsorbedContent =>
-      'This will set your progress to 100% and stop playback if this book is playing.';
+      'Tu progreso pasará al 100% y se detendrá la reproducción si este libro está sonando.';
 
   @override
-  String get markedAsFinishedNiceWork => 'Marked as finished - nice work!';
+  String get markedAsFinishedNiceWork =>
+      'Marcado como terminado. ¡Buen trabajo!';
 
   @override
   String get failedToUpdateCheckConnection =>
-      'Failed to update - check your connection';
+      'No se ha podido actualizar, revisa tu conexión';
 
   @override
   String get markedFinishedWillSync =>
-      'Marked as finished - will sync when you\'re back online';
+      'Marcado como terminado; se sincronizará cuando vuelvas a tener conexión';
 
   @override
-  String get markAsNotFinishedQuestion => 'Mark as Not Finished?';
+  String get markAsNotFinishedQuestion => '¿Marcar como no terminado?';
 
   @override
   String get markAsNotFinishedContent =>
-      'This will clear the finished status and put your position back at the start.';
+      'Se quitará el estado de terminado y tu posición volverá al principio.';
 
   @override
-  String get unmark => 'Unmark';
+  String get unmark => 'Desmarcar';
 
   @override
   String get markedAsNotFinishedBackAtIt =>
-      'Marked as not finished - back at it!';
+      'Marcado como no terminado. ¡Vuelta a la carga!';
 
   @override
-  String get resetProgressQuestion => 'Reset Progress?';
+  String get resetProgressQuestion => '¿Restablecer progreso?';
 
   @override
   String get resetProgressListeningAndReading =>
-      'Your listening and reading progress will both go back to 0%.';
+      'Tu progreso de escucha y de lectura volverá al 0%.';
 
   @override
-  String get resetProgressListening =>
-      'Your listening progress will go back to 0%.';
+  String get resetProgressListening => 'Tu progreso de escucha volverá al 0%.';
 
   @override
-  String get resetProgressReading =>
-      'Your reading progress will go back to 0%.';
+  String get resetProgressReading => 'Tu progreso de lectura volverá al 0%.';
 
   @override
   String get resetProgressMarksUnread =>
-      'The book will also be marked as unread.';
+      'El libro también se marcará como no leído.';
 
   @override
-  String get resetProgressCantUndo => 'This can\'t be undone.';
+  String get resetProgressCantUndo => 'Esto no se puede deshacer.';
 
   @override
-  String get progressResetFreshStart => 'Progress reset - fresh start!';
+  String get progressResetFreshStart =>
+      'Progreso restablecido. ¡A empezar de cero!';
 
   @override
-  String get clearLocalMetadataQuestion => 'Clear Local Metadata?';
+  String get clearLocalMetadataQuestion => '¿Borrar metadatos locales?';
 
   @override
   String get clearLocalMetadataContent =>
-      'This will remove the locally stored metadata and revert to whatever the server has.';
+      'Se borrarán los metadatos guardados en el dispositivo y se usarán los del servidor.';
 
   @override
-  String get localMetadataCleared => 'Local metadata cleared';
+  String get localMetadataCleared => 'Metadatos locales borrados';
 
   @override
-  String get saveEbook => 'Save eBook';
+  String get saveEbook => 'Guardar eBook';
 
   @override
-  String get noEbookFileFound => 'No ebook file found';
+  String get noEbookFileFound => 'No se ha encontrado ningún archivo de ebook';
 
   @override
-  String get bookmark => 'Bookmark';
+  String get bookmark => 'Marcador';
 
   @override
-  String get bookmarks => 'Bookmarks';
+  String get bookmarks => 'Marcadores';
 
   @override
   String bookmarksWithCount(int count) {
-    return 'Bookmarks ($count)';
+    return 'Marcadores ($count)';
   }
 
   @override
-  String get playbackSpeed => 'Playback Speed';
+  String get playbackSpeed => 'Velocidad de reproducción';
 
   @override
-  String get noBookmarksYet => 'No bookmarks yet';
+  String get noBookmarksYet => 'Aún no hay marcadores';
 
   @override
   String get longPressBookmarkHint =>
-      'Long-press the bookmark button to quick save';
+      'Mantén pulsado el botón de marcador para guardar rápido';
 
   @override
-  String get addBookmark => 'Add Bookmark';
+  String get addBookmark => 'Añadir marcador';
 
   @override
-  String get editBookmark => 'Edit Bookmark';
+  String get editBookmark => 'Editar marcador';
 
   @override
-  String get titleLabel => 'Title';
+  String get titleLabel => 'Título';
 
   @override
-  String get noteOptionalLabel => 'Note (optional)';
+  String get noteOptionalLabel => 'Nota (opcional)';
 
   @override
-  String get editLayout => 'Edit Layout';
+  String get editLayout => 'Editar diseño';
 
   @override
-  String get inMenu => 'In menu';
+  String get inMenu => 'En el menú';
 
   @override
-  String get bookmarkAdded => 'Bookmark added';
+  String get bookmarkAdded => 'Marcador añadido';
 
   @override
-  String get startPlayingSomethingFirst => 'Start playing something first';
+  String get startPlayingSomethingFirst => 'Primero reproduce algo';
 
   @override
-  String get playbackHistory => 'Playback History';
+  String get playbackHistory => 'Historial de reproducción';
 
   @override
-  String get historyLocalTab => 'History';
+  String get historyLocalTab => 'Historial';
 
   @override
-  String get historyServerTab => 'Sessions';
+  String get historyServerTab => 'Sesiones';
 
   @override
-  String get historyNoServerSessions => 'No server sessions for this item yet';
+  String get historyNoServerSessions =>
+      'Aún no hay sesiones de este elemento en el servidor';
 
   @override
-  String get historyServerLoadFailed => 'Could not load server sessions';
+  String get historyServerLoadFailed =>
+      'No se han podido cargar las sesiones del servidor';
 
   @override
-  String get clearHistoryTooltip => 'Clear history';
+  String get clearHistoryTooltip => 'Borrar historial';
 
   @override
-  String get tapEventToJump => 'Tap an event to jump to that position';
+  String get tapEventToJump => 'Toca un evento para saltar a esa posición';
 
   @override
-  String get noHistoryYet => 'No history yet';
+  String get noHistoryYet => 'Aún no hay historial';
 
   @override
   String jumpedToPosition(String position) {
-    return 'Jumped to $position';
+    return 'Has saltado a $position';
   }
 
   @override
-  String get jumpUndoMessage => 'Moved your spot';
+  String get jumpUndoMessage => 'Has cambiado de posición';
 
   @override
-  String get jumpUndoAction => 'Undo';
+  String get jumpUndoAction => 'Deshacer';
 
   @override
   String booksInSeriesCount(int count) {
-    return '$count books in this series';
+    return '$count libros en esta serie';
   }
 
   @override
   String bookNumber(String number) {
-    return 'Book $number';
+    return 'Libro $number';
   }
 
   @override
   String downloadRemainingCount(int count) {
-    return 'Download Remaining ($count)';
+    return 'Descargar los restantes ($count)';
   }
 
   @override
-  String get downloadAll => 'Download All';
+  String get downloadAll => 'Descargar todo';
 
   @override
-  String get markAllNotFinished => 'Mark All Not Finished';
+  String get markAllNotFinished => 'Marcar todo como no terminado';
 
   @override
-  String get markAllFinished => 'Mark All Finished';
+  String get markAllFinished => 'Marcar todo como terminado';
 
   @override
-  String get markAllNotFinishedQuestion => 'Mark All Not Finished?';
+  String get markAllNotFinishedQuestion => '¿Marcar todo como no terminado?';
 
   @override
-  String get fullyAbsorbSeries => 'Fully Absorb Series?';
+  String get fullyAbsorbSeries => '¿Marcar la serie como terminada?';
 
   @override
-  String get turnAutoDownloadOff => 'Turn Auto-Download Off';
+  String get turnAutoDownloadOff => 'Desactivar descarga automática';
 
   @override
-  String get turnAutoDownloadOn => 'Turn Auto-Download On';
+  String get turnAutoDownloadOn => 'Activar descarga automática';
 
   @override
-  String get autoDownloadThisSeries => 'Auto-Download This Series?';
+  String get autoDownloadThisSeries => '¿Descargar esta serie automáticamente?';
 
   @override
   String get autoDownloadSeriesContent =>
-      'Automatically download the next books as you listen.';
+      'Descarga automáticamente los siguientes libros mientras escuchas.';
 
   @override
-  String get standalone => 'Standalone';
+  String get standalone => 'Independiente';
 
   @override
-  String get episodes => 'Episodes';
+  String get episodes => 'Episodios';
 
   @override
-  String get noEpisodesFound => 'No episodes found';
+  String get noEpisodesFound => 'No se han encontrado episodios';
 
   @override
-  String get markFinished => 'Mark Finished';
+  String get markFinished => 'Marcar como terminado';
 
   @override
-  String get markUnfinished => 'Mark Unfinished';
+  String get markUnfinished => 'Marcar como no terminado';
 
   @override
-  String get allEpisodes => 'All Episodes';
+  String get allEpisodes => 'Todos los episodios';
 
   @override
-  String get aboutThisEpisode => 'About This Episode';
+  String get aboutThisEpisode => 'Sobre este episodio';
 
   @override
-  String get reversePlayOrder => 'Reverse play order';
+  String get reversePlayOrder => 'Invertir orden de reproducción';
 
   @override
   String selectedCount(int count) {
-    return '$count selected';
+    return '$count seleccionado(s)';
   }
 
   @override
-  String get selectAll => 'Select All';
+  String get selectAll => 'Seleccionar todo';
 
   @override
-  String get deselectAll => 'Deselect All';
+  String get deselectAll => 'Deseleccionar todo';
 
   @override
-  String get autoDownloadThisPodcast => 'Auto-Download This Podcast?';
+  String get autoDownloadThisPodcast =>
+      '¿Descargar este podcast automáticamente?';
 
   @override
   String get autoDownloadPodcastContent =>
-      'Automatically download the next episodes as you listen.';
+      'Descarga automáticamente los siguientes episodios mientras escuchas.';
 
   @override
-  String get download => 'Download';
+  String get download => 'Descargar';
 
   @override
-  String get deleteDownload => 'Delete Download';
+  String get deleteDownload => 'Borrar descarga';
 
   @override
-  String get casting => 'Casting';
+  String get casting => 'Transmitiendo';
 
   @override
-  String get castingTo => 'Casting to';
+  String get castingTo => 'Transmitiendo a';
 
   @override
-  String get editDetails => 'Edit Details';
+  String get editDetails => 'Editar detalles';
 
   @override
-  String get quickMatch => 'Quick Match';
+  String get quickMatch => 'Identificación rápida';
 
   @override
-  String get quickMatchNoUpdates => 'No updates necessary';
+  String get quickMatchNoUpdates => 'No hace falta actualizar nada';
 
   @override
-  String get custom => 'Custom';
+  String get custom => 'Personalizado';
 
   @override
-  String get authorOptionalLabel => 'Author (optional)';
+  String get authorOptionalLabel => 'Autor (opcional)';
 
   @override
   String get noResultsFound =>
-      'No results found.\nTry adjusting your search or provider.';
+      'No hay resultados.\nPrueba a cambiar la búsqueda o el proveedor.';
 
   @override
-  String get searchForMetadataAbove => 'Search for metadata above';
+  String get searchForMetadataAbove => 'Busca metadatos arriba';
 
   @override
-  String get applyThisMatch => 'Apply This Match?';
+  String get applyThisMatch => '¿Aplicar esta coincidencia?';
 
   @override
-  String get metadataUpdated => 'Metadata updated';
+  String get metadataUpdated => 'Metadatos actualizados';
 
   @override
-  String get failedToUpdateMetadata => 'Failed to update metadata';
+  String get failedToUpdateMetadata =>
+      'No se han podido actualizar los metadatos';
 
   @override
-  String get subtitleLabel => 'Subtitle';
+  String get subtitleLabel => 'Subtítulo';
 
   @override
-  String get authorLabel => 'Author';
+  String get authorLabel => 'Autor';
 
   @override
-  String get narratorLabel => 'Narrator';
+  String get narratorLabel => 'Narrador';
 
   @override
-  String get seriesLabel => 'Series';
+  String get seriesLabel => 'Serie';
 
   @override
-  String get addSeries => 'Add series';
+  String get addSeries => 'Añadir serie';
 
   @override
-  String get removeSeries => 'Remove series';
+  String get removeSeries => 'Quitar serie';
 
   @override
-  String get descriptionLabel => 'Description';
+  String get descriptionLabel => 'Descripción';
 
   @override
-  String get publisherLabel => 'Publisher';
+  String get publisherLabel => 'Editorial';
 
   @override
-  String get yearLabel => 'Year';
+  String get yearLabel => 'Año';
 
   @override
-  String get genresLabel => 'Genres';
+  String get genresLabel => 'Géneros';
 
   @override
-  String get tagsLabel => 'Tags';
+  String get tagsLabel => 'Etiquetas';
 
   @override
-  String get commaSeparated => 'Comma separated';
+  String get commaSeparated => 'Separados por comas';
 
   @override
   String get asinLabel => 'ASIN';
@@ -5426,373 +5473,377 @@ class AppLocalizationsEs extends AppLocalizations {
   String get isbnLabel => 'ISBN';
 
   @override
-  String get coverImage => 'Cover Image';
+  String get coverImage => 'Imagen de portada';
 
   @override
-  String get coverRemove => 'Remove cover';
+  String get coverRemove => 'Quitar portada';
 
   @override
   String get coverRemoveConfirm =>
-      'Remove this book\'s cover? It will show the generated title card instead.';
+      '¿Quitar la portada de este libro? Se mostrará la tarjeta de título generada.';
 
   @override
-  String get coverRemoved => 'Cover removed';
+  String get coverRemoved => 'Portada eliminada';
 
   @override
-  String get coverRemoveFailed => 'Could not remove the cover';
+  String get coverRemoveFailed => 'No se ha podido quitar la portada';
 
   @override
-  String get coverUrlLabel => 'Cover URL';
+  String get coverUrlLabel => 'URL de la portada';
 
   @override
   String get coverUrlHint => 'https://...';
 
   @override
-  String get localMetadata => 'Local Metadata';
+  String get localMetadata => 'Metadatos locales';
 
   @override
-  String get overrideLocalDisplay => 'Override local display';
+  String get overrideLocalDisplay => 'Cambiar lo que se muestra aquí';
 
   @override
-  String get metadataSavedLocally => 'Metadata saved locally';
+  String get metadataSavedLocally => 'Metadatos guardados en el dispositivo';
 
   @override
-  String get notes => 'Notes';
+  String get notes => 'Notas';
 
   @override
-  String get newNote => 'New Note';
+  String get newNote => 'Nueva nota';
 
   @override
-  String get editNote => 'Edit Note';
+  String get editNote => 'Editar nota';
 
   @override
-  String get noNotesYet => 'No notes yet';
+  String get noNotesYet => 'Aún no hay notas';
 
   @override
-  String get markdownIsSupported => 'Markdown is supported';
+  String get markdownIsSupported => 'Admite Markdown';
 
   @override
   String get markdownMd => 'Markdown (.md)';
 
   @override
-  String get keepsFormattingIntact => 'Keeps formatting intact';
+  String get keepsFormattingIntact => 'Conserva el formato';
 
   @override
-  String get plainTextTxt => 'Plain Text (.txt)';
+  String get plainTextTxt => 'Texto sin formato (.txt)';
 
   @override
-  String get simpleTextNoFormatting => 'Simple text, no formatting';
+  String get simpleTextNoFormatting => 'Texto simple, sin formato';
 
   @override
-  String get untitledNote => 'Untitled note';
+  String get untitledNote => 'Nota sin título';
 
   @override
-  String get titleHint => 'Title';
+  String get titleHint => 'Título';
 
   @override
-  String get noteBodyHint => 'Write your note... (supports markdown)';
+  String get noteBodyHint => 'Escribe tu nota... (admite markdown)';
 
   @override
-  String get nothingToPreview => 'Nothing to preview';
+  String get nothingToPreview => 'Nada que previsualizar';
 
   @override
-  String get audioEnhancements => 'Audio Enhancements';
+  String get audioEnhancements => 'Mejoras de audio';
 
   @override
-  String get presets => 'PRESETS';
+  String get presets => 'PREAJUSTES';
 
   @override
-  String get equalizer => 'EQUALIZER';
+  String get equalizer => 'ECUALIZADOR';
 
   @override
-  String get effects => 'EFFECTS';
+  String get effects => 'EFECTOS';
 
   @override
-  String get bassBoost => 'Bass Boost';
+  String get bassBoost => 'Refuerzo de graves';
 
   @override
-  String get surround => 'Surround';
+  String get surround => 'Envolvente';
 
   @override
-  String get loudness => 'Loudness';
+  String get loudness => 'Sonoridad';
 
   @override
-  String get pitch => 'Pitch';
+  String get pitch => 'Tono';
 
   @override
-  String get monoAudio => 'Mono Audio';
+  String get monoAudio => 'Audio mono';
 
   @override
-  String get skipSilence => 'Skip Silence';
+  String get skipSilence => 'Saltar silencios';
 
   @override
-  String get resetAll => 'Reset All';
+  String get resetAll => 'Restablecer todo';
 
   @override
-  String get collectionNotFound => 'Collection not found';
+  String get collectionNotFound => 'Colección no encontrada';
 
   @override
-  String get deleteCollection => 'Delete Collection';
+  String get deleteCollection => 'Borrar colección';
 
   @override
   String get deleteCollectionContent =>
-      'Are you sure you want to delete this collection?';
+      '¿Seguro que quieres borrar esta colección?';
 
   @override
-  String get deleteCollectionFailed => 'Couldn\'t delete the collection';
+  String get deleteCollectionFailed => 'No se ha podido borrar la colección';
 
   @override
   String get deletePermissionRequired =>
-      'Delete permission required. Ask the root admin to grant you the delete permission.';
+      'Se necesita permiso de borrado. Pide al administrador root que te lo conceda.';
 
   @override
-  String get deleteFilesCheckbox => 'Also delete the files on the server';
+  String get deleteFilesCheckbox => 'Borrar también los archivos del servidor';
 
   @override
   String get deleteFilesCheckedHint =>
-      'The files are deleted from the server for good.';
+      'Los archivos se borran del servidor para siempre.';
 
   @override
   String get deleteFilesUncheckedHint =>
-      'The files stay on the server, so the next library scan can add this back.';
+      'Los archivos se quedan en el servidor, así que el próximo escaneo puede volver a añadirlo.';
 
   @override
-  String get deleteFromServerAction => 'Delete from Server';
+  String get deleteFromServerAction => 'Borrar del servidor';
 
   @override
-  String get deleteFromServerTitle => 'Delete from server';
+  String get deleteFromServerTitle => 'Borrar del servidor';
 
   @override
   String deleteFromServerContent(String title) {
-    return 'Delete \"$title\" from Audiobookshelf?';
+    return '¿Borrar \"$title\" de Audiobookshelf?';
   }
 
   @override
   String deletedFromServer(String title) {
-    return 'Deleted \"$title\"';
+    return '\"$title\" borrado';
   }
 
   @override
   String get deleteFromServerFailed =>
-      'Couldn\'t delete that. Check the server logs.';
+      'No se ha podido borrar. Revisa los registros del servidor.';
 
   @override
-  String get playlistNotFound => 'Playlist not found';
+  String get playlistNotFound => 'Lista de reproducción no encontrada';
 
   @override
-  String get deletePlaylist => 'Delete Playlist';
+  String get deletePlaylist => 'Borrar lista';
 
   @override
   String get deletePlaylistContent =>
-      'Are you sure you want to delete this playlist?';
+      '¿Seguro que quieres borrar esta lista de reproducción?';
 
   @override
-  String get newPlaylist => 'New Playlist';
+  String get newPlaylist => 'Nueva lista';
 
   @override
-  String get playlistNameHint => 'Playlist name';
+  String get playlistNameHint => 'Nombre de la lista';
 
   @override
   String addedToName(String name) {
-    return 'Added to \"$name\"';
+    return 'Añadido a \"$name\"';
   }
 
   @override
-  String get failedToAdd => 'Failed to add';
+  String get failedToAdd => 'Error al añadir';
 
   @override
-  String get newCollection => 'New Collection';
+  String get newCollection => 'Nueva colección';
 
   @override
-  String get collectionNameHint => 'Collection name';
+  String get collectionNameHint => 'Nombre de la colección';
 
   @override
-  String get listsNewCollectionSubtitle => 'Group books into a list you keep';
+  String get listsNewCollectionSubtitle => 'Agrupa libros en una lista propia';
 
   @override
   String get listsNewCollectionNeedsBookSubtitle =>
-      'Start it with at least one book';
+      'Empiézala con al menos un libro';
 
   @override
-  String get listsNewPlaylistSubtitle => 'Line up books to listen to in order';
+  String get listsNewPlaylistSubtitle =>
+      'Ordena libros para escucharlos seguidos';
 
   @override
-  String get listsAddBooksNow => 'Add books now';
+  String get listsAddBooksNow => 'Añadir libros ahora';
 
   @override
   String get listsPickBooksNext =>
-      'You\'ll pick books next. A collection on this server needs at least one.';
+      'Ahora elegirás los libros. En este servidor, una colección necesita al menos uno.';
 
   @override
-  String get listsCreate => 'Create';
+  String get listsCreate => 'Crear';
 
   @override
   String get listsCollectionNeedsBook =>
-      'A collection needs at least one book, so nothing was created.';
+      'Una colección necesita al menos un libro, así que no se ha creado nada.';
 
   @override
-  String get listsCreateFailed => 'Couldn\'t create it';
+  String get listsCreateFailed => 'No se ha podido crear';
 
   @override
-  String get castToDevice => 'Cast to Device';
+  String get castToDevice => 'Transmitir a dispositivo';
 
   @override
-  String get settingsGroupCasting => 'Casting';
+  String get settingsGroupCasting => 'Transmisión';
 
   @override
-  String get castThroughPhoneLabel => 'Cast through this phone';
+  String get castThroughPhoneLabel => 'Transmitir a través de este móvil';
 
   @override
   String get castThroughPhoneSubtitle =>
-      'For a server your cast device can\'t reach on its own. The phone has to stay on the same Wi-Fi while casting';
+      'Para un servidor al que tu dispositivo Cast no llega por sí solo. El móvil tiene que seguir en la misma Wi-Fi mientras transmites';
 
   @override
   String get castNarratedUnavailable =>
-      'A book narrated from its ebook can\'t be cast';
+      'No se puede transmitir un libro narrado a partir de su ebook';
 
   @override
-  String get searchingForCastDevices => 'Searching for Cast devices...';
+  String get searchingForCastDevices => 'Buscando dispositivos Cast...';
 
   @override
-  String get castDevice => 'Cast Device';
+  String get castDevice => 'Dispositivo Cast';
 
   @override
-  String get stopCasting => 'Stop Casting';
+  String get stopCasting => 'Dejar de transmitir';
 
   @override
-  String get disconnect => 'Disconnect';
+  String get disconnect => 'Desconectar';
 
   @override
-  String get audioOutput => 'Audio Output';
+  String get audioOutput => 'Salida de audio';
 
   @override
-  String get noOutputDevicesFound => 'No output devices found';
+  String get noOutputDevicesFound =>
+      'No se han encontrado dispositivos de salida';
 
   @override
-  String get welcomeToAbsorb => 'Welcome to Absorb';
+  String get welcomeToAbsorb => 'Te damos la bienvenida a Karbook';
 
   @override
-  String get welcomeTagline => 'An Audiobookshelf client.';
+  String get welcomeTagline => 'Cliente para BookOrbit y Audiobookshelf.';
 
   @override
-  String get welcomeAbsorbingTitle => 'Absorbing';
+  String get welcomeAbsorbingTitle => 'En curso';
 
   @override
   String get welcomeAbsorbingIntro =>
-      'We use \"absorb\" in place of \"play\" and \"listen\". Prefer the classic wording? Switch it in Settings.';
+      'Todo lo que tienes a medias, a un toque.';
 
   @override
   String get welcomeAbsorbingTabBullet =>
-      'Absorbing tab - what you\'re currently listening to';
+      'Pestaña En curso: lo que estás escuchando';
 
   @override
-  String get welcomeAbsorbButtonBullet => 'Absorb button - start playback';
+  String get welcomeAbsorbButtonBullet =>
+      'Botón Reproducir: empieza a reproducir';
 
   @override
-  String get welcomeFullyAbsorbBullet => 'Fully Absorb - mark as finished';
+  String get welcomeFullyAbsorbBullet => 'Marcar como terminado';
 
   @override
-  String get welcomeGettingAroundTitle => 'Getting around';
+  String get welcomeGettingAroundTitle => 'Cómo moverte';
 
   @override
   String get welcomeGettingAroundBody =>
-      'Tap any cover to open its details. Continue Listening cards are different - tap to play right away, press and hold to open details.';
+      'Toca cualquier portada para ver sus detalles. Las tarjetas de Continuar escuchando son distintas: toca para reproducir al momento y mantén pulsado para ver los detalles.';
 
   @override
-  String get welcomeMakeItYoursTitle => 'Make it yours';
+  String get welcomeMakeItYoursTitle => 'Hazlo tuyo';
 
   @override
   String get welcomeMakeItYoursBody =>
-      'Mess around in Settings to tune Absorb to your taste. The Tips & Hidden Features section in there is worth a look.';
+      'Trastea en Ajustes para dejar Karbook a tu gusto. Merece la pena mirar la sección de consejos y funciones ocultas.';
 
   @override
-  String get getStarted => 'Get Started';
+  String get getStarted => 'Empezar';
 
   @override
-  String get showMore => 'Show more';
+  String get showMore => 'Ver más';
 
   @override
-  String get showLess => 'Show less';
+  String get showLess => 'Ver menos';
 
   @override
-  String get readMore => 'Read more';
+  String get readMore => 'Leer más';
 
   @override
-  String get removeDownloadQuestion => 'Remove download?';
+  String get removeDownloadQuestion => '¿Eliminar descarga?';
 
   @override
-  String get removeDownloadContent => 'This will be removed from your device.';
+  String get removeDownloadContent => 'Se eliminará de tu dispositivo.';
 
   @override
   String get removeWhichDownload =>
-      'The audiobook and the ebook are both on this device. Choose what to remove.';
+      'El audiolibro y el ebook están en este dispositivo. Elige qué eliminar.';
 
   @override
-  String get downloadRemoved => 'Download removed';
+  String get downloadRemoved => 'Descarga eliminada';
 
   @override
-  String get finished => 'Finished';
+  String get finished => 'Terminado';
 
   @override
-  String get saved => 'Downloaded';
+  String get saved => 'Descargado';
 
   @override
-  String get selectLibrary => 'Select Library';
+  String get selectLibrary => 'Seleccionar biblioteca';
 
   @override
-  String get switchLibraryTooltip => 'Switch library';
+  String get switchLibraryTooltip => 'Cambiar de biblioteca';
 
   @override
-  String get refreshTooltip => 'Refresh';
+  String get refreshTooltip => 'Actualizar';
 
   @override
-  String get openNowPlayingTooltip => 'Open Now Playing';
+  String get openNowPlayingTooltip => 'Abrir En reproducción';
 
   @override
-  String get previousChapterTooltip => 'Previous chapter';
+  String get previousChapterTooltip => 'Capítulo anterior';
 
   @override
-  String get nextChapterTooltip => 'Next chapter';
+  String get nextChapterTooltip => 'Capítulo siguiente';
 
   @override
-  String get noBooksFound => 'No books found';
+  String get noBooksFound => 'No se han encontrado libros';
 
   @override
-  String get userFallback => 'User';
+  String get userFallback => 'Usuario';
 
   @override
-  String get rootAdmin => 'Root Admin';
+  String get rootAdmin => 'Administrador root';
 
   @override
   String get admin => 'Admin';
 
   @override
-  String get serverAdmin => 'Server Admin';
+  String get serverAdmin => 'Administración del servidor';
 
   @override
-  String get serverAdminSubtitle => 'Manage users, libraries & server settings';
+  String get serverAdminSubtitle =>
+      'Gestiona usuarios, bibliotecas y ajustes del servidor';
 
   @override
   String serverUpdateAvailable(String version) {
-    return 'Server update $version available';
+    return 'Actualización $version del servidor disponible';
   }
 
   @override
-  String get justNow => 'Just now';
+  String get justNow => 'Ahora mismo';
 
   @override
   String minutesAgo(int count) {
-    return '${count}m ago';
+    return 'hace $count min';
   }
 
   @override
   String hoursAgo(int count) {
-    return '${count}h ago';
+    return 'hace $count h';
   }
 
   @override
   String daysAgo(int count) {
-    return '${count}d ago';
+    return 'hace $count d';
   }
 
   @override
@@ -5808,87 +5859,89 @@ class AppLocalizationsEs extends AppLocalizations {
   String get root => 'Root';
 
   @override
-  String get coverPlayPause => 'Cover play/pause';
+  String get coverPlayPause => 'Reproducir/pausar en la portada';
 
   @override
-  String get coverPlayPauseOnSubtitle => 'On - tap cover art to play/pause';
+  String get coverPlayPauseOnSubtitle =>
+      'Activado: toca la portada para reproducir o pausar';
 
   @override
   String get coverPlayPauseOffSubtitle =>
-      'Off - dedicated play/pause button in controls';
+      'Desactivado: botón de reproducir/pausar en los controles';
 
   @override
-  String get cardBackground => 'Card background';
+  String get cardBackground => 'Fondo de tarjeta';
 
   @override
-  String get bookCardsBackground => 'Book cards';
+  String get bookCardsBackground => 'Tarjetas de libros';
 
   @override
   String get bookCardsBackgroundSubtitle =>
-      'Behind the player card and book details';
+      'Detrás del reproductor y los detalles del libro';
 
   @override
-  String get cardBackgroundBlurred => 'Blurred';
+  String get cardBackgroundBlurred => 'Desenfocado';
 
   @override
-  String get cardBackgroundGradient => 'Gradient';
+  String get cardBackgroundGradient => 'Degradado';
 
   @override
-  String get cardBackgroundSolid => 'Solid';
+  String get cardBackgroundSolid => 'Sólido';
 
   @override
   String get cardBackgroundTonal => 'Tonal';
 
   @override
-  String get watchVersionMismatchTitle => 'Watch and phone don\'t match';
+  String get watchVersionMismatchTitle => 'El reloj y el móvil no coinciden';
 
   @override
-  String get keyboardShortcuts => 'Keyboard shortcuts';
+  String get keyboardShortcuts => 'Atajos de teclado';
 
   @override
-  String get startWithWindowsLabel => 'Start with Windows';
+  String get startWithWindowsLabel => 'Iniciar con Windows';
 
   @override
   String get startWithWindowsSubtitle =>
-      'Open the app when you sign in to this computer';
+      'Abre la app al iniciar sesión en este ordenador';
 
   @override
-  String get startWithWindowsFailed => 'Could not change this in Windows';
+  String get startWithWindowsFailed =>
+      'No se ha podido cambiar esto en Windows';
 
   @override
-  String get shortcutPlayPause => 'Play or pause';
+  String get shortcutPlayPause => 'Reproducir o pausar';
 
   @override
-  String get shortcutSkip => 'Skip back or forward';
+  String get shortcutSkip => 'Retroceder o avanzar';
 
   @override
-  String get shortcutChapter => 'Previous or next chapter';
+  String get shortcutChapter => 'Capítulo anterior o siguiente';
 
   @override
-  String get shortcutTabs => 'Switch tabs';
+  String get shortcutTabs => 'Cambiar de pestaña';
 
   @override
-  String get shortcutSearch => 'Search';
+  String get shortcutSearch => 'Buscar';
 
   @override
-  String get shortcutBack => 'Go back';
+  String get shortcutBack => 'Volver';
 
   @override
-  String get shortcutKeysPlayPause => 'Space';
+  String get shortcutKeysPlayPause => 'Espacio';
 
   @override
   String shortcutKeysSkip(String mod) {
-    return '$mod + Left or Right';
+    return '$mod + Izquierda o Derecha';
   }
 
   @override
   String shortcutKeysChapter(String mod) {
-    return '$mod + Shift + Left or Right';
+    return '$mod + Mayús + Izquierda o Derecha';
   }
 
   @override
   String shortcutKeysTabs(String mod) {
-    return '$mod + 1 to 5';
+    return '$mod + 1 a 5';
   }
 
   @override
@@ -5898,107 +5951,107 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String shortcutKeysSettings(String mod) {
-    return '$mod + comma';
+    return '$mod + coma';
   }
 
   @override
-  String get shortcutKeysBack => 'Alt + Left, or the mouse\'s back button';
+  String get shortcutKeysBack => 'Alt + Izquierda, o el botón atrás del ratón';
 
   @override
   String get watchVersionOlderBody =>
-      'Absorb on your watch is older than on this phone. Turn on Auto update in the watch app\'s settings, or install the new watch app.';
+      'Karbook en tu reloj es más antiguo que en este móvil. Activa la actualización automática en los ajustes de la app del reloj o instala la nueva app para el reloj.';
 
   @override
   String get watchVersionNewerBody =>
-      'Absorb on your watch is newer than on this phone. Update Absorb on this phone so the two match.';
+      'Karbook en tu reloj es más reciente que en este móvil. Actualiza Karbook en este móvil para que coincidan.';
 
   @override
   String get cardBackgroundHydroDip => 'Hydro dip';
 
   @override
-  String get cardBackgroundSoak => 'Soak';
+  String get cardBackgroundSoak => 'Empapado';
 
   @override
-  String get cardBackgroundSoakIn => 'Soak in';
+  String get cardBackgroundSoakIn => 'Calado';
 
   @override
-  String get cardSwipeStyle => 'Card swipe style';
+  String get cardSwipeStyle => 'Estilo de deslizamiento';
 
   @override
-  String get cardSwipeStyleClassic => 'Classic';
+  String get cardSwipeStyleClassic => 'Clásico';
 
   @override
-  String get cardSwipeStyleCarousel => 'Carousel';
+  String get cardSwipeStyleCarousel => 'Carrusel';
 
   @override
-  String get cardSwipeStyleStack => 'Stack';
+  String get cardSwipeStyleStack => 'Pila';
 
   @override
   String get queueModeMergedSubtitle =>
-      'Playback stops, manual queue, or auto-plays next item';
+      'La reproducción se detiene, sigue la cola manual o salta al siguiente';
 
   @override
-  String get queueModeSeriesLabel => 'Series';
+  String get queueModeSeriesLabel => 'Serie';
 
   @override
-  String get queueModeShowLabel => 'Show';
+  String get queueModeShowLabel => 'Programa';
 
   @override
-  String get queueModeInfoSeries => 'Series';
+  String get queueModeInfoSeries => 'Serie';
 
   @override
   String get queueModeInfoSeriesDesc =>
-      'Automatically plays the next book in a series or the next episode in a podcast show.';
+      'Reproduce automáticamente el siguiente libro de una serie o el siguiente episodio de un podcast.';
 
   @override
-  String get resetButtonGridQuestion => 'Reset button grid?';
+  String get resetButtonGridQuestion => '¿Restablecer botones?';
 
   @override
   String get resetButtonGridContent =>
-      'This will restore the default button layout, order, and toggle settings.';
+      'Se restaurarán el diseño, el orden y los ajustes predeterminados de los botones.';
 
   @override
-  String get reset => 'Reset';
+  String get reset => 'Restablecer';
 
   @override
-  String get buttonGridReset => 'Button grid reset';
+  String get buttonGridReset => 'Botones restablecidos';
 
   @override
-  String get resetButtonGrid => 'Reset button grid';
+  String get resetButtonGrid => 'Restablecer botones';
 
   @override
-  String get chapterBarrierOnRewind => 'Chapter barrier on rewind';
+  String get chapterBarrierOnRewind => 'Barrera de capítulo al retroceder';
 
   @override
-  String get chapterBarrierInfoTitle => 'Chapter barrier';
+  String get chapterBarrierInfoTitle => 'Barrera de capítulo';
 
   @override
   String get chapterBarrierInfoContent =>
-      'When skipping back, the playback will snap to the start of the current chapter instead of crossing into the previous one.\n\nDouble-tap the skip back button within 2 seconds to break through the barrier.';
+      'Al retroceder, la reproducción se para en el inicio del capítulo actual en lugar de pasar al anterior.\n\nPulsa dos veces el botón de retroceso en menos de 2 segundos para saltarte la barrera.';
 
   @override
   String get chapterBarrierOnRewindOnSubtitle =>
-      'On - rewind snaps to chapter start';
+      'Activado: al retroceder, se detiene en el inicio del capítulo';
 
   @override
   String get chapterBarrierOnRewindOffSubtitle =>
-      'Off - rewind crosses chapter boundaries';
+      'Desactivado: al retroceder, puede pasar al capítulo anterior';
 
   @override
   String autoRewindOnSubtitleFormat(String min, String max) {
-    return 'On -${min}s to ${max}s based on pause length';
+    return 'Activado: de ${min}s a ${max}s según la duración de la pausa';
   }
 
   @override
-  String get rewindOnSessionStart => 'Rewind on session start';
+  String get rewindOnSessionStart => 'Retroceder al iniciar sesión de escucha';
 
   @override
   String get rewindOnSessionStartInfoContent =>
-      'Normal auto-rewind triggers when you resume from a pause within an active session. This setting adds a rewind when starting a completely new session - for example after the app was closed, playback was stopped, or you open the app fresh.\n\nWhen enabled, playback rewinds by the full max rewind amount at the start of every new session so you can re-hear where you left off.';
+      'El retroceso automático normal actúa al reanudar tras una pausa en una sesión activa. Este ajuste añade un retroceso al empezar una sesión totalmente nueva: por ejemplo, tras cerrar la app, detener la reproducción o abrir la app de cero.\n\nSi está activado, la reproducción retrocede el máximo configurado al inicio de cada sesión nueva para que vuelvas a oír dónde lo dejaste.';
 
   @override
   String rewindOnSessionStartOnSubtitle(String seconds) {
-    return 'On - rewinds ${seconds}s when starting a new session';
+    return 'Activado: retrocede ${seconds}s al empezar una sesión nueva';
   }
 
   @override
@@ -6013,21 +6066,21 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String rewindSecondsPause(String seconds) {
-    return '${seconds}s pause';
+    return 'pausa de ${seconds}s';
   }
 
   @override
   String rewindMinPause(String minutes) {
-    return '$minutes min pause';
+    return 'pausa de $minutes min';
   }
 
   @override
   String rewindHrPause(String hours) {
-    return '$hours hr pause';
+    return 'pausa de $hours h';
   }
 
   @override
-  String get rewindOneHrPause => '1 hr pause';
+  String get rewindOneHrPause => 'pausa de 1 h';
 
   @override
   String speedValue(String speed) {
@@ -6045,26 +6098,26 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get chimeBeforeSleep => 'Chime before sleep';
+  String get chimeBeforeSleep => 'Aviso sonoro antes de dormir';
 
   @override
   String get chimeBeforeSleepOnSubtitle =>
-      'Plays a gentle bell when the timer is about to end';
+      'Suena una campana suave cuando el temporizador va a terminar';
 
   @override
-  String get chimeBeforeSleepOffSubtitle => 'No sound warning before sleep';
+  String get chimeBeforeSleepOffSubtitle => 'Sin aviso sonoro antes de dormir';
 
   @override
-  String get windDownDuration => 'Wind-down duration';
+  String get windDownDuration => 'Duración de la transición';
 
   @override
   String windDownDurationSubtitle(int seconds) {
-    return 'Fade and chime start ${seconds}s before sleep';
+    return 'El fundido y la campana empiezan ${seconds}s antes';
   }
 
   @override
   String fadeVolumeOnSubtitleDynamic(int seconds) {
-    return 'Gradually lowers volume over the last ${seconds}s';
+    return 'Baja el volumen poco a poco en los últimos ${seconds}s';
   }
 
   @override
@@ -6077,239 +6130,244 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get endOfChapterShort => 'End of chapter';
+  String get endOfChapterShort => 'Fin del capítulo';
 
   @override
-  String get endOfChapterOnSubtitle => 'Stop at the end of the current chapter';
+  String get endOfChapterOnSubtitle => 'Parar al final del capítulo actual';
 
   @override
-  String get endOfChapterOffSubtitle => 'Use a timed sleep timer';
+  String get endOfChapterOffSubtitle => 'Usar un temporizador por tiempo';
 
   @override
-  String get showExplicitBadge => 'Show explicit badge';
+  String get showExplicitBadge => 'Mostrar etiqueta de explícito';
 
   @override
   String get showExplicitBadgeOnSubtitle =>
-      'Explicit items show an \"E\" badge';
+      'Los elementos explícitos muestran una \"E\"';
 
   @override
-  String get showExplicitBadgeOffSubtitle => 'Off - explicit badge hidden';
+  String get showExplicitBadgeOffSubtitle =>
+      'Desactivado: etiqueta de explícito oculta';
 
   @override
-  String get showEbookBadge => 'Show ebook badge';
+  String get showEbookBadge => 'Mostrar etiqueta de ebook';
 
   @override
   String get showEbookBadgeOnSubtitle =>
-      'Books with an ebook show a book icon on the cover';
+      'Los libros con ebook muestran un icono en la portada';
 
   @override
-  String get showEbookBadgeOffSubtitle => 'Off - ebook badge hidden';
+  String get showEbookBadgeOffSubtitle =>
+      'Desactivado: etiqueta de ebook oculta';
 
   @override
-  String get libraryFallback => 'Library';
+  String get libraryFallback => 'Biblioteca';
 
   @override
-  String get preReleaseUpdatesInfoTitle => 'Pre-release Updates';
+  String get preReleaseUpdatesInfoTitle => 'Versiones preliminares';
 
   @override
   String get preReleaseUpdatesInfoContent =>
-      'When enabled, the update checker will also notify you about alpha and pre-release builds from GitHub. These may be less stable but include the latest features and fixes.';
+      'Si lo activas, el buscador de actualizaciones también te avisará de versiones alfa y preliminares en GitHub. Pueden ser menos estables, pero incluyen las últimas funciones y correcciones.';
 
   @override
-  String get includePreReleases => 'Include pre-releases';
+  String get includePreReleases => 'Incluir versiones preliminares';
 
   @override
   String get includePreReleasesOnSubtitle =>
-      'On - checking for alpha & pre-release builds';
+      'Activado: busca versiones alfa y preliminares';
 
   @override
-  String get includePreReleasesOffSubtitle => 'Off - stable releases only';
+  String get includePreReleasesOffSubtitle =>
+      'Desactivado: solo versiones estables';
 
   @override
-  String get setTooltip => 'Set';
+  String get setTooltip => 'Fijar';
 
   @override
-  String get saveAbsorbBackup => 'Save Absorb backup';
+  String get saveAbsorbBackup => 'Guardar copia de seguridad de Karbook';
 
   @override
-  String get checkForUpdate => 'Check for update';
+  String get checkForUpdate => 'Buscar actualizaciones';
 
   @override
-  String get onLatestVersion => 'You\'re on the latest version';
+  String get onLatestVersion => 'Tienes la última versión';
 
   @override
-  String get updateAvailable => 'Update available';
+  String get updateAvailable => 'Actualización disponible';
 
   @override
-  String get preReleaseAvailable => 'Pre-release available';
+  String get preReleaseAvailable => 'Versión preliminar disponible';
 
   @override
   String updateDialogContent(String kind, String latest, String current) {
-    return 'A new $kind of Absorb is available: $latest\n\nYou are on $current.';
+    return 'Hay una nueva $kind de Karbook: $latest\n\nTienes la $current.';
   }
 
   @override
-  String get updateKindPreRelease => 'pre-release';
+  String get updateKindPreRelease => 'versión preliminar';
 
   @override
-  String get updateKindVersion => 'version';
+  String get updateKindVersion => 'versión';
 
   @override
-  String get downloadButton => 'Download';
+  String get downloadButton => 'Descargar';
 
   @override
-  String get updateDownloading => 'Downloading update...';
+  String get updateDownloading => 'Descargando actualización...';
 
   @override
   String get updateInstallPermissionDenied =>
-      'Install permission denied. Enable \"Install unknown apps\" for Absorb in system settings.';
+      'Permiso de instalación denegado. Activa \"Instalar apps desconocidas\" para Karbook en los ajustes del sistema.';
 
   @override
-  String get updateOpeningInBrowser => 'In-app update failed, opening browser';
+  String get updateOpeningInBrowser =>
+      'Ha fallado la actualización en la app, abriendo el navegador';
 
   @override
-  String get sendToEreader => 'Send to E-Reader';
+  String get sendToEreader => 'Enviar al e-reader';
 
   @override
   String sendingToEreader(String device) {
-    return 'Sending to $device...';
+    return 'Enviando a $device...';
   }
 
   @override
   String sendToEreaderSuccess(String device) {
-    return 'Sent to $device';
+    return 'Enviado a $device';
   }
 
   @override
-  String get sendToEreaderFailed => 'Couldn\'t send the ebook';
+  String get sendToEreaderFailed => 'No se ha podido enviar el ebook';
 
   @override
-  String get pickEreaderDevice => 'Pick a device';
+  String get pickEreaderDevice => 'Elige un dispositivo';
 
   @override
-  String get adminEmail => 'Email';
+  String get adminEmail => 'Correo';
 
   @override
-  String get adminEmailSubtitle => 'SMTP and e-reader devices';
+  String get adminEmailSubtitle => 'SMTP y dispositivos e-reader';
 
   @override
   String get smtpSection => 'SMTP';
 
   @override
-  String get smtpSetupGuide => 'Setup guide';
+  String get smtpSetupGuide => 'Guía de configuración';
 
   @override
   String get smtpHost => 'Host';
 
   @override
-  String get smtpPort => 'Port';
+  String get smtpPort => 'Puerto';
 
   @override
-  String get smtpSecure => 'Secure';
+  String get smtpSecure => 'Seguro';
 
   @override
-  String get smtpRejectUnauthorized => 'Reject unauthorized TLS';
+  String get smtpRejectUnauthorized => 'Rechazar TLS no autorizado';
 
   @override
-  String get smtpUser => 'Username';
+  String get smtpUser => 'Nombre de usuario';
 
   @override
-  String get smtpPass => 'Password';
+  String get smtpPass => 'Contraseña';
 
   @override
-  String get smtpFromAddress => 'From address';
+  String get smtpFromAddress => 'Dirección del remitente';
 
   @override
-  String get smtpTestAddress => 'Test address';
+  String get smtpTestAddress => 'Dirección de prueba';
 
   @override
-  String get smtpSendTest => 'Send test';
+  String get smtpSendTest => 'Enviar prueba';
 
   @override
-  String get smtpSaveSettings => 'Save';
+  String get smtpSaveSettings => 'Guardar';
 
   @override
-  String get smtpSaved => 'Email settings saved';
+  String get smtpSaved => 'Ajustes de correo guardados';
 
   @override
-  String get smtpSaveFailed => 'Couldn\'t save email settings';
+  String get smtpSaveFailed => 'No se han podido guardar los ajustes de correo';
 
   @override
-  String get smtpTestSent => 'Test email sent';
+  String get smtpTestSent => 'Correo de prueba enviado';
 
   @override
-  String get smtpTestFailed => 'Test email failed';
+  String get smtpTestFailed => 'Ha fallado el correo de prueba';
 
   @override
-  String get ereaderDevicesTitle => 'E-Reader devices';
+  String get ereaderDevicesTitle => 'Dispositivos e-reader';
 
   @override
-  String get ereaderDevicesEmpty => 'No devices yet. Add one below.';
+  String get ereaderDevicesEmpty => 'Aún no hay dispositivos. Añade uno abajo.';
 
   @override
-  String get addEreaderDevice => 'Add device';
+  String get addEreaderDevice => 'Añadir dispositivo';
 
   @override
-  String get editEreaderDevice => 'Edit device';
+  String get editEreaderDevice => 'Editar dispositivo';
 
   @override
-  String get deleteEreaderDevice => 'Delete';
+  String get deleteEreaderDevice => 'Borrar';
 
   @override
-  String get ereaderDeviceName => 'Name';
+  String get ereaderDeviceName => 'Nombre';
 
   @override
-  String get ereaderDeviceEmail => 'Email';
+  String get ereaderDeviceEmail => 'Correo';
 
   @override
-  String get ereaderAvailability => 'Who can use this device';
+  String get ereaderAvailability => 'Quién puede usar este dispositivo';
 
   @override
-  String get ereaderAvailAdminOrUp => 'Admins only';
+  String get ereaderAvailAdminOrUp => 'Solo administradores';
 
   @override
-  String get ereaderAvailUserOrUp => 'All users';
+  String get ereaderAvailUserOrUp => 'Todos los usuarios';
 
   @override
-  String get ereaderAvailGuestOrUp => 'Everyone';
+  String get ereaderAvailGuestOrUp => 'Todo el mundo';
 
   @override
-  String get ereaderAvailSpecificUsers => 'Specific users';
+  String get ereaderAvailSpecificUsers => 'Usuarios concretos';
 
   @override
   String ereaderSpecificUsersN(int count) {
-    return 'Specific users ($count)';
+    return 'Usuarios concretos ($count)';
   }
 
   @override
-  String get ereaderDevicesSaved => 'Devices saved';
+  String get ereaderDevicesSaved => 'Dispositivos guardados';
 
   @override
-  String get ereaderDevicesSaveFailed => 'Couldn\'t save devices';
+  String get ereaderDevicesSaveFailed =>
+      'No se han podido guardar los dispositivos';
 
   @override
   String libraryCountOne(int count) {
-    return '$count library';
+    return '$count biblioteca';
   }
 
   @override
   String libraryCountOther(int count) {
-    return '$count libraries';
+    return '$count bibliotecas';
   }
 
   @override
   String serverVersionLabel(String version) {
-    return 'Server $version';
+    return 'Servidor $version';
   }
 
   @override
   String appVersionServerSuffix(String version) {
-    return '  ·  Server $version';
+    return '  ·  Servidor $version';
   }
 
   @override
   String backupDateFormat(int month, int day, int year) {
-    return '$month/$day/$year';
+    return '$day/$month/$year';
   }
 
   @override
@@ -6317,91 +6375,91 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get bookmarksSortedByPositionReversed =>
-      'Sorted by position (reversed)';
+      'Ordenado por posición (inverso)';
 
   @override
   String bookmarksJumpShortContent(String title, String position) {
-    return '\"$title\" at $position';
+    return '\"$title\" en $position';
   }
 
   @override
-  String get deleteBookmarkQuestion => 'Delete bookmark?';
+  String get deleteBookmarkQuestion => '¿Borrar marcador?';
 
   @override
-  String get cardIconsOnlyChip => 'Icons only';
+  String get cardIconsOnlyChip => 'Solo iconos';
 
   @override
-  String get cardMoreInGridChip => '\"More\" in grid';
+  String get cardMoreInGridChip => '\"Más\" en la cuadrícula';
 
   @override
-  String get cardLayoutHidden => 'Hidden';
+  String get cardLayoutHidden => 'Oculto';
 
   @override
-  String get roundNameWake => 'Screen on';
+  String get roundNameWake => 'Pantalla activa';
 
   @override
-  String get roundNameFind => 'Find';
+  String get roundNameFind => 'Buscar';
 
   @override
-  String get roundNameTranscript => 'Transcript';
+  String get roundNameTranscript => 'Transcripción';
 
   @override
   String cardLayoutLimit(int count) {
-    return 'Up to $count buttons on the card';
+    return 'Hasta $count botones en la tarjeta';
   }
 
   @override
   String cardLayoutLimitBar(int count) {
-    return 'Up to $count buttons in the bar, counting More';
+    return 'Hasta $count botones en la barra, contando Más';
   }
 
   @override
-  String get speed => 'Speed';
+  String get speed => 'Velocidad';
 
   @override
-  String get details => 'Details';
+  String get details => 'Detalles';
 
   @override
-  String get episodeDetailsLabel => 'Episode Details';
+  String get episodeDetailsLabel => 'Detalles del episodio';
 
   @override
-  String get bookDetailsLabel => 'Book Details';
+  String get bookDetailsLabel => 'Detalles del libro';
 
   @override
   String get equalizerShort => 'EQ';
 
   @override
-  String get equalizerLabel => 'Equalizer';
+  String get equalizerLabel => 'Ecualizador';
 
   @override
-  String get cast => 'Cast';
+  String get cast => 'Transmitir';
 
   @override
   String castingToDevice(String device) {
-    return 'Casting to $device';
+    return 'Transmitiendo a $device';
   }
 
   @override
   String castToDeviceNamed(String device) {
-    return 'Cast to $device';
+    return 'Transmitir a $device';
   }
 
   @override
-  String get historyShort => 'History';
+  String get historyShort => 'Historial';
 
   @override
   String atPosition(String position) {
-    return 'at $position';
+    return 'en $position';
   }
 
   @override
   String chaptersChip(int count) {
-    return '$count chapters';
+    return '$count capítulos';
   }
 
   @override
   String chapterNumber(int number) {
-    return 'Chapter $number';
+    return 'Capítulo $number';
   }
 
   @override
@@ -6410,21 +6468,21 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get fileInfoTitle => 'File info';
+  String get fileInfoTitle => 'Información de archivos';
 
   @override
   String fileInfoFileCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count files',
-      one: '1 file',
+      other: '$count archivos',
+      one: '1 archivo',
     );
     return '$_temp0';
   }
 
   @override
-  String get fileInfoNone => 'This book has no file details.';
+  String get fileInfoNone => 'Este libro no tiene datos de archivos.';
 
   @override
   String get fileInfoAudio => 'Audio';
@@ -6433,133 +6491,133 @@ class AppLocalizationsEs extends AppLocalizations {
   String get fileInfoEbook => 'Ebook';
 
   @override
-  String get fileInfoOther => 'Other files';
+  String get fileInfoOther => 'Otros archivos';
 
   @override
   String get fileInfoBookOrbitNote =>
-      'BookOrbit doesn\'t report codec or bitrate.';
+      'BookOrbit no informa del códec ni del bitrate.';
 
   @override
   String fileInfoChannels(int count) {
-    return '$count channels';
+    return '$count canales';
   }
 
   @override
-  String get fileInfoCover => 'Cover';
+  String get fileInfoCover => 'Portada';
 
   @override
-  String get fileInfoMetadata => 'Metadata';
+  String get fileInfoMetadata => 'Metadatos';
 
   @override
   String get fileInfoSupplement => 'Extra';
 
   @override
-  String get fileInfoPathCopied => 'Path copied';
+  String get fileInfoPathCopied => 'Ruta copiada';
 
   @override
   String get resetMayNotHaveSynced =>
-      'Reset may not have synced - check your server';
+      'Puede que el restablecimiento no se haya sincronizado, revisa tu servidor';
 
   @override
   String failedToDownloadEbook(int code) {
-    return 'Failed to download ebook ($code)';
+    return 'Error al descargar el ebook ($code)';
   }
 
   @override
   String get serverReturnedErrorPage =>
-      'Server returned an error page instead of the ebook file';
+      'El servidor ha devuelto una página de error en vez del ebook';
 
   @override
   String ebookSaved(String filename) {
-    return 'Saved: $filename';
+    return 'Guardado: $filename';
   }
 
   @override
   String errorSavingEbook(String error) {
-    return 'Error saving ebook: $error';
+    return 'Error al guardar el ebook: $error';
   }
 
   @override
   String failedToSaveError(String error) {
-    return 'Failed to save: $error';
+    return 'Error al guardar: $error';
   }
 
   @override
-  String get adminBackupsLabel => 'Backups';
+  String get adminBackupsLabel => 'Copias de seguridad';
 
   @override
-  String get adminListeningNow => 'Listening Now';
+  String get adminListeningNow => 'Escuchando ahora';
 
   @override
-  String get adminLibraries => 'Libraries';
+  String get adminLibraries => 'Bibliotecas';
 
   @override
-  String get adminLibraryShows => 'shows';
+  String get adminLibraryShows => 'programas';
 
   @override
-  String get adminLibraryBooks => 'books';
+  String get adminLibraryBooks => 'libros';
 
   @override
-  String get adminLibraryFolders => 'folders';
+  String get adminLibraryFolders => 'carpetas';
 
   @override
-  String get adminLibrarySize => 'size';
+  String get adminLibrarySize => 'tamaño';
 
   @override
-  String get adminLibraryDuration => 'duration';
+  String get adminLibraryDuration => 'duración';
 
   @override
   String adminLibraryIssues(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count missing or invalid items',
-      one: '1 missing or invalid item',
+      other: '$count elementos ausentes o no válidos',
+      one: '1 elemento ausente o no válido',
     );
     return '$_temp0';
   }
 
   @override
-  String get adminLibraryReview => 'Review';
+  String get adminLibraryReview => 'Revisar';
 
   @override
-  String get adminMissingTitle => 'Missing Items';
+  String get adminMissingTitle => 'Elementos ausentes';
 
   @override
   String adminMissingSubtitle(String library) {
-    return 'Entries in $library whose files are missing or unreadable';
+    return 'Entradas de $library cuyos archivos faltan o no se pueden leer';
   }
 
   @override
-  String get adminMissingNone => 'No missing or invalid items';
+  String get adminMissingNone => 'No hay elementos ausentes ni no válidos';
 
   @override
-  String get adminMissingBadge => 'Missing';
+  String get adminMissingBadge => 'Ausente';
 
   @override
-  String get adminInvalidBadge => 'Invalid';
+  String get adminInvalidBadge => 'No válido';
 
   @override
-  String get adminMissingDeleteTitle => 'Remove entry';
+  String get adminMissingDeleteTitle => 'Eliminar entrada';
 
   @override
   String adminMissingDeleteOneContent(String title) {
-    return 'Remove \"$title\" from Audiobookshelf?';
+    return '¿Eliminar \"$title\" de Audiobookshelf?';
   }
 
   @override
   String adminMissingDeleteManyContent(int count) {
-    return 'Remove $count entries from Audiobookshelf?';
+    return '¿Eliminar $count entradas de Audiobookshelf?';
   }
 
   @override
   String adminMissingDeleteCount(int count) {
-    return 'Delete $count';
+    return 'Borrar $count';
   }
 
   @override
   String adminMissingRemovedOne(String title) {
-    return 'Removed $title';
+    return '$title eliminado';
   }
 
   @override
@@ -6567,33 +6625,33 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Removed $count entries',
-      one: 'Removed 1 entry',
+      other: '$count entradas eliminadas',
+      one: '1 entrada eliminada',
     );
     return '$_temp0';
   }
 
   @override
-  String get adminMissingDeleteFailed => 'Failed to delete entry';
+  String get adminMissingDeleteFailed => 'No se ha podido borrar la entrada';
 
   @override
-  String get adminMatchAction => 'Match';
+  String get adminMatchAction => 'Identificar';
 
   @override
   String adminMatchingStarted(String name) {
-    return 'Matching started for $name';
+    return 'Identificación iniciada en $name';
   }
 
   @override
-  String get adminMatchFailed => 'Failed';
+  String get adminMatchFailed => 'Error';
 
   @override
   String adminScanFailed(String name) {
-    return 'Failed to scan $name';
+    return 'Error al escanear $name';
   }
 
   @override
-  String get adminPurgeCacheFailed => 'Failed';
+  String get adminPurgeCacheFailed => 'Error';
 
   @override
   String get adminUsersRootBadge => 'root';
@@ -6602,628 +6660,642 @@ class AppLocalizationsEs extends AppLocalizations {
   String get adminUsersAdminBadge => 'admin';
 
   @override
-  String get adminUsersDisabledBadge => 'disabled';
+  String get adminUsersDisabledBadge => 'desactivado';
 
   @override
-  String get adminUsersEditUserTooltip => 'Edit user';
+  String get adminUsersEditUserTooltip => 'Editar usuario';
 
   @override
-  String get adminUsersOnlineNow => 'Online now';
+  String get adminUsersOnlineNow => 'En línea';
 
   @override
   String adminUsersLastSeen(String time) {
-    return 'Last seen $time';
+    return 'Última conexión: $time';
   }
 
   @override
-  String get adminUsersNever => 'Never';
+  String get adminUsersNever => 'Nunca';
 
   @override
   String get adminUsersTotal => 'Total';
 
   @override
-  String get adminUsersNoReadingActivity => 'No reading activity';
+  String get adminUsersNoReadingActivity => 'Sin actividad de lectura';
 
   @override
-  String get adminUsersLoadingDots => 'Loading...';
+  String get adminUsersLoadingDots => 'Cargando...';
 
   @override
-  String get adminUsersLoadMoreSessions => 'Load more sessions';
+  String get adminUsersLoadMoreSessions => 'Cargar más sesiones';
 
   @override
-  String get adminUsersNoRecentSessions => 'No recent sessions';
+  String get adminUsersNoRecentSessions => 'No hay sesiones recientes';
 
   @override
-  String get adminUsersLibraryProgress => 'Library Progress';
+  String get adminUsersLibraryProgress => 'Progreso en la biblioteca';
 
   @override
   String adminUsersLoadMoreRemaining(int count) {
-    return 'Load More ($count remaining)';
+    return 'Cargar más (quedan $count)';
   }
 
   @override
   String adminUsersMonthsAgo(int count) {
-    return '${count}mo ago';
+    return 'hace $count mes(es)';
   }
 
   @override
-  String get adminUsersNewUser => 'New User';
+  String get adminUsersNewUser => 'Nuevo usuario';
 
   @override
-  String get adminUsersEditUser => 'Edit User';
+  String get adminUsersEditUser => 'Editar usuario';
 
   @override
-  String get adminUsersUsername => 'Username';
+  String get adminUsersUsername => 'Nombre de usuario';
 
   @override
-  String get adminUsersEnterUsername => 'Enter username';
+  String get adminUsersEnterUsername => 'Introduce el nombre de usuario';
 
   @override
-  String get adminUsersPassword => 'Password';
+  String get adminUsersPassword => 'Contraseña';
 
   @override
-  String get adminUsersNewPassword => 'New Password';
+  String get adminUsersNewPassword => 'Nueva contraseña';
 
   @override
-  String get adminUsersEnterPassword => 'Enter password';
+  String get adminUsersEnterPassword => 'Introduce la contraseña';
 
   @override
-  String get adminUsersLeaveBlankToKeep => 'Leave blank to keep current';
+  String get adminUsersLeaveBlankToKeep =>
+      'Déjalo en blanco para mantener la actual';
 
   @override
-  String get adminUsersAccountType => 'Account Type';
+  String get adminUsersAccountType => 'Tipo de cuenta';
 
   @override
-  String get adminUsersTypeGuest => 'Guest';
+  String get adminUsersTypeGuest => 'Invitado';
 
   @override
-  String get adminUsersTypeUser => 'User';
+  String get adminUsersTypeUser => 'Usuario';
 
   @override
   String get adminUsersTypeAdmin => 'Admin';
 
   @override
-  String get adminUsersStatus => 'Status';
+  String get adminUsersStatus => 'Estado';
 
   @override
-  String get adminUsersAccountActive => 'Account Active';
+  String get adminUsersAccountActive => 'Cuenta activa';
 
   @override
-  String get adminUsersAccountActiveSub => 'Disabled accounts cannot log in';
+  String get adminUsersAccountActiveSub =>
+      'Las cuentas desactivadas no pueden iniciar sesión';
 
   @override
-  String get adminUsersLocked => 'Locked';
+  String get adminUsersLocked => 'Bloqueada';
 
   @override
-  String get adminUsersLockedSub => 'Prevents password changes';
+  String get adminUsersLockedSub => 'Impide cambiar la contraseña';
 
   @override
-  String get adminUsersPermissions => 'Permissions';
+  String get adminUsersPermissions => 'Permisos';
 
   @override
-  String get adminUsersPermDownload => 'Download';
+  String get adminUsersPermDownload => 'Descargar';
 
   @override
-  String get adminUsersPermUpdate => 'Update';
+  String get adminUsersPermUpdate => 'Actualizar';
 
   @override
-  String get adminUsersPermUpdateSub => 'Edit metadata and library items';
+  String get adminUsersPermUpdateSub =>
+      'Editar metadatos y elementos de la biblioteca';
 
   @override
-  String get adminUsersPermDelete => 'Delete';
+  String get adminUsersPermDelete => 'Borrar';
 
   @override
-  String get adminUsersPermUpload => 'Upload';
+  String get adminUsersPermUpload => 'Subir';
 
   @override
-  String get adminUsersPermExplicit => 'Explicit Content';
+  String get adminUsersPermExplicit => 'Contenido explícito';
 
   @override
-  String get adminUsersLibraryAccess => 'Library Access';
+  String get adminUsersLibraryAccess => 'Acceso a bibliotecas';
 
   @override
-  String get adminUsersAccessAllLibraries => 'Access All Libraries';
+  String get adminUsersAccessAllLibraries => 'Acceso a todas las bibliotecas';
 
   @override
-  String get adminUsersCreateUser => 'Create User';
+  String get adminUsersCreateUser => 'Crear usuario';
 
   @override
-  String get adminUsersSaveChanges => 'Save Changes';
+  String get adminUsersSaveChanges => 'Guardar cambios';
 
   @override
-  String get adminUsersUsernameRequired => 'Username is required';
+  String get adminUsersUsernameRequired =>
+      'El nombre de usuario es obligatorio';
 
   @override
   String get adminUsersPickLibrary =>
-      'Pick at least one library, or turn on access to all libraries';
+      'Elige al menos una biblioteca o activa el acceso a todas';
 
   @override
-  String get adminUsersPasswordRequired => 'Password is required';
+  String get adminUsersPasswordRequired => 'La contraseña es obligatoria';
 
   @override
-  String get adminUsersUserCreated => 'User created';
+  String get adminUsersUserCreated => 'Usuario creado';
 
   @override
-  String get adminUsersUserUpdated => 'User updated';
+  String get adminUsersUserUpdated => 'Usuario actualizado';
 
   @override
-  String get adminUsersFailedCreate => 'Failed to create user';
+  String get adminUsersFailedCreate => 'No se ha podido crear el usuario';
 
   @override
-  String get adminUsersFailedUpdate => 'Failed to update user';
+  String get adminUsersFailedUpdate => 'No se ha podido actualizar el usuario';
 
   @override
-  String get adminUsersThisUser => 'this user';
+  String get adminUsersThisUser => 'este usuario';
 
   @override
-  String get adminUsersDeleteUserTitle => 'Delete User?';
+  String get adminUsersDeleteUserTitle => '¿Borrar usuario?';
 
   @override
   String adminUsersDeleteUserContent(String name) {
-    return 'Permanently delete $name?';
+    return '¿Borrar $name definitivamente?';
   }
 
   @override
   String adminUsersUserDeleted(String name) {
-    return '$name deleted';
+    return '$name borrado';
   }
 
   @override
-  String get adminUsersFailedDelete => 'Failed to delete user';
+  String get adminUsersFailedDelete => 'No se ha podido borrar el usuario';
 
   @override
-  String get adminUsersUnlinkOpenId => 'Unlink OpenID';
+  String get adminUsersUnlinkOpenId => 'Desvincular OpenID';
 
   @override
-  String get adminUsersUnlinkOpenIdTitle => 'Unlink OpenID?';
+  String get adminUsersUnlinkOpenIdTitle => '¿Desvincular OpenID?';
 
   @override
   String adminUsersUnlinkOpenIdContent(String name) {
-    return 'Remove the OpenID connection for $name? They\'ll need to sign in with OpenID again to re-link.';
+    return '¿Quitar la conexión OpenID de $name? Tendrá que iniciar sesión con OpenID de nuevo para volver a vincularla.';
   }
 
   @override
-  String get adminUsersOpenIdUnlinked => 'OpenID unlinked';
+  String get adminUsersOpenIdUnlinked => 'OpenID desvinculado';
 
   @override
-  String get adminUsersFailedUnlinkOpenId => 'Failed to unlink OpenID';
+  String get adminUsersFailedUnlinkOpenId =>
+      'No se ha podido desvincular OpenID';
 
   @override
   String adminUsersByAuthor(String author) {
-    return 'by $author';
+    return 'de $author';
   }
 
   @override
-  String get adminUsersListened => 'Listened';
+  String get adminUsersListened => 'Escuchado';
 
   @override
-  String get adminUsersStartedAtPosition => 'Started at position';
+  String get adminUsersStartedAtPosition => 'Posición inicial';
 
   @override
-  String get adminUsersEndedAtPosition => 'Ended at position';
+  String get adminUsersEndedAtPosition => 'Posición final';
 
   @override
-  String get adminUsersTotalDuration => 'Total duration';
+  String get adminUsersTotalDuration => 'Duración total';
 
   @override
-  String get adminUsersStarted => 'Started';
+  String get adminUsersStarted => 'Inicio';
 
   @override
-  String get adminUsersUpdated => 'Updated';
+  String get adminUsersUpdated => 'Actualizado';
 
   @override
-  String get adminUsersClient => 'Client';
+  String get adminUsersClient => 'Cliente';
 
   @override
-  String get adminUsersDevice => 'Device';
+  String get adminUsersDevice => 'Dispositivo';
 
   @override
-  String get adminUsersOs => 'OS';
+  String get adminUsersOs => 'SO';
 
   @override
-  String get adminUsersPlayMethod => 'Play method';
+  String get adminUsersPlayMethod => 'Método de reproducción';
 
   @override
-  String get adminUsersPlayDirect => 'Direct play';
+  String get adminUsersPlayDirect => 'Reproducción directa';
 
   @override
-  String get adminUsersPlayDirectStream => 'Direct stream';
+  String get adminUsersPlayDirectStream => 'Streaming directo';
 
   @override
-  String get adminUsersPlayTranscode => 'Transcode';
+  String get adminUsersPlayTranscode => 'Transcodificación';
 
   @override
   String get adminUsersPlayLocal => 'Local';
 
   @override
-  String get adminPodcastsCheckNewEpisodesTitle => 'Check for New Episodes';
+  String get adminPodcastsCheckNewEpisodesTitle => 'Buscar episodios nuevos';
 
   @override
   String get adminPodcastsCheckNewEpisodesContent =>
-      'This will check RSS feeds for all podcasts and download any new episodes found (if auto-download is enabled).';
+      'Se revisarán los feeds RSS de todos los podcasts y se descargarán los episodios nuevos (si la descarga automática está activada).';
 
   @override
   String get adminPodcastsCheckNewEpisodesSubtitle =>
-      'Scan RSS feed and download new episodes';
+      'Revisar el feed RSS y descargar episodios nuevos';
 
   @override
-  String get adminPodcastsCheck => 'Check';
+  String get adminPodcastsCheck => 'Buscar';
 
   @override
-  String get adminPodcastsCheckingForNew => 'Checking for new episodes…';
+  String get adminPodcastsCheckingForNew => 'Buscando episodios nuevos…';
 
   @override
-  String get adminPodcastsCheckingForNewDots => 'Checking for new episodes...';
+  String get adminPodcastsCheckingForNewDots => 'Buscando episodios nuevos...';
 
   @override
-  String get adminPodcastsFailedCheckEpisodes => 'Failed to check episodes';
+  String get adminPodcastsFailedCheckEpisodes =>
+      'No se han podido comprobar los episodios';
 
   @override
-  String get adminPodcastsCheckFeedsTooltip => 'Check feeds for new episodes';
+  String get adminPodcastsCheckFeedsTooltip =>
+      'Buscar episodios nuevos en los feeds';
 
   @override
-  String get adminPodcastsNoPodcastsYet => 'No podcasts yet';
+  String get adminPodcastsNoPodcastsYet => 'Aún no hay podcasts';
 
   @override
-  String get adminPodcastsTapPlusHint => 'Tap + to search and add shows';
+  String get adminPodcastsTapPlusHint =>
+      'Toca + para buscar y añadir programas';
 
   @override
   String adminPodcastsEpisodesCount(int count) {
-    return '$count episodes';
+    return '$count episodios';
   }
 
   @override
-  String get adminPodcastsAddPodcast => 'Add Podcast';
+  String get adminPodcastsAddPodcast => 'Añadir podcast';
 
   @override
-  String get adminPodcastsCouldNotFindFeed => 'Could not find podcast feed';
+  String get adminPodcastsCouldNotFindFeed =>
+      'No se ha encontrado el feed del podcast';
 
   @override
-  String get adminPodcastsSearchHint => 'Search for podcasts…';
+  String get adminPodcastsSearchHint => 'Buscar podcasts…';
 
   @override
-  String get adminPodcastsSearchItunesHint => 'Search iTunes...';
+  String get adminPodcastsSearchItunesHint => 'Buscar en iTunes...';
 
   @override
   String adminPodcastsSearchItunesFor(String query) {
-    return 'Search iTunes for \"$query\"';
+    return 'Buscar \"$query\" en iTunes';
   }
 
   @override
-  String get adminPodcastsNoPodcastsFound => 'No podcasts found';
+  String get adminPodcastsNoPodcastsFound => 'No se han encontrado podcasts';
 
   @override
-  String get adminPodcastsRelToday => 'Today';
+  String get adminPodcastsRelToday => 'Hoy';
 
   @override
   String adminPodcastsWeeksAgo(int count) {
-    return '${count}w ago';
+    return 'hace $count sem';
   }
 
   @override
   String adminPodcastsMonthsAgo(int count) {
-    return '${count}mo ago';
+    return 'hace $count mes(es)';
   }
 
   @override
   String adminPodcastsYearsAgo(int count) {
-    return '${count}y ago';
+    return 'hace $count año(s)';
   }
 
   @override
   String adminPodcastsUpdated(String when) {
-    return 'Updated $when';
+    return 'Actualizado $when';
   }
 
   @override
-  String get adminPodcastsGenreAll => 'All';
+  String get adminPodcastsGenreAll => 'Todos';
 
   @override
-  String get adminPodcastsGenreTrending => 'Trending';
+  String get adminPodcastsGenreTrending => 'Tendencias';
 
   @override
-  String get adminPodcastsGenreArts => 'Arts';
+  String get adminPodcastsGenreArts => 'Arte';
 
   @override
-  String get adminPodcastsGenreComedy => 'Comedy';
+  String get adminPodcastsGenreComedy => 'Comedia';
 
   @override
-  String get adminPodcastsGenreEducation => 'Education';
+  String get adminPodcastsGenreEducation => 'Educación';
 
   @override
-  String get adminPodcastsGenreTvFilm => 'TV & Film';
+  String get adminPodcastsGenreTvFilm => 'TV y cine';
 
   @override
-  String get adminPodcastsGenreMusic => 'Music';
+  String get adminPodcastsGenreMusic => 'Música';
 
   @override
-  String get adminPodcastsGenreNews => 'News';
+  String get adminPodcastsGenreNews => 'Noticias';
 
   @override
-  String get adminPodcastsGenreReligion => 'Religion';
+  String get adminPodcastsGenreReligion => 'Religión';
 
   @override
-  String get adminPodcastsGenreScience => 'Science';
+  String get adminPodcastsGenreScience => 'Ciencia';
 
   @override
-  String get adminPodcastsGenreSports => 'Sports';
+  String get adminPodcastsGenreSports => 'Deportes';
 
   @override
-  String get adminPodcastsGenreTechnology => 'Technology';
+  String get adminPodcastsGenreTechnology => 'Tecnología';
 
   @override
-  String get adminPodcastsGenreBusiness => 'Business';
+  String get adminPodcastsGenreBusiness => 'Negocios';
 
   @override
-  String get adminPodcastsGenreFiction => 'Fiction';
+  String get adminPodcastsGenreFiction => 'Ficción';
 
   @override
-  String get adminPodcastsGenreSocietyCulture => 'Society & Culture';
+  String get adminPodcastsGenreSocietyCulture => 'Sociedad y cultura';
 
   @override
-  String get adminPodcastsGenreHealthFitness => 'Health & Fitness';
+  String get adminPodcastsGenreHealthFitness => 'Salud y deporte';
 
   @override
-  String get adminPodcastsGenreTrueCrime => 'True Crime';
+  String get adminPodcastsGenreTrueCrime => 'True crime';
 
   @override
-  String get adminPodcastsGenreHistory => 'History';
+  String get adminPodcastsGenreHistory => 'Historia';
 
   @override
-  String get adminPodcastsGenreKidsFamily => 'Kids & Family';
+  String get adminPodcastsGenreKidsFamily => 'Niños y familia';
 
   @override
   String get adminPodcastsPodcastFallback => 'Podcast';
 
   @override
-  String get adminPodcastsEpisodeFallback => 'Episode';
+  String get adminPodcastsEpisodeFallback => 'Episodio';
 
   @override
-  String get adminPodcastsNoFeedFound => 'No feed URL found';
+  String get adminPodcastsNoFeedFound => 'No se ha encontrado la URL del feed';
 
   @override
-  String get adminPodcastsNoFeedAvailable => 'No feed URL available';
+  String get adminPodcastsNoFeedAvailable => 'No hay URL de feed disponible';
 
   @override
   String adminPodcastsAddedToLibrary(String title) {
-    return '$title added to library';
+    return '$title añadido a la biblioteca';
   }
 
   @override
   String adminPodcastsFailedToAdd(String title) {
-    return 'Failed to add $title';
+    return 'No se ha podido añadir $title';
   }
 
   @override
   String adminPodcastsEpisodesInFeed(int count) {
-    return '$count episodes in feed';
+    return '$count episodios en el feed';
   }
 
   @override
   String adminPodcastsMoreEpisodes(int count) {
-    return '+ $count more episodes';
+    return '+ $count episodios más';
   }
 
   @override
-  String get adminPodcastsAdding => 'Adding…';
+  String get adminPodcastsAdding => 'Añadiendo…';
 
   @override
-  String get adminPodcastsAddToLibrary => 'Add to Library';
+  String get adminPodcastsAddToLibrary => 'Añadir a la biblioteca';
 
   @override
-  String get adminPodcastsRemoveShowTitle => 'Remove Show?';
+  String get adminPodcastsRemoveShowTitle => '¿Eliminar programa?';
 
   @override
   String adminPodcastsRemoveShowContent(String title) {
-    return 'Remove \"$title\" and all its episodes from the server? This cannot be undone.';
+    return '¿Eliminar \"$title\" y todos sus episodios del servidor? Esta acción no se puede deshacer.';
   }
 
   @override
   String adminPodcastsRemovedShow(String title) {
-    return 'Removed \"$title\"';
+    return '\"$title\" eliminado';
   }
 
   @override
-  String get adminPodcastsFailedRemoveShow => 'Failed to remove show';
+  String get adminPodcastsFailedRemoveShow =>
+      'No se ha podido eliminar el programa';
 
   @override
-  String get adminPodcastsRemoveShowTooltip => 'Remove show';
+  String get adminPodcastsRemoveShowTooltip => 'Eliminar programa';
 
   @override
-  String get adminPodcastsSelectMultipleTooltip => 'Select multiple';
+  String get adminPodcastsSelectMultipleTooltip => 'Seleccionar varios';
 
   @override
   String adminPodcastsDownloadedCount(int count) {
-    return '$count downloaded';
+    return '$count descargados';
   }
 
   @override
-  String get adminPodcastsTabDownloaded => 'Downloaded';
+  String get adminPodcastsTabDownloaded => 'Descargados';
 
   @override
   String get adminPodcastsTabFeed => 'Feed';
 
   @override
-  String get adminPodcastsTabSettings => 'Settings';
+  String get adminPodcastsTabSettings => 'Ajustes';
 
   @override
   String adminPodcastsDownloadingEpisode(String title) {
-    return 'Downloading \"$title\"';
+    return 'Descargando \"$title\"';
   }
 
   @override
-  String get adminPodcastsFailedDownload => 'Failed to download';
+  String get adminPodcastsFailedDownload => 'Error al descargar';
 
   @override
-  String get adminPodcastsDeleteEpisodeTitle => 'Delete Episode?';
+  String get adminPodcastsDeleteEpisodeTitle => '¿Borrar episodio?';
 
   @override
   String adminPodcastsDeleteEpisodeContent(String title) {
-    return 'Delete \"$title\"?';
+    return '¿Borrar \"$title\"?';
   }
 
   @override
-  String get adminPodcastsDeleted => 'Deleted';
+  String get adminPodcastsDeleted => 'Borrado';
 
   @override
-  String get adminPodcastsFailed => 'Failed';
+  String get adminPodcastsFailed => 'Error';
 
   @override
-  String get adminPodcastsDeleteEpisodesTitle => 'Delete Episodes?';
+  String get adminPodcastsDeleteEpisodesTitle => '¿Borrar episodios?';
 
   @override
   String adminPodcastsDeleteEpisodesContent(int count) {
-    return 'Delete $count episode(s) from the server?';
+    return '¿Borrar $count episodio(s) del servidor?';
   }
 
   @override
   String adminPodcastsDeletedEpisodes(int count) {
-    return 'Deleted $count episode(s)';
+    return '$count episodio(s) borrado(s)';
   }
 
   @override
-  String get adminPodcastsBrowseFeedToDownload => 'Browse feed to download';
+  String get adminPodcastsBrowseFeedToDownload =>
+      'Explora el feed para descargar';
 
   @override
-  String get adminPodcastsDownloadingDots => 'Downloading...';
+  String get adminPodcastsDownloadingDots => 'Descargando...';
 
   @override
   String adminPodcastsDeleteEpisodesCount(int count) {
-    return 'Delete $count episode(s)';
+    return 'Borrar $count episodio(s)';
   }
 
   @override
   String adminPodcastsDownloadingCount(int count) {
-    return 'Downloading $count episode(s)';
+    return 'Descargando $count episodio(s)';
   }
 
   @override
   String adminPodcastsDownloadEpisodesCount(int count) {
-    return 'Download $count episode(s)';
+    return 'Descargar $count episodio(s)';
   }
 
   @override
-  String get adminPodcastsLookForEpisodesAfter => 'Look for episodes after';
+  String get adminPodcastsLookForEpisodesAfter =>
+      'Buscar episodios posteriores a';
 
   @override
-  String get adminPodcastsSelectDate => 'Select date';
+  String get adminPodcastsSelectDate => 'Seleccionar fecha';
 
   @override
-  String get adminPodcastsMaxEpisodes => 'Max episodes to download';
+  String get adminPodcastsMaxEpisodes => 'Máximo de episodios a descargar';
 
   @override
   String adminPodcastsNoNewEpisodesAfter(String date) {
-    return 'No new episodes found after $date';
+    return 'No hay episodios nuevos después del $date';
   }
 
   @override
   String adminPodcastsFoundNewEpisodes(int count) {
-    return 'Found $count new episode(s) - downloading';
+    return '$count episodio(s) nuevo(s), descargando';
   }
 
   @override
   String get adminPodcastsFailedToCheckNew =>
-      'Failed to check for new episodes';
+      'No se han podido buscar episodios nuevos';
 
   @override
-  String get adminPodcastsCheckAndDownload => 'Check & Download';
+  String get adminPodcastsCheckAndDownload => 'Buscar y descargar';
 
   @override
-  String get adminPodcastsMatchPodcast => 'Match Podcast';
+  String get adminPodcastsMatchPodcast => 'Identificar podcast';
 
   @override
   String get adminPodcastsMatchPodcastSubtitle =>
-      'Search iTunes to update cover and metadata';
+      'Buscar en iTunes para actualizar portada y metadatos';
 
   @override
   String get adminPodcastsAutoDownloadNewEpisodes =>
-      'Auto-Download New Episodes';
+      'Descargar episodios nuevos automáticamente';
 
   @override
   String get adminPodcastsAutoDownloadOnSubtitle =>
-      'Server downloads new episodes automatically';
+      'El servidor descarga los episodios nuevos automáticamente';
 
   @override
   String get adminPodcastsAutoDownloadOffSubtitle =>
-      'New episodes are not auto-downloaded';
+      'Los episodios nuevos no se descargan automáticamente';
 
   @override
   String get adminPodcastsFailedAutoDownloadUpdate =>
-      'Failed to update auto-download setting';
+      'No se ha podido cambiar la descarga automática';
 
   @override
-  String get adminPodcastsMaxEpisodesToKeep => 'Max episodes to keep';
+  String get adminPodcastsMaxEpisodesToKeep =>
+      'Máximo de episodios a conservar';
 
   @override
   String get adminPodcastsMaxEpisodesToKeepHelp =>
-      '0 keeps every episode. After a new episode is auto-downloaded, Audiobookshelf removes the oldest episode when the show is over this limit.';
+      'Con 0 se conservan todos. Tras descargar automáticamente un episodio nuevo, Audiobookshelf elimina el más antiguo si el programa supera este límite.';
 
   @override
-  String get adminPodcastsNoEpisodeLimit => 'No limit';
+  String get adminPodcastsNoEpisodeLimit => 'Sin límite';
 
   @override
-  String get adminPodcastsEpisodeLimitInvalid => 'Enter 0 or a whole number';
+  String get adminPodcastsEpisodeLimitInvalid =>
+      'Introduce 0 o un número entero';
 
   @override
-  String get adminPodcastsCheckSchedule => 'Check Schedule';
+  String get adminPodcastsCheckSchedule => 'Programación de búsqueda';
 
   @override
-  String get adminPodcastsFrequency => 'Frequency';
+  String get adminPodcastsFrequency => 'Frecuencia';
 
   @override
-  String get adminPodcastsFreqHourly => 'Hourly';
+  String get adminPodcastsFreqHourly => 'Cada hora';
 
   @override
-  String get adminPodcastsFreqDaily => 'Daily';
+  String get adminPodcastsFreqDaily => 'Diaria';
 
   @override
-  String get adminPodcastsFreqWeekly => 'Weekly';
+  String get adminPodcastsFreqWeekly => 'Semanal';
 
   @override
-  String get adminPodcastsDay => 'Day';
+  String get adminPodcastsDay => 'Día';
 
   @override
-  String get adminPodcastsTime => 'Time';
+  String get adminPodcastsTime => 'Hora';
 
   @override
-  String get adminPodcastsDaySun => 'Sun';
+  String get adminPodcastsDaySun => 'Dom';
 
   @override
-  String get adminPodcastsDayMon => 'Mon';
+  String get adminPodcastsDayMon => 'Lun';
 
   @override
-  String get adminPodcastsDayTue => 'Tue';
+  String get adminPodcastsDayTue => 'Mar';
 
   @override
-  String get adminPodcastsDayWed => 'Wed';
+  String get adminPodcastsDayWed => 'Mié';
 
   @override
-  String get adminPodcastsDayThu => 'Thu';
+  String get adminPodcastsDayThu => 'Jue';
 
   @override
-  String get adminPodcastsDayFri => 'Fri';
+  String get adminPodcastsDayFri => 'Vie';
 
   @override
-  String get adminPodcastsDaySat => 'Sat';
+  String get adminPodcastsDaySat => 'Sáb';
 
   @override
-  String get adminPodcastsFeedUrl => 'Feed URL';
+  String get adminPodcastsFeedUrl => 'URL del feed';
 
   @override
-  String get adminPodcastsBack => 'Back';
+  String get adminPodcastsBack => 'Atrás';
 
   @override
-  String get adminPodcastsRootOnly => 'Root Only';
+  String get adminPodcastsRootOnly => 'Solo root';
 
   @override
-  String get adminPodcastsDeleting => 'Deleting...';
+  String get adminPodcastsDeleting => 'Borrando...';
 
   @override
-  String get adminPodcastsDeleteEpisode => 'Delete Episode';
+  String get adminPodcastsDeleteEpisode => 'Borrar episodio';
 
   @override
   String adminPodcastsSeasonChip(String season) {
-    return 'Season $season';
+    return 'Temporada $season';
   }
 
   @override
@@ -7232,61 +7304,64 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get adminPodcastsApplyingMatch => 'Applying match...';
+  String get adminPodcastsApplyingMatch => 'Aplicando coincidencia...';
 
   @override
-  String get adminPodcastsNoResults => 'No results';
+  String get adminPodcastsNoResults => 'Sin resultados';
 
   @override
-  String get adminPodcastsPodcastMatched => 'Podcast matched and updated';
+  String get adminPodcastsPodcastMatched =>
+      'Podcast identificado y actualizado';
 
   @override
-  String get adminPodcastsFailedMatch => 'Failed to match podcast';
+  String get adminPodcastsFailedMatch =>
+      'No se ha podido identificar el podcast';
 
   @override
-  String get adminPodcastsSelectAll => 'Select all';
+  String get adminPodcastsSelectAll => 'Seleccionar todo';
 
   @override
-  String get adminPodcastsSelectAllNew => 'New only';
+  String get adminPodcastsSelectAllNew => 'Solo nuevos';
 
   @override
-  String get adminPodcastsSortNewestFirst => 'Newest first';
+  String get adminPodcastsSortNewestFirst => 'Más recientes primero';
 
   @override
-  String get adminPodcastsSortOldestFirst => 'Oldest first';
+  String get adminPodcastsSortOldestFirst => 'Más antiguos primero';
 
   @override
-  String get adminPodcastsEditInfo => 'Edit Info';
+  String get adminPodcastsEditInfo => 'Editar información';
 
   @override
   String get adminPodcastsEditInfoSubtitle =>
-      'Change title, description, cover and more';
+      'Cambiar título, descripción, portada y más';
 
   @override
-  String get adminPodcastsEditTitle => 'Edit Podcast';
+  String get adminPodcastsEditTitle => 'Editar podcast';
 
   @override
-  String get adminPodcastsReleaseDate => 'Release date';
+  String get adminPodcastsReleaseDate => 'Fecha de publicación';
 
   @override
-  String get adminPodcastsExplicit => 'Explicit';
+  String get adminPodcastsExplicit => 'Explícito';
 
   @override
-  String get adminPodcastsExplicitSubtitle => 'Mark this podcast as explicit';
+  String get adminPodcastsExplicitSubtitle =>
+      'Marcar este podcast como explícito';
 
   @override
-  String get episodeListEpisodeFallback => 'Episode';
+  String get episodeListEpisodeFallback => 'Episodio';
 
   @override
-  String get episodeListUnknownPodcast => 'Unknown Podcast';
+  String get episodeListUnknownPodcast => 'Podcast desconocido';
 
   @override
   String episodeListMarkedFinished(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count episodes marked as finished',
-      one: '1 episode marked as finished',
+      other: '$count episodios marcados como terminados',
+      one: '1 episodio marcado como terminado',
     );
     return '$_temp0';
   }
@@ -7296,54 +7371,57 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count episodes marked as unfinished',
-      one: '1 episode marked as unfinished',
+      other: '$count episodios marcados como no terminados',
+      one: '1 episodio marcado como no terminado',
     );
     return '$_temp0';
   }
 
   @override
   String get episodeListUnsubscribeFromNewEpisodes =>
-      'Unsubscribe from New Episodes';
+      'Cancelar suscripción a episodios nuevos';
 
   @override
-  String get episodeListSubscribeToNewEpisodes => 'Subscribe to New Episodes';
+  String get episodeListSubscribeToNewEpisodes =>
+      'Suscribirse a episodios nuevos';
 
   @override
-  String get episodeListSubscribeTitle => 'Subscribe to this podcast?';
+  String get episodeListSubscribeTitle => '¿Suscribirte a este podcast?';
 
   @override
   String get episodeListSubscribeContent =>
-      'New episodes will be automatically downloaded and added to your absorbing queue when they appear on the server.';
+      'Los episodios nuevos se descargarán y se añadirán a tu cola de En curso cuando aparezcan en el servidor.';
 
   @override
-  String get episodeListSubscribe => 'Subscribe';
+  String get episodeListSubscribe => 'Suscribirse';
 
   @override
-  String get episodeListShowFinishedEpisodes => 'Show Finished Episodes';
+  String get episodeListShowFinishedEpisodes => 'Mostrar episodios terminados';
 
   @override
-  String get episodeListHideFinishedEpisodes => 'Hide Finished Episodes';
+  String get episodeListHideFinishedEpisodes => 'Ocultar episodios terminados';
 
   @override
-  String get episodeListHideFinished => 'Hide finished';
+  String get episodeListHideFinished => 'Ocultar terminados';
 
   @override
-  String get episodeListShowSettings => 'Show Settings';
+  String get episodeListShowSettings => 'Ajustes del programa';
 
   @override
-  String get episodeListPlaysNewerToOlder => 'Plays newer to older episodes';
+  String get episodeListPlaysNewerToOlder =>
+      'Reproduce del más nuevo al más antiguo';
 
   @override
-  String get episodeListPlaysOlderToNewer => 'Plays older to newer episodes';
+  String get episodeListPlaysOlderToNewer =>
+      'Reproduce del más antiguo al más nuevo';
 
   @override
   String episodeListEpisodeCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count episodes',
-      one: '1 episode',
+      other: '$count episodios',
+      one: '1 episodio',
     );
     return '$_temp0';
   }
@@ -7353,135 +7431,138 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count unfinished',
-      one: '1 unfinished',
+      other: '$count sin terminar',
+      one: '1 sin terminar',
     );
     return '$_temp0';
   }
 
   @override
-  String get episodeListAutoDownloadChip => 'Auto-Download';
+  String get episodeListAutoDownloadChip => 'Descarga automática';
 
   @override
-  String get episodeListSubscribedChip => 'Subscribed';
+  String get episodeListSubscribedChip => 'Suscrito';
 
   @override
-  String get episodeListExplicitChip => 'Explicit';
+  String get episodeListExplicitChip => 'Explícito';
 
   @override
-  String get episodeListSortNewest => 'Newest';
+  String get episodeListSortNewest => 'Más recientes';
 
   @override
-  String get episodeListSortOldest => 'Oldest';
+  String get episodeListSortOldest => 'Más antiguos';
 
   @override
-  String get episodeListSortBy => 'Sort episodes';
+  String get episodeListSortBy => 'Ordenar episodios';
 
   @override
-  String get episodeListSortPubDate => 'Publish date';
+  String get episodeListSortPubDate => 'Fecha de publicación';
 
   @override
-  String get episodeListSortTitle => 'Title';
+  String get episodeListSortTitle => 'Título';
 
   @override
-  String get episodeListSortSeason => 'Season';
+  String get episodeListSortSeason => 'Temporada';
 
   @override
-  String get episodeListSortEpisode => 'Episode number';
+  String get episodeListSortEpisode => 'Número de episodio';
 
   @override
-  String get episodeListSortFileName => 'File name';
+  String get episodeListSortFileName => 'Nombre de archivo';
 
   @override
-  String get episodeListSortReverseHint => 'Tap again to reverse the order';
+  String get episodeListSortReverseHint =>
+      'Toca otra vez para invertir el orden';
 
   @override
   String episodeListAddedToAbsorbing(String title) {
-    return 'Added \"$title\" to Absorbing';
+    return '\"$title\" añadido a En curso';
   }
 
   @override
-  String get episodeDetailEpisodeFallback => 'Episode';
+  String get episodeDetailEpisodeFallback => 'Episodio';
 
   @override
-  String get episodeDetailMarkedNotFinished => 'Marked as not finished';
+  String get episodeDetailMarkedNotFinished => 'Marcado como no terminado';
 
   @override
-  String get episodeDetailMarkedFinishedNice => 'Marked as finished - nice!';
+  String get episodeDetailMarkedFinishedNice =>
+      'Marcado como terminado. ¡Genial!';
 
   @override
   String get episodeDetailMarkAbsorbedContent =>
-      'This will set your progress to 100% for this episode.';
+      'Tu progreso en este episodio pasará al 100%.';
 
   @override
   String get episodeDetailResetProgressContent =>
-      'This will erase all progress for this episode and set it back to the beginning. This can\'t be undone.';
+      'Se borrará todo el progreso de este episodio y volverá al principio. Esto no se puede deshacer.';
 
   @override
-  String get episodeDetailToday => 'Today';
+  String get episodeDetailToday => 'Hoy';
 
   @override
-  String get episodeDetailYesterday => 'Yesterday';
+  String get episodeDetailYesterday => 'Ayer';
 
   @override
   String episodeDetailDaysAgo(int count) {
-    return '${count}d ago';
+    return 'hace $count d';
   }
 
   @override
   String episodeDetailWeeksAgo(int count) {
-    return '${count}w ago';
+    return 'hace $count sem';
   }
 
   @override
   String episodeDetailDurationHm(int hours, int minutes) {
-    return '${hours}h ${minutes}m';
+    return '$hours h $minutes min';
   }
 
   @override
   String episodeDetailDurationM(int minutes) {
-    return '${minutes}m';
+    return '$minutes min';
   }
 
   @override
-  String get episodeDetailResume => 'Resume';
+  String get episodeDetailResume => 'Reanudar';
 
   @override
-  String get episodeDetailPlayEpisode => 'Play Episode';
+  String get episodeDetailPlayEpisode => 'Reproducir episodio';
 
   @override
   String episodeDetailEpisodeNumber(String number) {
-    return 'Episode $number';
+    return 'Episodio $number';
   }
 
   @override
   String episodeDetailSeasonNumber(String number) {
-    return 'Season $number';
+    return 'Temporada $number';
   }
 
   @override
-  String get editMetadataUpdatedFromMatch => 'Metadata updated from match';
+  String get editMetadataUpdatedFromMatch =>
+      'Metadatos actualizados desde la coincidencia';
 
   @override
   String editMetadataConfirmMatch(String title) {
-    return 'This will update the server metadata for this book using:\n\n\"$title\"\n\nAll fields and the cover will be overwritten on the server.';
+    return 'Se actualizarán los metadatos de este libro en el servidor con:\n\n\"$title\"\n\nSe sobrescribirán todos los campos y la portada en el servidor.';
   }
 
   @override
   String editMetadataConfirmMatchWithAuthor(String title, String author) {
-    return 'This will update the server metadata for this book using:\n\n\"$title\" by $author\n\nAll fields and the cover will be overwritten on the server.';
+    return 'Se actualizarán los metadatos de este libro en el servidor con:\n\n\"$title\" de $author\n\nSe sobrescribirán todos los campos y la portada en el servidor.';
   }
 
   @override
-  String get seriesBooksFindMissingTitle => 'Find Missing Books';
+  String get seriesBooksFindMissingTitle => 'Buscar libros que faltan';
 
   @override
   String get seriesBooksFindMissingContent =>
-      'This searches Audible to find books in this series that may be missing from your library.\n\nBooks are matched by ASIN first (depending on whether your server has ASINs for its books), then falls back to title matching. Results may not be perfectly accurate.';
+      'Busca en Audible libros de esta serie que quizá falten en tu biblioteca.\n\nPrimero se comparan por ASIN (si tu servidor los tiene) y, si no, por título. Los resultados pueden no ser del todo exactos.';
 
   @override
   String get seriesBooksCouldNotFindOnAudible =>
-      'Could not find this series on Audible';
+      'No se ha encontrado esta serie en Audible';
 
   @override
   String seriesBooksMarkAllNotFinishedContent(int count) {
@@ -7489,8 +7570,8 @@ class AppLocalizationsEs extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          'This will clear the finished status for all $count books in this series.',
-      one: 'This will clear the finished status for the 1 book in this series.',
+          'Se quitará el estado de terminado a los $count libros de esta serie.',
+      one: 'Se quitará el estado de terminado al único libro de esta serie.',
     );
     return '$_temp0';
   }
@@ -7500,37 +7581,37 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'This will mark all $count books in this series as finished.',
-      one: 'This will mark the 1 book in this series as finished.',
+      other: 'Se marcarán como terminados los $count libros de esta serie.',
+      one: 'Se marcará como terminado el único libro de esta serie.',
     );
     return '$_temp0';
   }
 
   @override
-  String get seriesBooksUnmarkAll => 'Unmark All';
+  String get seriesBooksUnmarkAll => 'Desmarcar todo';
 
   @override
-  String get seriesBooksShowAllBooks => 'Show all books';
+  String get seriesBooksShowAllBooks => 'Mostrar todos los libros';
 
   @override
-  String get seriesBooksGroupBySubSeries => 'Group by sub-series';
+  String get seriesBooksGroupBySubSeries => 'Agrupar por subserie';
 
   @override
-  String get seriesBooksLoadingSubSeries => 'Loading sub-series...';
+  String get seriesBooksLoadingSubSeries => 'Cargando subseries...';
 
   @override
   String seriesBooksBookCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books',
-      one: '1 book',
+      other: '$count libros',
+      one: '1 libro',
     );
     return '$_temp0';
   }
 
   @override
-  String get seriesBooksDone => 'Done';
+  String get seriesBooksDone => 'Hecho';
 
   @override
   String get seriesBooksExplicitBadge => 'E';
@@ -7539,73 +7620,73 @@ class AppLocalizationsEs extends AppLocalizations {
   String get expandedCardStreaming => 'Streaming';
 
   @override
-  String get expandedCardDeviceFallback => 'Device';
+  String get expandedCardDeviceFallback => 'Dispositivo';
 
   @override
   String bookmarksScreenPositionInBook(String position, String bookTitle) {
-    return '$position in $bookTitle';
+    return '$position en $bookTitle';
   }
 
   @override
-  String get bookmarksScreenClose => 'Close';
+  String get bookmarksScreenClose => 'Cerrar';
 
   @override
-  String get bookmarksScreenSortNewest => 'Newest';
+  String get bookmarksScreenSortNewest => 'Recientes';
 
   @override
-  String get bookmarksScreenSortPosition => 'Position';
+  String get bookmarksScreenSortPosition => 'Posición';
 
   @override
   String statsScreenStreakDays(int count) {
-    return '${count}d';
+    return '$count d';
   }
 
   @override
   String statsScreenSessionCountOne(int count) {
-    return '$count session';
+    return '$count sesión';
   }
 
   @override
   String statsScreenSessionCountOther(int count) {
-    return '$count sessions';
+    return '$count sesiones';
   }
 
   @override
-  String get statsScreenDayMon => 'Mon';
+  String get statsScreenDayMon => 'Lun';
 
   @override
-  String get statsScreenDayTue => 'Tue';
+  String get statsScreenDayTue => 'Mar';
 
   @override
-  String get statsScreenDayWed => 'Wed';
+  String get statsScreenDayWed => 'Mié';
 
   @override
-  String get statsScreenDayThu => 'Thu';
+  String get statsScreenDayThu => 'Jue';
 
   @override
-  String get statsScreenDayFri => 'Fri';
+  String get statsScreenDayFri => 'Vie';
 
   @override
-  String get statsScreenDaySat => 'Sat';
+  String get statsScreenDaySat => 'Sáb';
 
   @override
-  String get statsScreenDaySun => 'Sun';
+  String get statsScreenDaySun => 'Dom';
 
   @override
   String statsScreenDurationHm(int h, int m) {
-    return '${h}h ${m}m';
+    return '$h h $m min';
   }
 
   @override
   String statsScreenDurationM(int m) {
-    return '${m}m';
+    return '$m min';
   }
 
   @override
-  String get statsScreenDurationLessThanMin => '<1m';
+  String get statsScreenDurationLessThanMin => '<1 min';
 
   @override
-  String get statsScreenDurationZero => '0m';
+  String get statsScreenDurationZero => '0 min';
 
   @override
   String statsScreenDurationShortH(int h) {
@@ -7618,125 +7699,128 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get statsScreenCouldNotLoadItem => 'Could not load item';
+  String get statsScreenCouldNotLoadItem =>
+      'No se ha podido cargar el elemento';
 
   @override
-  String get statsScreenCouldNotFindEpisode => 'Could not find episode';
+  String get statsScreenCouldNotFindEpisode =>
+      'No se ha encontrado el episodio';
 
   @override
   String statsScreenByAuthor(String author) {
-    return 'by $author';
+    return 'de $author';
   }
 
   @override
-  String get statsScreenListened => 'Listened';
+  String get statsScreenListened => 'Escuchado';
 
   @override
-  String get sessionEditTitle => 'Edit session';
+  String get sessionEditTitle => 'Editar sesión';
 
   @override
-  String get sessionDayLabel => 'Day';
+  String get sessionDayLabel => 'Día';
 
   @override
-  String get sessionEndPosition => 'Ending position';
+  String get sessionEndPosition => 'Posición final';
 
   @override
   String get sessionEndPositionHint =>
-      'Changing this may also update your current progress.';
+      'Cambiarlo también puede actualizar tu progreso actual.';
 
   @override
-  String get statsViewSessions => 'View sessions';
+  String get statsViewSessions => 'Ver sesiones';
 
   @override
   String statsSessionsForDate(String date) {
-    return 'Sessions for $date';
+    return 'Sesiones del $date';
   }
 
   @override
-  String get statsNoSessionsForDate =>
-      'No listening sessions found for this day';
+  String get statsNoSessionsForDate => 'No hay sesiones de escucha este día';
 
   @override
-  String get statsSearchSessions => 'Search sessions';
+  String get statsSearchSessions => 'Buscar sesiones';
 
   @override
-  String get statsNoSessionSearchResults => 'No sessions match your search';
+  String get statsNoSessionSearchResults =>
+      'No hay sesiones que coincidan con tu búsqueda';
 
   @override
-  String get statsSessionsLoadFailed => 'Could not load sessions for this day';
+  String get statsSessionsLoadFailed =>
+      'No se han podido cargar las sesiones de este día';
 
   @override
-  String get sessionDeleteConfirmTitle => 'Delete session?';
+  String get sessionDeleteConfirmTitle => '¿Borrar sesión?';
 
   @override
   String get sessionDeleteConfirmBody =>
-      'This removes the session and lowers your listening totals by its time. It cannot be undone.';
+      'Se borrará la sesión y su tiempo se restará de tus totales de escucha. No se puede deshacer.';
 
   @override
-  String get sessionSaved => 'Session updated';
+  String get sessionSaved => 'Sesión actualizada';
 
   @override
-  String get sessionDeleted => 'Session deleted';
+  String get sessionDeleted => 'Sesión borrada';
 
   @override
-  String get sessionSaveFailed => 'Could not save changes';
+  String get sessionSaveFailed => 'No se han podido guardar los cambios';
 
   @override
-  String get sessionDeleteFailed => 'Could not delete this session';
+  String get sessionDeleteFailed => 'No se ha podido borrar esta sesión';
 
   @override
-  String get statsScreenStartedAtPosition => 'Started at position';
+  String get statsScreenStartedAtPosition => 'Posición inicial';
 
   @override
-  String get statsScreenEndedAtPosition => 'Ended at position';
+  String get statsScreenEndedAtPosition => 'Posición final';
 
   @override
-  String get statsScreenTotalDuration => 'Total duration';
+  String get statsScreenTotalDuration => 'Duración total';
 
   @override
-  String get statsScreenStarted => 'Started';
+  String get statsScreenStarted => 'Inicio';
 
   @override
-  String get statsScreenUpdated => 'Updated';
+  String get statsScreenUpdated => 'Actualizado';
 
   @override
-  String get statsScreenClient => 'Client';
+  String get statsScreenClient => 'Cliente';
 
   @override
-  String get statsScreenDevice => 'Device';
+  String get statsScreenDevice => 'Dispositivo';
 
   @override
-  String get statsScreenOs => 'OS';
+  String get statsScreenOs => 'SO';
 
   @override
-  String get statsScreenPlayMethod => 'Play method';
+  String get statsScreenPlayMethod => 'Método de reproducción';
 
   @override
-  String get statsScreenLoading => 'Loading...';
+  String get statsScreenLoading => 'Cargando...';
 
   @override
-  String get statsScreenJumpToStart => 'Jump to start';
+  String get statsScreenJumpToStart => 'Ir al inicio';
 
   @override
-  String get statsScreenJumpToEnd => 'Jump to end';
+  String get statsScreenJumpToEnd => 'Ir al final';
 
   @override
-  String get statsScreenPlayMethodDirect => 'Direct play';
+  String get statsScreenPlayMethodDirect => 'Reproducción directa';
 
   @override
-  String get statsScreenPlayMethodDirectStream => 'Direct stream';
+  String get statsScreenPlayMethodDirectStream => 'Streaming directo';
 
   @override
-  String get statsScreenPlayMethodTranscode => 'Transcode';
+  String get statsScreenPlayMethodTranscode => 'Transcodificación';
 
   @override
   String get statsScreenPlayMethodLocal => 'Local';
 
   @override
-  String get statsScreenAmLabel => 'AM';
+  String get statsScreenAmLabel => 'a. m.';
 
   @override
-  String get statsScreenPmLabel => 'PM';
+  String get statsScreenPmLabel => 'p. m.';
 
   @override
   String statsScreenDateAtTime(
@@ -7747,134 +7831,135 @@ class AppLocalizationsEs extends AppLocalizations {
     String minute,
     String ampm,
   ) {
-    return '$month $day, $year at $hour:$minute $ampm';
+    return '$day $month $year, $hour:$minute $ampm';
   }
 
   @override
-  String get statsScreenMonthJan => 'Jan';
+  String get statsScreenMonthJan => 'ene';
 
   @override
-  String get statsScreenMonthFeb => 'Feb';
+  String get statsScreenMonthFeb => 'feb';
 
   @override
-  String get statsScreenMonthMar => 'Mar';
+  String get statsScreenMonthMar => 'mar';
 
   @override
-  String get statsScreenMonthApr => 'Apr';
+  String get statsScreenMonthApr => 'abr';
 
   @override
-  String get statsScreenMonthMay => 'May';
+  String get statsScreenMonthMay => 'may';
 
   @override
-  String get statsScreenMonthJun => 'Jun';
+  String get statsScreenMonthJun => 'jun';
 
   @override
-  String get statsScreenMonthJul => 'Jul';
+  String get statsScreenMonthJul => 'jul';
 
   @override
-  String get statsScreenMonthAug => 'Aug';
+  String get statsScreenMonthAug => 'ago';
 
   @override
-  String get statsScreenMonthSep => 'Sep';
+  String get statsScreenMonthSep => 'sept';
 
   @override
-  String get statsScreenMonthOct => 'Oct';
+  String get statsScreenMonthOct => 'oct';
 
   @override
-  String get statsScreenMonthNov => 'Nov';
+  String get statsScreenMonthNov => 'nov';
 
   @override
-  String get statsScreenMonthDec => 'Dec';
+  String get statsScreenMonthDec => 'dic';
 
   @override
-  String get upcomingReleasesTitle => 'Upcoming Releases';
+  String get upcomingReleasesTitle => 'Próximos lanzamientos';
 
   @override
-  String get upcomingReleasesRescanTitle => 'Rescan?';
+  String get upcomingReleasesRescanTitle => '¿Volver a escanear?';
 
   @override
   String upcomingReleasesRescanContent(int days) {
-    return 'These results are $days days old. Release dates may have changed - would you like to rescan?';
+    return 'Estos resultados tienen $days días. Las fechas de lanzamiento pueden haber cambiado, ¿quieres volver a escanear?';
   }
 
   @override
-  String get upcomingReleasesNotNow => 'Not now';
+  String get upcomingReleasesNotNow => 'Ahora no';
 
   @override
-  String get upcomingReleasesRescan => 'Rescan';
+  String get upcomingReleasesRescan => 'Reescanear';
 
   @override
-  String get upcomingReleasesRescanReleaseDate => 'Rescan Release Date';
+  String get upcomingReleasesRescanReleaseDate => 'Volver a buscar la fecha';
 
   @override
-  String get upcomingReleasesRescanning => 'Rescanning...';
+  String get upcomingReleasesRescanning => 'Reescaneando...';
 
   @override
   String upcomingReleasesUpdatedWithDate(String date) {
-    return 'Updated - $date';
+    return 'Actualizado: $date';
   }
 
   @override
-  String get upcomingReleasesNoReleaseDateFound => 'No release date found';
+  String get upcomingReleasesNoReleaseDateFound =>
+      'No se ha encontrado fecha de lanzamiento';
 
   @override
-  String get upcomingReleasesRescanFailed => 'Rescan failed';
+  String get upcomingReleasesRescanFailed => 'Ha fallado el reescaneo';
 
   @override
-  String get upcomingReleasesRemoveFromList => 'Remove from list';
+  String get upcomingReleasesRemoveFromList => 'Quitar de la lista';
 
   @override
-  String get upcomingReleasesRemovedFromList => 'Removed from list';
+  String get upcomingReleasesRemovedFromList => 'Quitado de la lista';
 
   @override
-  String get upcomingReleasesDateChip => 'Date';
+  String get upcomingReleasesDateChip => 'Fecha';
 
   @override
   String upcomingReleasesCheckingSeries(String name, int processed, int total) {
-    return 'Checking $name... ($processed/$total)';
+    return 'Comprobando $name... ($processed/$total)';
   }
 
   @override
-  String get upcomingReleasesLoadingSeries => 'Loading series...';
+  String get upcomingReleasesLoadingSeries => 'Cargando series...';
 
   @override
-  String get upcomingReleasesScannedToday => '(scanned today)';
+  String get upcomingReleasesScannedToday => '(escaneado hoy)';
 
   @override
-  String get upcomingReleasesScannedYesterday => '(scanned yesterday)';
+  String get upcomingReleasesScannedYesterday => '(escaneado ayer)';
 
   @override
   String upcomingReleasesScannedDaysAgo(int days) {
-    return '(scanned $days days ago)';
+    return '(escaneado hace $days días)';
   }
 
   @override
   String upcomingReleasesUpcomingCount(int count) {
-    return '$count upcoming';
+    return '$count próximos';
   }
 
   @override
   String upcomingReleasesRecentCount(int count) {
-    return '$count recent';
+    return '$count recientes';
   }
 
   @override
   String get upcomingReleasesNoneFound =>
-      'No upcoming or recent releases found';
+      'No hay lanzamientos próximos ni recientes';
 
   @override
   String upcomingReleasesAcrossSeries(String summary, int count) {
-    return '$summary across $count series';
+    return '$summary en $count series';
   }
 
   @override
   String upcomingReleasesCheckedSeries(int count) {
-    return 'Checked $count series on Audible';
+    return '$count series comprobadas en Audible';
   }
 
   @override
   String upcomingReleasesDateFormat(String month, int day, int year) {
-    return '$month $day, $year';
+    return '$day $month $year';
   }
 
   @override
@@ -7883,52 +7968,52 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get upcomingReleasesBadgeUpcoming => 'UPCOMING';
+  String get upcomingReleasesBadgeUpcoming => 'PRÓXIMO';
 
   @override
-  String get upcomingReleasesBadgeAdded => 'ADDED';
+  String get upcomingReleasesBadgeAdded => 'AÑADIDO';
 
   @override
-  String get upcomingReleasesBadgeMissing => 'MISSING';
+  String get upcomingReleasesBadgeMissing => 'FALTA';
 
   @override
-  String get upcomingReleasesScanSettingsTitle => 'Scan settings';
+  String get upcomingReleasesScanSettingsTitle => 'Ajustes de escaneo';
 
   @override
   String get upcomingReleasesFinishedAfterTitle =>
-      'Consider a series finished after';
+      'Dar una serie por terminada tras';
 
   @override
   String get upcomingReleasesFinishedAfterDesc =>
-      'Series whose last book is older than this are skipped during scans and only re-checked every month or two.';
+      'Las series cuyo último libro sea más antiguo se omiten al escanear y solo se revisan cada uno o dos meses.';
 
   @override
   String upcomingReleasesFinishedAfterYears(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count years',
-      one: '1 year',
+      other: '$count años',
+      one: '1 año',
     );
     return '$_temp0';
   }
 
   @override
-  String get upcomingReleasesFinishedAfterNever => 'Never';
+  String get upcomingReleasesFinishedAfterNever => 'Nunca';
 
   @override
-  String get upcomingReleasesSkippedTitle => 'Skipped series';
+  String get upcomingReleasesSkippedTitle => 'Series omitidas';
 
   @override
-  String get upcomingReleasesSkippedNone => 'Nothing skipped yet';
+  String get upcomingReleasesSkippedNone => 'Aún no se ha omitido nada';
 
   @override
   String upcomingReleasesSkippedCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count skipped',
-      one: '1 skipped',
+      other: '$count omitidas',
+      one: '1 omitida',
     );
     return '$_temp0';
   }
@@ -7938,105 +8023,105 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Last book $count years ago',
-      one: 'Last book 1 year ago',
-      zero: 'Last book under a year ago',
+      other: 'Último libro hace $count años',
+      one: 'Último libro hace 1 año',
+      zero: 'Último libro hace menos de un año',
     );
     return '$_temp0';
   }
 
   @override
   String get upcomingReleasesSkippedUnmatched =>
-      'Couldn\'t match this series on Audible';
+      'No se ha encontrado esta serie en Audible';
 
   @override
-  String get upcomingReleasesSkippedScanNow => 'Scan now';
+  String get upcomingReleasesSkippedScanNow => 'Escanear ahora';
 
   @override
-  String get upcomingReleasesSkippedAlwaysScan => 'Always scan';
+  String get upcomingReleasesSkippedAlwaysScan => 'Escanear siempre';
 
   @override
-  String get upcomingReleasesSkippedNeverScan => 'Never scan';
+  String get upcomingReleasesSkippedNeverScan => 'No escanear nunca';
 
   @override
   String upcomingReleasesSkippedScanFound(String name) {
-    return 'Found new releases in $name';
+    return 'Hay novedades en $name';
   }
 
   @override
   String upcomingReleasesSkippedScanNone(String name) {
-    return 'Nothing new in $name';
+    return 'Nada nuevo en $name';
   }
 
   @override
   String get upcomingReleasesSkippedOtherLibrary =>
-      'This list came from a different library. Run a rescan to refresh it.';
+      'Esta lista es de otra biblioteca. Vuelve a escanear para actualizarla.';
 
   @override
-  String get upcomingReleasesChipUpcoming => 'Upcoming';
+  String get upcomingReleasesChipUpcoming => 'Próximos';
 
   @override
   String upcomingReleasesChipMissing(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count missing',
-      one: '1 missing',
-      zero: 'Missing',
+      other: 'Faltan $count',
+      one: 'Falta 1',
+      zero: 'Faltan',
     );
     return '$_temp0';
   }
 
   @override
-  String get upcomingReleasesNoMissing => 'No missing books found';
+  String get upcomingReleasesNoMissing => 'No falta ningún libro';
 
   @override
-  String get upcomingReleasesScanSeries => 'Scan series';
+  String get upcomingReleasesScanSeries => 'Escanear series';
 
   @override
-  String get upcomingReleasesScanUpcomingOption => 'Upcoming releases';
+  String get upcomingReleasesScanUpcomingOption => 'Próximos lanzamientos';
 
   @override
   String get upcomingReleasesScanUpcomingOptionDesc =>
-      'Quick scan for new and upcoming books';
+      'Escaneo rápido de libros nuevos y próximos';
 
   @override
-  String get upcomingReleasesScanDeepOption => 'Deep scan';
+  String get upcomingReleasesScanDeepOption => 'Escaneo profundo';
 
   @override
   String get upcomingReleasesScanDeepOptionDesc =>
-      'Also finds missing books in every series - takes longer';
+      'También busca libros que faltan en todas las series; tarda más';
 
   @override
   String get upcomingReleasesFirstScanNote =>
-      'The first scan checks every series on Audible and can take a few minutes. Later scans get much quicker once your series are sorted.';
+      'El primer escaneo revisa todas las series en Audible y puede tardar unos minutos. Los siguientes van mucho más rápido cuando tus series ya están clasificadas.';
 
   @override
-  String get upcomingReleasesLastScanReport => 'Last scan report';
+  String get upcomingReleasesLastScanReport => 'Informe del último escaneo';
 
   @override
   String upcomingReleasesReportChecked(int count) {
-    return 'Checked on Audible: $count';
+    return 'Comprobadas en Audible: $count';
   }
 
   @override
   String upcomingReleasesReportSkipped(int count) {
-    return 'Skipped: $count';
+    return 'Omitidas: $count';
   }
 
   @override
   String upcomingReleasesReportUnmatched(int count) {
-    return 'Couldn\'t match on Audible: $count';
+    return 'Sin coincidencia en Audible: $count';
   }
 
   @override
   String upcomingReleasesReportFailed(int count) {
-    return 'Failed to check: $count';
+    return 'Con error al comprobar: $count';
   }
 
   @override
   String upcomingReleasesReportFound(int upcoming, int recent) {
-    return 'Found $upcoming upcoming, $recent recent';
+    return 'Próximos: $upcoming, recientes: $recent';
   }
 
   @override
@@ -8045,126 +8130,128 @@ class AppLocalizationsEs extends AppLocalizations {
     int recent,
     int missing,
   ) {
-    return 'Found $upcoming upcoming, $recent recent, $missing missing';
+    return 'Próximos: $upcoming, recientes: $recent, faltan: $missing';
   }
 
   @override
   String upcomingReleasesReportMore(int count) {
-    return '+$count more';
+    return '+$count más';
   }
 
   @override
-  String get upcomingReleasesBadgeNew => 'NEW';
+  String get upcomingReleasesBadgeNew => 'NUEVO';
 
   @override
-  String get upcomingReleasesOpenSeries => 'Open series on Audible';
+  String get upcomingReleasesOpenSeries => 'Abrir la serie en Audible';
 
   @override
-  String get upcomingReleasesOpenLibrarySeries => 'Open series in library';
+  String get upcomingReleasesOpenLibrarySeries =>
+      'Abrir la serie en la biblioteca';
 
   @override
-  String get upcomingReleasesAsinCopied => 'Series ASIN copied';
+  String get upcomingReleasesAsinCopied => 'ASIN de la serie copiado';
 
   @override
-  String get upcomingReleasesSetSeriesAsin => 'Set series ASIN';
+  String get upcomingReleasesSetSeriesAsin => 'Indicar ASIN de la serie';
 
   @override
   String get upcomingReleasesSetAsinInstructions =>
-      'Find the series on audible.com and copy the page link - the ASIN is the 10-character code starting with B0 (like B08S2YN3YS). Pasting the whole link works too.';
+      'Busca la serie en audible.com y copia el enlace de la página: el ASIN es el código de 10 caracteres que empieza por B0 (como B08S2YN3YS). También puedes pegar el enlace completo.';
 
   @override
-  String get upcomingReleasesSetAsinHint => 'B0… or audible.com link';
+  String get upcomingReleasesSetAsinHint => 'B0… o enlace de audible.com';
 
   @override
-  String get upcomingReleasesSetAsinSave => 'Save';
+  String get upcomingReleasesSetAsinSave => 'Guardar';
 
   @override
-  String get upcomingReleasesSetAsinInvalid => 'No ASIN found in that text';
+  String get upcomingReleasesSetAsinInvalid =>
+      'No hay ningún ASIN en ese texto';
 
   @override
-  String get upcomingReleasesSetAsinSaved => 'Series linked - scanning now';
+  String get upcomingReleasesSetAsinSaved => 'Serie vinculada, escaneando';
 
   @override
   String upcomingReleasesRemoveTitle(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Remove $count books',
-      one: 'Remove book',
+      other: 'Quitar $count libros',
+      one: 'Quitar libro',
     );
     return '$_temp0';
   }
 
   @override
-  String get upcomingReleasesRemoveThisScan => 'Remove from this scan';
+  String get upcomingReleasesRemoveThisScan => 'Quitar de este escaneo';
 
   @override
   String get upcomingReleasesRemoveThisScanDesc =>
-      'Can come back on a future scan';
+      'Puede volver en un escaneo futuro';
 
   @override
   String get upcomingReleasesRemoveForever =>
-      'Remove from this and future scans';
+      'Quitar de este y de futuros escaneos';
 
   @override
   String get upcomingReleasesRemoveForeverDesc =>
-      'Goes to the removed list, restore any time';
+      'Va a la lista de quitados; puedes restaurarlo cuando quieras';
 
   @override
   String get upcomingReleasesRemovedForeverToast =>
-      'Removed - won\'t show on future scans';
+      'Quitado; no aparecerá en futuros escaneos';
 
   @override
-  String get upcomingReleasesRemovedBooksTitle => 'Removed books';
+  String get upcomingReleasesRemovedBooksTitle => 'Libros quitados';
 
   @override
   String upcomingReleasesRemovedCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books',
-      one: '1 book',
+      other: '$count libros',
+      one: '1 libro',
     );
     return '$_temp0';
   }
 
   @override
-  String get upcomingReleasesRemovedNone => 'No removed books';
+  String get upcomingReleasesRemovedNone => 'No hay libros quitados';
 
   @override
-  String get upcomingReleasesRestore => 'Restore';
+  String get upcomingReleasesRestore => 'Restaurar';
 
   @override
-  String get upcomingReleasesRestoredToast => 'Restored';
+  String get upcomingReleasesRestoredToast => 'Restaurado';
 
   @override
   String get upcomingReleasesRestoredNextScan =>
-      'Restored - it will show after the next scan';
+      'Restaurado; aparecerá tras el próximo escaneo';
 
   @override
   String upcomingReleasesSelectedCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count selected',
-      one: '1 selected',
+      other: '$count seleccionados',
+      one: '1 seleccionado',
     );
     return '$_temp0';
   }
 
   @override
-  String get upcomingReleasesBulkRequest => 'Request';
+  String get upcomingReleasesBulkRequest => 'Solicitar';
 
   @override
-  String get upcomingReleasesBulkRemove => 'Remove';
+  String get upcomingReleasesBulkRemove => 'Quitar';
 
   @override
   String upcomingReleasesBulkRemoved(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count removed',
-      one: '1 removed',
+      other: '$count quitados',
+      one: '1 quitado',
     );
     return '$_temp0';
   }
@@ -8174,15 +8261,15 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count requests sent',
-      one: '1 request sent',
+      other: '$count solicitudes enviadas',
+      one: '1 solicitud enviada',
     );
     return '$_temp0';
   }
 
   @override
   String upcomingReleasesBulkRequestSkipped(int count) {
-    return '$count skipped';
+    return '$count omitidos';
   }
 
   @override
@@ -8190,439 +8277,445 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count series rescanned',
-      one: '1 series rescanned',
+      other: '$count series reescaneadas',
+      one: '1 serie reescaneada',
     );
     return '$_temp0';
   }
 
   @override
   String upcomingReleasesBulkScanFound(int count) {
-    return '$count with new books';
+    return '$count con libros nuevos';
   }
 
   @override
-  String get seriesExcludeFromScan => 'Exclude from series scan';
+  String get seriesExcludeFromScan => 'Excluir del escaneo de series';
 
   @override
-  String get seriesIncludeInScan => 'Include in series scan';
+  String get seriesIncludeInScan => 'Incluir en el escaneo de series';
 
   @override
-  String get homeScreenEpisodeFallback => 'Episode';
+  String get homeScreenEpisodeFallback => 'Episodio';
 
   @override
-  String get libraryScreenUnknownTitle => 'Unknown Title';
+  String get libraryScreenUnknownTitle => 'Título desconocido';
 
   @override
-  String get playlistDetailDefaultName => 'Playlist';
+  String get playlistDetailDefaultName => 'Lista de reproducción';
 
   @override
   String playlistDetailItemCount(int count) {
-    return '$count items';
+    return '$count elementos';
   }
 
   @override
-  String get playlistDetailUnfinished => 'Unfinished';
+  String get playlistDetailUnfinished => 'Sin terminar';
 
   @override
-  String get playlistDetailRemoveFromPlaylist => 'Remove from playlist';
+  String get playlistDetailRemoveFromPlaylist => 'Quitar de la lista';
 
   @override
-  String get playlistDetailDone => 'Done';
+  String get playlistDetailDone => 'Hecho';
 
   @override
   String playlistDetailItemsMarkedFinished(int count) {
-    return '$count items marked finished';
+    return '$count elementos marcados como terminados';
   }
 
   @override
   String playlistDetailItemsMarkedUnfinished(int count) {
-    return '$count items marked unfinished';
+    return '$count elementos marcados como no terminados';
   }
 
   @override
   String playlistDetailItemsRemoved(int count) {
-    return '$count items removed';
+    return '$count elementos quitados';
   }
 
   @override
   String playlistDetailAddedToAbsorbing(String title) {
-    return 'Added \"$title\" to Absorbing';
+    return '\"$title\" añadido a En curso';
   }
 
   @override
-  String get collectionDetailDefaultName => 'Collection';
+  String get collectionDetailDefaultName => 'Colección';
 
   @override
   String smartScopeBookCount(int count) {
-    return 'Smart Scope · $count books';
+    return 'Alcance inteligente · $count libros';
   }
 
   @override
-  String get smartScopeNew => 'New Smart Scope';
+  String get smartScopeNew => 'Nuevo alcance inteligente';
 
   @override
   String get smartScopeNewSubtitle =>
-      'Save a set of filters as a list that keeps itself up to date';
+      'Guarda filtros como una lista que se actualiza sola';
 
   @override
-  String get smartScopeEditTitle => 'Edit Smart Scope';
+  String get smartScopeEditTitle => 'Editar alcance inteligente';
 
   @override
-  String get smartScopeIcon => 'Icon';
+  String get smartScopeIcon => 'Icono';
 
   @override
-  String get smartScopePublic => 'Visible to all users';
+  String get smartScopePublic => 'Visible para todos los usuarios';
 
   @override
-  String get smartScopeKobo => 'Sync to Kobo';
+  String get smartScopeKobo => 'Sincronizar con Kobo';
 
   @override
-  String get smartScopeRules => 'Rules';
+  String get smartScopeRules => 'Reglas';
 
   @override
-  String get smartScopeMatchAll => 'Match all';
+  String get smartScopeMatchAll => 'Cumplir todas';
 
   @override
-  String get smartScopeMatchAny => 'Match any';
+  String get smartScopeMatchAny => 'Cumplir alguna';
 
   @override
-  String get smartScopeAddRule => 'Add rule';
+  String get smartScopeAddRule => 'Añadir regla';
 
   @override
-  String get smartScopeAddGroup => 'Add group';
+  String get smartScopeAddGroup => 'Añadir grupo';
 
   @override
-  String get smartScopeGroup => 'Group';
+  String get smartScopeGroup => 'Grupo';
 
   @override
-  String get smartScopeStartFrom => 'Start from';
+  String get smartScopeStartFrom => 'Empezar desde';
 
   @override
-  String get smartScopeFromScratch => 'Build from scratch';
+  String get smartScopeFromScratch => 'Crear desde cero';
 
   @override
-  String get smartScopeTplHasSeries => 'Has a series';
+  String get smartScopeTplHasSeries => 'Tiene serie';
 
   @override
-  String get smartScopeTplRecent => 'Added recently';
+  String get smartScopeTplRecent => 'Añadidos recientemente';
 
   @override
-  String get smartScopeTplPdf => 'PDF only';
+  String get smartScopeTplPdf => 'Solo PDF';
 
   @override
-  String get smartScopeTplNoGenres => 'No genres';
+  String get smartScopeTplNoGenres => 'Sin géneros';
 
   @override
-  String get smartScopeTplEpub => 'EPUB only';
+  String get smartScopeTplEpub => 'Solo EPUB';
 
   @override
-  String get smartScopeCounting => 'Counting...';
+  String get smartScopeCounting => 'Contando...';
 
   @override
-  String get smartScopeSort => 'Default sort';
+  String get smartScopeSort => 'Orden predeterminado';
 
   @override
-  String get smartScopeAddSort => 'Add sort level';
+  String get smartScopeAddSort => 'Añadir nivel de orden';
 
   @override
-  String get smartScopeSortNone => 'No sort set, so books sort by title.';
+  String get smartScopeSortNone =>
+      'Sin orden definido: los libros se ordenan por título.';
 
   @override
-  String get smartScopeAscending => 'Ascending';
+  String get smartScopeAscending => 'Ascendente';
 
   @override
-  String get smartScopeDescending => 'Descending';
+  String get smartScopeDescending => 'Descendente';
 
   @override
-  String get smartScopeDelete => 'Delete Smart Scope';
+  String get smartScopeDelete => 'Borrar alcance inteligente';
 
   @override
-  String get smartScopeSaveFailed => 'Couldn\'t save the Smart Scope';
+  String get smartScopeSaveFailed =>
+      'No se ha podido guardar el alcance inteligente';
 
   @override
-  String get smartScopeDeleteFailed => 'Couldn\'t delete the Smart Scope';
+  String get smartScopeDeleteFailed =>
+      'No se ha podido borrar el alcance inteligente';
 
   @override
-  String get smartScopeLoadFailed => 'Couldn\'t load the Smart Scope';
+  String get smartScopeLoadFailed =>
+      'No se ha podido cargar el alcance inteligente';
 
   @override
   String get smartScopeUnsupportedRule =>
-      'This rule can only be changed on the BookOrbit web. It\'s kept as it is.';
+      'Esta regla solo se puede cambiar en la web de BookOrbit. Se conserva tal cual.';
 
   @override
-  String get smartScopeAnd => 'and';
+  String get smartScopeAnd => 'y';
 
   @override
-  String get smartScopeDays => 'days';
+  String get smartScopeDays => 'días';
 
   @override
-  String get smartScopeWeeks => 'weeks';
+  String get smartScopeWeeks => 'semanas';
 
   @override
-  String get smartScopeMonths => 'months';
+  String get smartScopeMonths => 'meses';
 
   @override
-  String get smartScopePickDate => 'Pick a date';
+  String get smartScopePickDate => 'Elegir fecha';
 
   @override
-  String get smartScopeAddValue => 'Add a value';
+  String get smartScopeAddValue => 'Añadir un valor';
 
   @override
-  String get smartScopeValue => 'Value';
+  String get smartScopeValue => 'Valor';
 
   @override
-  String get smartScopeCustomFields => 'Custom fields';
+  String get smartScopeCustomFields => 'Campos personalizados';
 
   @override
-  String get smartScopeAnyProvider => 'Any provider';
+  String get smartScopeAnyProvider => 'Cualquier proveedor';
 
   @override
-  String get smartScopeScoreOutstanding => 'Outstanding';
+  String get smartScopeScoreOutstanding => 'Excelente';
 
   @override
-  String get smartScopeScoreGood => 'Good';
+  String get smartScopeScoreGood => 'Buena';
 
   @override
-  String get smartScopeScoreFair => 'Fair';
+  String get smartScopeScoreFair => 'Aceptable';
 
   @override
-  String get smartScopeScorePoor => 'Poor';
+  String get smartScopeScorePoor => 'Mala';
 
   @override
   String get smartScopeMb => 'MB';
 
   @override
-  String get smartScopeMaxValues => 'Up to 20 values';
+  String get smartScopeMaxValues => 'Hasta 20 valores';
 
   @override
-  String get scopeFieldTitle => 'Title';
+  String get scopeFieldTitle => 'Título';
 
   @override
-  String get scopeFieldAuthor => 'Author';
+  String get scopeFieldAuthor => 'Autor';
 
   @override
-  String get scopeFieldSeries => 'Series';
+  String get scopeFieldSeries => 'Serie';
 
   @override
-  String get scopeFieldSeriesIndex => 'Series number';
+  String get scopeFieldSeriesIndex => 'Número en la serie';
 
   @override
-  String get scopeFieldGenre => 'Genre';
+  String get scopeFieldGenre => 'Género';
 
   @override
-  String get scopeFieldTag => 'Tag';
+  String get scopeFieldTag => 'Etiqueta';
 
   @override
-  String get scopeFieldReadStatus => 'Read status';
+  String get scopeFieldReadStatus => 'Estado de lectura';
 
   @override
-  String get scopeFieldReadProgress => 'Reading progress';
+  String get scopeFieldReadProgress => 'Progreso de lectura';
 
   @override
-  String get scopeFieldRating => 'Your rating';
+  String get scopeFieldRating => 'Tu valoración';
 
   @override
-  String get scopeFieldFormat => 'Format';
+  String get scopeFieldFormat => 'Formato';
 
   @override
-  String get scopeFieldLibrary => 'Library';
+  String get scopeFieldLibrary => 'Biblioteca';
 
   @override
-  String get scopeFieldCollection => 'Collection';
+  String get scopeFieldCollection => 'Colección';
 
   @override
-  String get scopeFieldPublisher => 'Publisher';
+  String get scopeFieldPublisher => 'Editorial';
 
   @override
-  String get scopeFieldLanguage => 'Language';
+  String get scopeFieldLanguage => 'Idioma';
 
   @override
-  String get scopeFieldPublishedDate => 'Published date';
+  String get scopeFieldPublishedDate => 'Fecha de publicación';
 
   @override
-  String get scopeFieldPublishedYear => 'Published year';
+  String get scopeFieldPublishedYear => 'Año de publicación';
 
   @override
-  String get scopeFieldAddedAt => 'Date added';
+  String get scopeFieldAddedAt => 'Fecha en que se añadió';
 
   @override
-  String get scopeFieldStartedAt => 'Date started';
+  String get scopeFieldStartedAt => 'Fecha de inicio';
 
   @override
-  String get scopeFieldFinishedAt => 'Date finished';
+  String get scopeFieldFinishedAt => 'Fecha de finalización';
 
   @override
-  String get scopeFieldPageCount => 'Page count';
+  String get scopeFieldPageCount => 'Número de páginas';
 
   @override
-  String get scopeFieldFileSize => 'File size';
+  String get scopeFieldFileSize => 'Tamaño del archivo';
 
   @override
-  String get scopeFieldCommunityRating => 'Community rating';
+  String get scopeFieldCommunityRating => 'Valoración de la comunidad';
 
   @override
-  String get scopeFieldCommunityRatingCount => 'Community review count';
+  String get scopeFieldCommunityRatingCount =>
+      'Número de reseñas de la comunidad';
 
   @override
-  String get scopeFieldMetadataScore => 'Metadata score';
+  String get scopeFieldMetadataScore => 'Puntuación de metadatos';
 
   @override
   String get scopeFieldIsbn => 'ISBN';
 
   @override
-  String get scopeFieldDescription => 'Description';
+  String get scopeFieldDescription => 'Descripción';
 
   @override
-  String get scopeFieldCover => 'Cover';
+  String get scopeFieldCover => 'Portada';
 
   @override
-  String get scopeFieldAudioCover => 'Audiobook cover';
+  String get scopeFieldAudioCover => 'Portada del audiolibro';
 
   @override
-  String get scopeFieldFileAvailability => 'File availability';
+  String get scopeFieldFileAvailability => 'Disponibilidad del archivo';
 
   @override
-  String get scopeFieldLockStatus => 'Lock status';
+  String get scopeFieldLockStatus => 'Estado de bloqueo';
 
   @override
-  String get scopeFieldSeriesStatus => 'Series status';
+  String get scopeFieldSeriesStatus => 'Estado de la serie';
 
   @override
-  String get scopeSortUpdatedAt => 'Date updated';
+  String get scopeSortUpdatedAt => 'Fecha de actualización';
 
   @override
-  String get scopeSortLastReadAt => 'Last read';
+  String get scopeSortLastReadAt => 'Última lectura';
 
   @override
-  String get scopeSortRandom => 'Random';
+  String get scopeSortRandom => 'Aleatorio';
 
   @override
-  String get scopeOpContains => 'contains';
+  String get scopeOpContains => 'contiene';
 
   @override
-  String get scopeOpNotContains => 'does not contain';
+  String get scopeOpNotContains => 'no contiene';
 
   @override
-  String get scopeOpStartsWith => 'starts with';
+  String get scopeOpStartsWith => 'empieza por';
 
   @override
-  String get scopeOpEndsWith => 'ends with';
+  String get scopeOpEndsWith => 'termina en';
 
   @override
-  String get scopeOpEq => 'is';
+  String get scopeOpEq => 'es';
 
   @override
-  String get scopeOpNotEq => 'is not';
+  String get scopeOpNotEq => 'no es';
 
   @override
-  String get scopeOpIsEmpty => 'is empty';
+  String get scopeOpIsEmpty => 'está vacío';
 
   @override
-  String get scopeOpIsNotEmpty => 'is not empty';
+  String get scopeOpIsNotEmpty => 'no está vacío';
 
   @override
-  String get scopeOpGt => 'greater than';
+  String get scopeOpGt => 'mayor que';
 
   @override
-  String get scopeOpGte => 'at least';
+  String get scopeOpGte => 'como mínimo';
 
   @override
-  String get scopeOpLt => 'less than';
+  String get scopeOpLt => 'menor que';
 
   @override
-  String get scopeOpLte => 'at most';
+  String get scopeOpLte => 'como máximo';
 
   @override
-  String get scopeOpBetween => 'between';
+  String get scopeOpBetween => 'entre';
 
   @override
-  String get scopeOpIncludesAny => 'includes any of';
+  String get scopeOpIncludesAny => 'incluye alguno de';
 
   @override
-  String get scopeOpIncludesAll => 'includes all of';
+  String get scopeOpIncludesAll => 'incluye todos';
 
   @override
-  String get scopeOpExcludesAll => 'excludes all of';
+  String get scopeOpExcludesAll => 'excluye todos';
 
   @override
-  String get scopeOpBefore => 'before';
+  String get scopeOpBefore => 'antes de';
 
   @override
-  String get scopeOpAfter => 'after';
+  String get scopeOpAfter => 'después de';
 
   @override
-  String get scopeOpWithinLast => 'within the last';
+  String get scopeOpWithinLast => 'en los últimos';
 
   @override
-  String get scopeOpIsMissing => 'is missing';
+  String get scopeOpIsMissing => 'falta';
 
   @override
-  String get scopeOpIsPresent => 'is present';
+  String get scopeOpIsPresent => 'está presente';
 
   @override
-  String get scopeOpIsUnread => 'is unread';
+  String get scopeOpIsUnread => 'sin leer';
 
   @override
-  String get scopeOpIsInProgress => 'is in progress';
+  String get scopeOpIsInProgress => 'está en curso';
 
   @override
-  String get scopeOpIsFinished => 'is finished';
+  String get scopeOpIsFinished => 'está terminado';
 
   @override
-  String get scopeOpIsLocked => 'is locked';
+  String get scopeOpIsLocked => 'está bloqueado';
 
   @override
-  String get scopeOpIsUnlocked => 'is unlocked';
+  String get scopeOpIsUnlocked => 'está desbloqueado';
 
   @override
-  String get scopeOpIsUpNext => 'is up next';
+  String get scopeOpIsUpNext => 'es el siguiente';
 
   @override
-  String get scopeOpIsTrue => 'is yes';
+  String get scopeOpIsTrue => 'es sí';
 
   @override
-  String get scopeOpIsFalse => 'is no';
+  String get scopeOpIsFalse => 'es no';
 
   @override
   String smartScopeMatchCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books match',
-      one: '1 book matches',
-      zero: 'No books match',
+      other: '$count libros coinciden',
+      one: '1 libro coincide',
+      zero: 'Ningún libro coincide',
     );
     return '$_temp0';
   }
 
   @override
   String smartScopeDeleteConfirm(String name) {
-    return 'Delete \"$name\"? This can\'t be undone.';
+    return '¿Borrar \"$name\"? No se puede deshacer.';
   }
 
   @override
   String collectionDetailBookCount(int count) {
-    return '$count books';
+    return '$count libros';
   }
 
   @override
-  String get collectionDetailDone => 'Done';
+  String get collectionDetailDone => 'Hecho';
 
   @override
   String collectionDetailAddedToAbsorbing(String title) {
-    return 'Added \"$title\" to Absorbing';
+    return '\"$title\" añadido a En curso';
   }
 
   @override
-  String get audibleSeriesNoBooksFound => 'No books found on Audible';
+  String get audibleSeriesNoBooksFound => 'No hay libros en Audible';
 
   @override
-  String get audibleSeriesFailedToLoad => 'Failed to load series from Audible';
+  String get audibleSeriesFailedToLoad =>
+      'No se pudo cargar la serie desde Audible';
 
   @override
   String audibleSeriesSummary(int total, int missing) {
-    return '$total on Audible · $missing missing';
+    return '$total en Audible · faltan $missing';
   }
 
   @override
@@ -8631,195 +8724,198 @@ class AppLocalizationsEs extends AppLocalizations {
     int missing,
     int upcoming,
   ) {
-    return '$total on Audible · $missing missing · $upcoming upcoming';
+    return '$total en Audible · faltan $missing · próximos: $upcoming';
   }
 
   @override
   String audibleSeriesFilterMissing(int count) {
-    return 'Missing ($count)';
+    return 'Faltan ($count)';
   }
 
   @override
   String audibleSeriesFilterUpcoming(int count) {
-    return 'Upcoming ($count)';
+    return 'Próximos ($count)';
   }
 
   @override
   String audibleSeriesFilterAll(int count) {
-    return 'All ($count)';
+    return 'Todos ($count)';
   }
 
   @override
-  String get audibleSeriesSearching => 'Searching Audible...';
+  String get audibleSeriesSearching => 'Buscando en Audible...';
 
   @override
-  String get audibleSeriesCompleteSeries => 'You have the complete series!';
+  String get audibleSeriesCompleteSeries => '¡Tienes la serie completa!';
 
   @override
-  String get audibleSeriesNoUpcoming => 'No upcoming releases found';
+  String get audibleSeriesNoUpcoming => 'No hay próximos lanzamientos';
 
   @override
-  String get audibleSeriesUpcomingBadge => 'UPCOMING';
+  String get audibleSeriesUpcomingBadge => 'PRÓXIMO';
 
   @override
-  String get audibleSeriesAbridged => 'Abridged';
+  String get audibleSeriesAbridged => 'Abreviado';
 
   @override
-  String get audibleSeriesRegionTitle => 'Audible Region';
+  String get audibleSeriesRegionTitle => 'Región de Audible';
 
   @override
-  String get audibleSeriesOpenOnAudible => 'Open on Audible';
+  String get audibleSeriesOpenOnAudible => 'Abrir en Audible';
 
   @override
-  String get audibleSeriesAddToCalendar => 'Add to Calendar';
+  String get audibleSeriesAddToCalendar => 'Añadir al calendario';
 
   @override
-  String get audibleSeriesAddToUpcoming => 'Add to upcoming releases';
+  String get audibleSeriesAddToUpcoming => 'Añadir a próximos lanzamientos';
 
   @override
-  String get audibleSeriesAddedToUpcoming => 'Added to upcoming releases';
+  String get audibleSeriesAddedToUpcoming => 'Añadido a próximos lanzamientos';
 
   @override
-  String get audibleSeriesAlreadyInUpcoming => 'Already on the upcoming page';
+  String get audibleSeriesAlreadyInUpcoming =>
+      'Ya está en próximos lanzamientos';
 
   @override
-  String get audibleSeriesCouldNotOpenAudible => 'Could not open Audible';
+  String get audibleSeriesCouldNotOpenAudible => 'No se pudo abrir Audible';
 
   @override
-  String get audibleSeriesCouldNotOpenCalendar => 'Could not open calendar';
+  String get audibleSeriesCouldNotOpenCalendar =>
+      'No se pudo abrir el calendario';
 
   @override
   String audibleSeriesCalendarDescription(String seriesName) {
-    return 'New audiobook release in the $seriesName series';
+    return 'Nuevo audiolibro de la serie $seriesName';
   }
 
   @override
-  String get authorBooksGroupBySeries => 'Group by series';
+  String get authorBooksGroupBySeries => 'Agrupar por serie';
 
   @override
-  String get authorBooksList => 'List';
+  String get authorBooksList => 'Lista';
 
   @override
-  String get authorBooksGrid => 'Grid';
+  String get authorBooksGrid => 'Cuadrícula';
 
   @override
   String authorBooksBookCount(int count) {
-    return '$count books';
+    return '$count libros';
   }
 
   @override
-  String get metadataLookupCover => 'Cover';
+  String get metadataLookupCover => 'Portada';
 
   @override
-  String get metadataLookupChooseFields => 'Choose Fields to Apply';
+  String get metadataLookupChooseFields => 'Elige los campos a aplicar';
 
   @override
   String metadataLookupApplyFields(int count) {
-    return 'Apply $count fields';
+    return 'Aplicar $count campos';
   }
 
   @override
   String metadataLookupFieldsSavedLocally(int count) {
-    return '$count fields saved locally';
+    return '$count campos guardados en local';
   }
 
   @override
-  String get metadataLookupOverrideLocalDisplay => 'Override local display';
+  String get metadataLookupOverrideLocalDisplay =>
+      'Cambiar lo que se muestra aquí';
 
   @override
-  String get equalizerPresetFlat => 'Flat';
+  String get equalizerPresetFlat => 'Plano';
 
   @override
-  String get equalizerPresetVoiceBoost => 'Voice Boost';
+  String get equalizerPresetVoiceBoost => 'Refuerzo de voz';
 
   @override
-  String get equalizerPresetBassBoost => 'Bass Boost';
+  String get equalizerPresetBassBoost => 'Refuerzo de graves';
 
   @override
-  String get equalizerPresetTrebleBoost => 'Treble Boost';
+  String get equalizerPresetTrebleBoost => 'Refuerzo de agudos';
 
   @override
   String get equalizerPresetPodcast => 'Podcast';
 
   @override
-  String get equalizerPresetAudiobook => 'Audiobook';
+  String get equalizerPresetAudiobook => 'Audiolibro';
 
   @override
-  String get equalizerPresetReduceNoise => 'Reduce Noise';
+  String get equalizerPresetReduceNoise => 'Reducir ruido';
 
   @override
-  String get equalizerPresetLoudness => 'Loudness';
+  String get equalizerPresetLoudness => 'Sonoridad';
 
   @override
   String equalizerEditingSavedNamed(String title) {
-    return 'Editing saved EQ for \"$title\"';
+    return 'Editando el EQ guardado de \"$title\"';
   }
 
   @override
-  String get equalizerEditingSavedGeneric => 'Editing saved EQ';
+  String get equalizerEditingSavedGeneric => 'Editando el EQ guardado';
 
   @override
-  String get equalizerPerBookEq => 'Per-book EQ';
+  String get equalizerPerBookEq => 'EQ por libro';
 
   @override
-  String get notesDeleteNoteQuestion => 'Delete note?';
+  String get notesDeleteNoteQuestion => '¿Borrar nota?';
 
   @override
   String notesDeleteNoteContent(String title) {
-    return 'Delete \"$title\"?';
+    return '¿Borrar \"$title\"?';
   }
 
   @override
-  String get notesExport => 'Export';
+  String get notesExport => 'Exportar';
 
   @override
-  String get notesNewNote => 'New note';
+  String get notesNewNote => 'Nueva nota';
 
   @override
-  String get librarySortFilterUpcomingReleases => 'Scan Series';
+  String get librarySortFilterUpcomingReleases => 'Escanear series';
 
   @override
   String get librarySortFilterMatchAllAuthorsSubtitle =>
-      'Fetch a photo and bio for every author from the metadata provider';
+      'Obtiene foto y biografía de cada autor del proveedor de metadatos';
 
   @override
   String get librarySortFilterUpcomingReleasesSubtitle =>
-      'Check Audible for upcoming and missing books in your series';
+      'Busca en Audible libros próximos y que faltan en tus series';
 
   @override
   String sleepTimerSheetChaptersLeft(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count chapters left',
-      one: '1 chapter left',
+      other: 'Quedan $count capítulos',
+      one: 'Queda 1 capítulo',
     );
     return '$_temp0';
   }
 
   @override
   String sleepTimerSheetAddMinutesChip(int minutes) {
-    return '+${minutes}m';
+    return '+$minutes min';
   }
 
   @override
   String sleepTimerSheetAddChaptersChip(int count) {
-    return '+$count ch';
+    return '+$count cap.';
   }
 
   @override
   String sleepTimerSheetMinShort(int minutes) {
-    return '${minutes}m';
+    return '$minutes min';
   }
 
   @override
   String sleepTimerSheetSecondsShort(int seconds) {
-    return '${seconds}s';
+    return '$seconds s';
   }
 
   @override
   String sleepTimerSheetMinSecShort(int minutes, int seconds) {
-    return '${minutes}m ${seconds}s';
+    return '$minutes min $seconds s';
   }
 
   @override
@@ -8827,15 +8923,15 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count chapters',
-      one: '1 chapter',
+      other: '$count capítulos',
+      one: '1 capítulo',
     );
     return '$_temp0';
   }
 
   @override
   String sleepTimerSheetChaptersChip(int count) {
-    return '$count ch';
+    return '$count cap.';
   }
 
   @override
@@ -8843,75 +8939,74 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Sleep after $count chapters',
-      one: 'Sleep after 1 chapter',
+      other: 'Apagar tras $count capítulos',
+      one: 'Apagar tras 1 capítulo',
     );
     return '$_temp0';
   }
 
   @override
-  String get sleepTimerSheetRewindOnSleep => 'Rewind on sleep';
+  String get sleepTimerSheetRewindOnSleep => 'Retroceder al apagar';
 
   @override
-  String get sleepTimerSheetShake => 'Shake';
+  String get sleepTimerSheetShake => 'Agitar';
 
   @override
   String sleepTimerSheetAddsMinutes(int minutes) {
-    return 'Adds $minutes min';
+    return 'Añade $minutes min';
   }
 
   @override
-  String get sleepTimerSheetAddsOneChapter => 'Adds 1 chapter';
+  String get sleepTimerSheetAddsOneChapter => 'Añade 1 capítulo';
 
   @override
-  String get sleepTimerSheetResetsToFull => 'Resets to full duration';
+  String get sleepTimerSheetResetsToFull => 'Reinicia la duración completa';
 
   @override
-  String get sleepTimerSheetTabSpecificChapter => 'Chapter';
+  String get sleepTimerSheetTabSpecificChapter => 'Capítulo';
 
   @override
-  String get sleepTimerSheetSpecificNoChapters => 'No chapters available';
+  String get sleepTimerSheetSpecificNoChapters => 'No hay capítulos';
 
   @override
   String sleepTimerSheetSpecificChapterFallback(int number) {
-    return 'Chapter $number';
+    return 'Capítulo $number';
   }
 
   @override
-  String get sleepTimerSheetSpecificPassedShort => 'passed';
+  String get sleepTimerSheetSpecificPassedShort => 'pasado';
 
   @override
-  String get sleepTimerSheetSpecificStart => 'Chapter Start';
+  String get sleepTimerSheetSpecificStart => 'Inicio del capítulo';
 
   @override
-  String get sleepTimerSheetSpecificEnd => 'Chapter End';
+  String get sleepTimerSheetSpecificEnd => 'Fin del capítulo';
 
   @override
-  String get sleepTimerSheetSpecificEndsAt => 'Sleep timer will end at';
+  String get sleepTimerSheetSpecificEndsAt => 'El temporizador terminará en';
 
   @override
   String sleepTimerSheetSpecificCountdown(String countdown) {
-    return 'in $countdown';
+    return 'en $countdown';
   }
 
   @override
-  String get sleepTimerSheetSpecificAlreadyPassed =>
-      'This point has already passed';
+  String get sleepTimerSheetSpecificAlreadyPassed => 'Este punto ya ha pasado';
 
   @override
-  String get sleepTimerSheetSpecificStartButton => 'Start timer';
+  String get sleepTimerSheetSpecificStartButton => 'Iniciar temporizador';
 
   @override
-  String get sleepTimerSheetSpecificStartButtonPassed => 'Already passed';
+  String get sleepTimerSheetSpecificStartButtonPassed => 'Ya ha pasado';
 
   @override
-  String get timeAm => 'AM';
+  String get timeAm => 'a. m.';
 
   @override
-  String get timePm => 'PM';
+  String get timePm => 'p. m.';
 
   @override
-  String get collectionPickerCollectionFallback => 'Collection';
+  String get collectionPickerCollectionFallback => 'Colección';
 
   @override
   String collectionPickerNameWithCount(String name, int count) {
@@ -8919,7 +9014,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get playlistPickerPlaylistFallback => 'Playlist';
+  String get playlistPickerPlaylistFallback => 'Lista de reproducción';
 
   @override
   String playlistPickerNameWithCount(String name, int count) {
@@ -8927,400 +9022,403 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get cardChaptersPlayFromChapterTitle => 'Play from chapter?';
+  String get cardChaptersPlayFromChapterTitle =>
+      '¿Reproducir desde el capítulo?';
 
   @override
   String cardChaptersPlayFromChapterContent(String title) {
-    return 'Start playing from \"$title\"?';
+    return '¿Empezar a reproducir desde \"$title\"?';
   }
 
   @override
-  String get cardChaptersPlay => 'Play';
+  String get cardChaptersPlay => 'Reproducir';
 
   @override
-  String get absorbingSharedToday => 'Today';
+  String get absorbingSharedToday => 'Hoy';
 
   @override
-  String get absorbingSharedYesterday => 'Yesterday';
+  String get absorbingSharedYesterday => 'Ayer';
 
   @override
-  String get absorbingSharedMonday => 'Monday';
+  String get absorbingSharedMonday => 'Lunes';
 
   @override
-  String get absorbingSharedTuesday => 'Tuesday';
+  String get absorbingSharedTuesday => 'Martes';
 
   @override
-  String get absorbingSharedWednesday => 'Wednesday';
+  String get absorbingSharedWednesday => 'Miércoles';
 
   @override
-  String get absorbingSharedThursday => 'Thursday';
+  String get absorbingSharedThursday => 'Jueves';
 
   @override
-  String get absorbingSharedFriday => 'Friday';
+  String get absorbingSharedFriday => 'Viernes';
 
   @override
-  String get absorbingSharedSaturday => 'Saturday';
+  String get absorbingSharedSaturday => 'Sábado';
 
   @override
-  String get absorbingSharedSunday => 'Sunday';
+  String get absorbingSharedSunday => 'Domingo';
 
   @override
-  String get absorbingSharedAm => 'AM';
+  String get absorbingSharedAm => 'a. m.';
 
   @override
-  String get absorbingSharedPm => 'PM';
+  String get absorbingSharedPm => 'p. m.';
 
   @override
   String sectionDetailAddedToAbsorbing(String title) {
-    return 'Added \"$title\" to Absorbing';
+    return '\"$title\" añadido a En curso';
   }
 
   @override
-  String get sectionDetailDoneBadge => 'Done';
+  String get sectionDetailDoneBadge => 'Hecho';
 
   @override
-  String get homeCustomizeAddGenreTitle => 'Add Genre Section';
+  String get homeCustomizeAddGenreTitle => 'Añadir sección de género';
 
   @override
   String get homeCustomizeAddGenreSubtitle =>
-      'Pick a genre to show on your home screen';
+      'Elige un género para mostrar en el inicio';
 
   @override
-  String get homeSectionDoneBadge => 'Done';
+  String get homeSectionDoneBadge => 'Hecho';
 
   @override
-  String get tipsSheetQuickBookmarksTitle => 'Quick Bookmarks';
+  String get tipsSheetQuickBookmarksTitle => 'Marcadores rápidos';
 
   @override
   String get tipsSheetQuickBookmarksDesc =>
-      'Long-press the bookmark button on any card to instantly drop a bookmark at your current position without opening the bookmark sheet.';
+      'Mantén pulsado el botón de marcador de cualquier tarjeta para crear al instante un marcador en tu posición actual sin abrir el panel de marcadores.';
 
   @override
-  String get tipsSheetCoverPlayPauseTitle => 'Cover Play/Pause';
+  String get tipsSheetCoverPlayPauseTitle => 'Reproducir/pausar en la portada';
 
   @override
   String get tipsSheetCoverPlayPauseDesc =>
-      'Turn on Cover play/pause in Settings under Playback, then tap the cover on any card to play or pause. The controls below lose their play button to make room.';
+      'Activa Reproducir/pausar en la portada en Ajustes, en Reproducción, y toca la portada de cualquier tarjeta para reproducir o pausar. Los controles de abajo pierden su botón de reproducción para hacer sitio.';
 
   @override
-  String get tipsSheetFullScreenPlayerTitle => 'Full Screen Player';
+  String get tipsSheetFullScreenPlayerTitle =>
+      'Reproductor a pantalla completa';
 
   @override
   String get tipsSheetFullScreenPlayerDesc =>
-      'Swipe up on any absorbing card to open the full screen player. Swipe down to dismiss it.';
+      'Desliza hacia arriba en cualquier tarjeta de En curso para abrir el reproductor a pantalla completa. Desliza hacia abajo para cerrarlo.';
 
   @override
-  String get tipsSheetQuickAddAbsorbingTitle => 'Quick Add to Absorbing';
+  String get tipsSheetQuickAddAbsorbingTitle => 'Añadir rápido a En curso';
 
   @override
   String get tipsSheetQuickAddAbsorbingDesc =>
-      'Swipe right on any book in a list sheet (series, author, search results) to instantly add it to your absorbing queue.';
+      'Desliza a la derecha cualquier libro de una lista (serie, autor, resultados de búsqueda) para añadirlo al instante a tu cola de En curso.';
 
   @override
-  String get tipsSheetShakeExtendSleepTitle => 'Shake to Extend Sleep';
+  String get tipsSheetShakeExtendSleepTitle =>
+      'Agita para alargar el temporizador';
 
   @override
   String get tipsSheetShakeExtendSleepDesc =>
-      'If you have a sleep timer running and shake your phone, it\'ll add extra minutes. Configure the amount in Settings under Sleep Timer.';
+      'Si tienes el temporizador de apagado activo y agitas el móvil, se añadirán minutos. Configura cuántos en Ajustes, en Temporizador de apagado.';
 
   @override
-  String get tipsSheetSeriesNavigationTitle => 'Series Navigation';
+  String get tipsSheetSeriesNavigationTitle => 'Navegar por series';
 
   @override
   String get tipsSheetSeriesNavigationDesc =>
-      'Tap the series name in a book\'s details to see every book in the series, in reading order.';
+      'Toca el nombre de la serie en los detalles de un libro para ver todos sus libros en orden de lectura.';
 
   @override
-  String get tipsSheetSwipeBetweenBooksTitle => 'Swipe Between Books';
+  String get tipsSheetSwipeBetweenBooksTitle => 'Desliza entre libros';
 
   @override
   String get tipsSheetSwipeBetweenBooksDesc =>
-      'Swipe left and right on the Absorbing screen to switch between your in-progress books. With Manual queue mode on, the cards also act as your queue, so the next one auto-plays when the current one finishes.';
+      'Desliza a izquierda y derecha en la pantalla En curso para cambiar entre tus libros en curso. Con el modo de cola manual, las tarjetas son también tu cola, así que la siguiente se reproduce sola al terminar la actual.';
 
   @override
-  String get tipsSheetTapToSeekTitle => 'Tap to Seek';
+  String get tipsSheetTapToSeekTitle => 'Toca para saltar';
 
   @override
   String get tipsSheetTapToSeekDesc =>
-      'Tap anywhere on the chapter or book progress bar to jump directly to that position. You can also drag the bars for fine-grained control.';
+      'Toca cualquier punto de la barra de progreso del capítulo o del libro para ir directamente ahí. También puedes arrastrar las barras para ajustar con precisión.';
 
   @override
-  String get tipsSheetSpeedAdjustedTimeTitle => 'Speed-Adjusted Time';
+  String get tipsSheetSpeedAdjustedTimeTitle => 'Tiempo según la velocidad';
 
   @override
   String get tipsSheetSpeedAdjustedTimeDesc =>
-      'Every time shown - position, remaining, chapters, bookmarks - adjusts to your playback speed. Listening at 1.5x? The times shown reflect how long they\'ll actually take you.';
+      'Todos los tiempos (posición, restante, capítulos, marcadores) se ajustan a tu velocidad de reproducción. ¿Escuchas a 1,5x? Los tiempos muestran lo que tardarás en realidad.';
 
   @override
-  String get tipsSheetPlaybackHistoryTitle => 'Playback History';
+  String get tipsSheetPlaybackHistoryTitle => 'Historial de reproducción';
 
   @override
   String get tipsSheetPlaybackHistoryDesc =>
-      'Tap the History button on any card to see a timeline of every play, pause, seek, and speed change. Tap any event to jump back to that position.';
+      'Toca el botón Historial en cualquier tarjeta para ver cada reproducción, pausa, salto y cambio de velocidad. Toca un evento para volver a esa posición.';
 
   @override
-  String get tipsSheetAutoRewindTitle => 'Auto-Rewind';
+  String get tipsSheetAutoRewindTitle => 'Retroceso automático';
 
   @override
   String get tipsSheetAutoRewindDesc =>
-      'When you resume after a pause, Absorb automatically rewinds a few seconds so you don\'t lose your place. The rewind amount scales with how long you were away. Configure it in Settings.';
+      'Al reanudar tras una pausa, Karbook retrocede unos segundos para que no pierdas el hilo. Cuanto más tiempo hayas estado fuera, más retrocede. Configúralo en Ajustes.';
 
   @override
-  String get tipsSheetSeriesQueueModeTitle => 'Series Queue Mode';
+  String get tipsSheetSeriesQueueModeTitle => 'Modo de cola por serie';
 
   @override
   String get tipsSheetSeriesQueueModeDesc =>
-      'When you finish a book that\'s part of a series, Absorb can automatically play the next book. Set queue mode to \"Series\" in Settings.';
+      'Cuando terminas un libro de una serie, Karbook puede reproducir automáticamente el siguiente. Pon el modo de cola en \"Serie\" en Ajustes.';
 
   @override
-  String get tipsSheetOfflineModeTitle => 'Offline Mode';
+  String get tipsSheetOfflineModeTitle => 'Modo sin conexión';
 
   @override
   String get tipsSheetOfflineModeDesc =>
-      'Tap the green cloud at the top of Home, Library or Absorbing to go offline. Syncing stops, nothing uses data and only your downloads show. The cloud goes orange while you\'re offline, and tapping it again reconnects. A red cloud means you\'ve been signed out: your downloads still play, and what you listen to syncs once you sign back in.';
+      'Toca la nube verde arriba en Inicio, Biblioteca o En curso para pasar a sin conexión. Se detiene la sincronización, no se gastan datos y solo se ven tus descargas. La nube se pone naranja mientras estás sin conexión; tócala de nuevo para reconectar. Una nube roja significa que se ha cerrado tu sesión: las descargas siguen funcionando y lo que escuches se sincroniza al volver a iniciar sesión.';
 
   @override
-  String get tipsSheetUpcomingReleasesTitle => 'Upcoming Releases';
+  String get tipsSheetUpcomingReleasesTitle => 'Próximos lanzamientos';
 
   @override
   String get tipsSheetUpcomingReleasesDesc =>
-      'On the Series tab, tap the tab again to open its sort and filter sheet, then choose Upcoming Releases to see new and upcoming books across your series, sorted by release date.';
+      'En la pestaña Series, vuelve a tocarla para abrir el panel de orden y filtros y elige Próximos lanzamientos para ver los libros nuevos y futuros de tus series, ordenados por fecha.';
 
   @override
-  String get tipsSheetPerBookEqTitle => 'Per-Book Equalizer';
+  String get tipsSheetPerBookEqTitle => 'Ecualizador por libro';
 
   @override
   String get tipsSheetPerBookEqDesc =>
-      'Each book remembers its own equalizer settings. Tweak EQ once for a sci-fi epic and the next time you play it, it sounds the same.';
+      'Cada libro recuerda su ecualizador. Ajusta el EQ una vez para una epopeya de ciencia ficción y la próxima vez sonará igual.';
 
   @override
-  String get tipsSheetPerBookSpeedTitle => 'Per-Book Speed';
+  String get tipsSheetPerBookSpeedTitle => 'Velocidad por libro';
 
   @override
   String get tipsSheetPerBookSpeedDesc =>
-      'Playback speed is saved per book. Run nonfiction at 1.5x and dramatic fiction at 1.0x without setting it every time.';
+      'La velocidad se guarda por libro. Pon el ensayo a 1,5x y la ficción dramática a 1,0x sin cambiarla cada vez.';
 
   @override
-  String get tipsSheetAutoSleepWindowTitle => 'Auto Sleep Window';
+  String get tipsSheetAutoSleepWindowTitle => 'Franja de apagado automático';
 
   @override
   String get tipsSheetAutoSleepWindowDesc =>
-      'Turn on Auto sleep timer in Settings under Sleep Timer and pick the hours you usually fall asleep. The timer starts itself when you listen in that window.';
+      'Activa el temporizador automático en Ajustes, en Temporizador de apagado, y elige las horas en las que sueles dormirte. Se inicia solo si escuchas en esa franja.';
 
   @override
-  String get tipsSheetSleepFadeChimeTitle => 'Sleep Fade and Chime';
+  String get tipsSheetSleepFadeChimeTitle => 'Fundido y aviso sonoro';
 
   @override
   String get tipsSheetSleepFadeChimeDesc =>
-      'When the sleep timer ends, audio gradually fades out and an optional chime plays so it doesn\'t cut off mid-sentence.';
+      'Cuando termina el temporizador, el audio se desvanece poco a poco y suena un aviso opcional para que no se corte a media frase.';
 
   @override
-  String get tipsSheetCarModeTitle => 'Car Mode';
+  String get tipsSheetCarModeTitle => 'Modo coche';
 
   @override
   String get tipsSheetCarModeDesc =>
-      'Tap the car icon to switch to giant-button mode designed for safer use while driving.';
+      'Toca el icono del coche para pasar a un modo de botones gigantes, pensado para usarlo con más seguridad al conducir.';
 
   @override
-  String get tipsSheetAudibleSeriesTitle => 'Find Missing Books';
+  String get tipsSheetAudibleSeriesTitle => 'Buscar libros que faltan';
 
   @override
   String get tipsSheetAudibleSeriesDesc =>
-      'Open a series and tap Find Missing Books to compare it with the full list on Audible and see what you don\'t have yet.';
+      'Abre una serie y toca Buscar libros que faltan para compararla con la lista completa de Audible y ver cuáles no tienes.';
 
   @override
-  String get tipsSheetTranscribeBookmarkTitle => 'Transcribe Bookmarks';
+  String get tipsSheetTranscribeBookmarkTitle => 'Transcribir marcadores';
 
   @override
   String get tipsSheetTranscribeBookmarkDesc =>
-      'Turn the audio at any bookmark into text, fully on your device. Enable it in Settings under Advanced > Transcription and download a model, then tap Transcribe on a bookmark - the text lands in its note, ready to fix up or share.';
+      'Convierte en texto el audio de cualquier marcador, todo en tu dispositivo. Actívalo en Ajustes, en Avanzado > Transcripción, descarga un modelo y toca Transcribir en un marcador: el texto aparece en su nota, listo para corregir o compartir.';
 
   @override
   String get tipsSheetFindBetweenFormatsTitle =>
-      'Jump Between Audiobook and Ebook';
+      'Salta entre audiolibro y ebook';
 
   @override
   String get tipsSheetFindBetweenFormatsDesc =>
-      'Tap Find in ebook on a card to open the ebook where you\'re listening. In the reader, select some text and tap the headphones to start the audiobook right there. Most books need Transcription turned on in Settings under Advanced. A read aloud EPUB works without it.';
+      'Toca Buscar en ebook en una tarjeta para abrir el ebook por donde vas escuchando. En el lector, selecciona texto y toca los auriculares para iniciar el audiolibro justo ahí. La mayoría de libros necesitan Transcripción activada en Ajustes, en Avanzado. Un EPUB con narración funciona sin ella.';
 
   @override
-  String get tipsSheetShareQuoteTitle => 'Share Quotes';
+  String get tipsSheetShareQuoteTitle => 'Compartir citas';
 
   @override
   String get tipsSheetShareQuoteDesc =>
-      'Share an ebook highlight or a bookmark note as an image with the quote over the book cover. Look for the share option on highlights and in the bookmark sheet.';
+      'Comparte un subrayado del ebook o la nota de un marcador como imagen con la cita sobre la portada. Busca la opción de compartir en los subrayados y en el panel de marcadores.';
 
   @override
-  String get tipsSheetClipExportTitle => 'Export Audio Clips';
+  String get tipsSheetClipExportTitle => 'Exportar clips de audio';
 
   @override
   String get tipsSheetClipExportDesc =>
-      'Open a bookmark and tap Export clip to trim and save a short audio snippet of the book, cover art included - great for sharing a favorite scene.';
+      'Abre un marcador y toca Exportar clip para recortar y guardar un fragmento de audio del libro, con la portada incluida: genial para compartir una escena favorita.';
 
   @override
-  String get tipsSheetAllHighlightsTitle => 'All Highlights in One Place';
+  String get tipsSheetAllHighlightsTitle => 'Todos los subrayados juntos';
 
   @override
   String get tipsSheetAllHighlightsDesc =>
-      'The All Bookmarks page has a Highlights tab collecting every ebook highlight from every book. Tap one to share it or jump back into the book.';
+      'La página Todos los marcadores tiene una pestaña Subrayados con todos los subrayados de todos tus ebooks. Toca uno para compartirlo o volver al libro.';
 
   @override
-  String get tipsSheetVolumeKeyPagesTitle => 'Volume-Key Page Turns';
+  String get tipsSheetVolumeKeyPagesTitle => 'Pasar página con el volumen';
 
   @override
   String get tipsSheetVolumeKeyPagesDesc =>
-      'Turn ebook pages with the volume keys. Enable it in the reader\'s settings - normal or mirrored direction, and it can stay on even while audio is playing.';
+      'Pasa las páginas del ebook con los botones de volumen. Actívalo en los ajustes del lector: dirección normal o invertida, y puede seguir activo aunque suene audio.';
 
   @override
-  String get tipsSheetSettingsSyncTitle => 'Settings Sync';
+  String get tipsSheetSettingsSyncTitle => 'Sincronizar ajustes';
 
   @override
   String get tipsSheetSettingsSyncDesc =>
-      'Keep your settings, per-book speeds and Absorbing order in step across devices through your own WebDAV server. Set it up in Settings under Backup and sync.';
+      'Mantén tus ajustes, velocidades por libro y orden de En curso iguales en todos tus dispositivos con tu propio servidor WebDAV. Configúralo en Ajustes, en Copia de seguridad y sincronización.';
 
   @override
-  String get tipsSheetNavLongPressTitle => 'Long-Press the Bottom Tabs';
+  String get tipsSheetNavLongPressTitle => 'Mantén pulsadas las pestañas';
 
   @override
   String get tipsSheetNavLongPressDesc =>
-      'Hold any tab at the bottom and pick what holding it does, like play or pause, search or your current book\'s details. Change it later in Settings under Advanced, in Tab hold shortcuts.';
+      'Mantén pulsada cualquier pestaña inferior y elige qué hace, como reproducir o pausar, buscar o ver los detalles del libro actual. Cámbialo después en Ajustes, en Avanzado, en Atajos al mantener pestañas.';
 
   @override
-  String get tipsSheetReadAlongTitle => 'Read Along on the Card';
+  String get tipsSheetReadAlongTitle => 'Leer a la vez en la tarjeta';
 
   @override
   String get tipsSheetReadAlongDesc =>
-      'Tap Read along on a card and the cover makes way for the words as they\'re read. A read aloud EPUB works right away, and other audiobooks need Transcription turned on. Size, color and where it opens are in Settings under Advanced.';
+      'Toca Leer a la vez en una tarjeta y la portada deja paso a las palabras según se leen. Un EPUB con narración funciona al momento; otros audiolibros necesitan Transcripción activada. Tamaño, color y dónde se abre están en Ajustes, en Avanzado.';
 
   @override
-  String get tipsSheetJumpUndoTitle => 'Undo a Jump';
+  String get tipsSheetJumpUndoTitle => 'Deshacer un salto';
 
   @override
   String get tipsSheetJumpUndoDesc =>
-      'Bumped the progress bar? Tap Undo on the card right after and you\'re back where you were.';
+      '¿Has tocado sin querer la barra de progreso? Toca Deshacer en la tarjeta justo después y volverás donde estabas.';
 
   @override
-  String get tipsSheetReaderSwipeTitle => 'Swipe the Reader\'s Player';
+  String get tipsSheetReaderSwipeTitle => 'Desliza el reproductor del lector';
 
   @override
   String get tipsSheetReaderSwipeDesc =>
-      'While a book plays in the reader, swipe the small player right or left to skip. Swipe it up for the rest of the controls.';
+      'Mientras suena un libro en el lector, desliza el minirreproductor a derecha o izquierda para saltar. Deslízalo hacia arriba para el resto de controles.';
 
   @override
-  String get tipsSheetSentenceModeTitle => 'Sentence Mode';
+  String get tipsSheetSentenceModeTitle => 'Modo frase';
 
   @override
   String get tipsSheetSentenceModeDesc =>
-      'Read one sentence at a time, with nothing else on the page. Turn it on in the reader\'s settings.';
+      'Lee una frase cada vez, sin nada más en la página. Actívalo en los ajustes del lector.';
 
   @override
-  String get tipsSheetTapZonesTitle => 'Your Own Tap Zones';
+  String get tipsSheetTapZonesTitle => 'Tus propias zonas táctiles';
 
   @override
   String get tipsSheetTapZonesDesc =>
-      'Choose what tapping each part of a page does, and drag the lines to resize the squares. Look for Tap zones in the reader\'s settings.';
+      'Elige qué hace tocar cada parte de la página y arrastra las líneas para redimensionar los cuadros. Busca Zonas táctiles en los ajustes del lector.';
 
   @override
-  String get tipsSheetAutoScrollTitle => 'Auto Scroll';
+  String get tipsSheetAutoScrollTitle => 'Desplazamiento automático';
 
   @override
   String get tipsSheetAutoScrollDesc =>
-      'Tap Auto scroll in the reader and the pages move on their own. Drag the middle of the screen to change the speed and tap to stop. Hold the button to set a sleep timer for it.';
+      'Toca Desplazamiento automático en el lector y las páginas avanzan solas. Arrastra el centro de la pantalla para cambiar la velocidad y toca para parar. Mantén pulsado el botón para ponerle un temporizador.';
 
   @override
-  String get tipsSheetQuickMenuTitle => 'Hold a Book';
+  String get tipsSheetQuickMenuTitle => 'Mantén pulsado un libro';
 
   @override
   String get tipsSheetQuickMenuDesc =>
-      'Press and hold a book on Home or in the Library for quick actions, without opening its details.';
+      'Mantén pulsado un libro en Inicio o en la Biblioteca para ver acciones rápidas sin abrir sus detalles.';
 
   @override
-  String get tipsSheetShareStatsTitle => 'Share Your Stats';
+  String get tipsSheetShareStatsTitle => 'Comparte tus estadísticas';
 
   @override
   String get tipsSheetShareStatsDesc =>
-      'Tap the share button on the Stats page to turn your week, month or year of listening and reading into pictures. You choose what goes in them.';
+      'Toca el botón de compartir en Estadísticas para convertir tu semana, mes o año de escucha y lectura en imágenes. Tú eliges qué incluyen.';
 
   @override
-  String get tipsSheetLibrarySpeedTitle => 'A Speed for Each Library';
+  String get tipsSheetLibrarySpeedTitle => 'Una velocidad por biblioteca';
 
   @override
   String get tipsSheetLibrarySpeedDesc =>
-      'Give each library its own default speed and skip times, so podcasts can start faster than audiobooks. It\'s in Settings under Library.';
+      'Da a cada biblioteca su velocidad y tiempos de salto predeterminados, para que los podcasts empiecen a más velocidad que los audiolibros. Está en Ajustes, en Biblioteca.';
 
   @override
-  String get tipsSheetEditLayoutTitle => 'Arrange the Card\'s Buttons';
+  String get tipsSheetEditLayoutTitle => 'Organiza los botones de la tarjeta';
 
   @override
   String get tipsSheetEditLayoutDesc =>
-      'Open More on a card and tap the pencil to pick which buttons show on the card and in what order.';
+      'Abre Más en una tarjeta y toca el lápiz para elegir qué botones aparecen y en qué orden.';
 
   @override
-  String get tipsSheetAppLookTitle => 'Color From the Cover';
+  String get tipsSheetAppLookTitle => 'Color de la portada';
 
   @override
   String get tipsSheetAppLookDesc =>
-      'In Settings under Appearance, let the app take its color from the book you\'re playing. The Tonal background carries that color through every page.';
+      'En Ajustes, en Apariencia, deja que la app tome el color del libro que escuchas. El fondo Tonal lleva ese color a todas las páginas.';
 
   @override
-  String get tipsSectionListening => 'Listening';
+  String get tipsSectionListening => 'Escuchar';
 
   @override
-  String get tipsSectionReading => 'Reading';
+  String get tipsSectionReading => 'Leer';
 
   @override
-  String get tipsSectionFinding => 'Finding books';
+  String get tipsSectionFinding => 'Encontrar libros';
 
   @override
-  String get tipsSectionSaving => 'Bookmarks and sharing';
+  String get tipsSectionSaving => 'Marcadores y compartir';
 
   @override
-  String get tipsSectionYours => 'Make it yours';
+  String get tipsSectionYours => 'Hazlo tuyo';
 
   @override
-  String get bookCardUnknownTitle => 'Unknown Title';
+  String get bookCardUnknownTitle => 'Título desconocido';
 
   @override
   String get bookCardExplicitBadge => 'E';
 
   @override
-  String get bookCardDone => 'Done';
+  String get bookCardDone => 'Hecho';
 
   @override
-  String get bookCardSaved => 'Saved';
+  String get bookCardSaved => 'Guardado';
 
   @override
-  String get episodeRowEpisode => 'Episode';
+  String get episodeRowEpisode => 'Episodio';
 
   @override
-  String get episodeRowToday => 'Today';
+  String get episodeRowToday => 'Hoy';
 
   @override
-  String get episodeRowYesterday => 'Yesterday';
+  String get episodeRowYesterday => 'Ayer';
 
   @override
   String episodeRowDaysAgo(int count) {
-    return '${count}d ago';
+    return 'hace $count d';
   }
 
   @override
   String episodeRowWeeksAgo(int count) {
-    return '${count}w ago';
+    return 'hace $count sem';
   }
 
   @override
   String episodeRowDurationHm(int hours, int minutes) {
-    return '${hours}h ${minutes}m';
+    return '$hours h $minutes min';
   }
 
   @override
   String episodeRowDurationM(int minutes) {
-    return '${minutes}m';
+    return '$minutes min';
   }
 
   @override
   String episodeRowSeasonShort(String number) {
-    return 'S$number';
+    return 'T$number';
   }
 
   @override
@@ -9332,10 +9430,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get librarySearchResultsExplicitBadge => 'E';
 
   @override
-  String get librarySearchResultsDone => 'Done';
+  String get librarySearchResultsDone => 'Hecho';
 
   @override
-  String get librarySearchResultsSaved => 'Saved';
+  String get librarySearchResultsSaved => 'Guardado';
 
   @override
   String librarySearchResultsSequence(String number) {
@@ -9343,18 +9441,18 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get librarySearchResultsUnknownSeries => 'Unknown Series';
+  String get librarySearchResultsUnknownSeries => 'Serie desconocida';
 
   @override
-  String get librarySearchResultsUnknownEpisode => 'Unknown Episode';
+  String get librarySearchResultsUnknownEpisode => 'Episodio desconocido';
 
   @override
   String librarySearchResultsBookCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books',
-      one: '1 book',
+      other: '$count libros',
+      one: '1 libro',
     );
     return '$_temp0';
   }
@@ -9363,10 +9461,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get libraryGridTilesExplicitBadge => 'E';
 
   @override
-  String get libraryGridTilesDone => 'Done';
+  String get libraryGridTilesDone => 'Hecho';
 
   @override
-  String get libraryGridTilesSaved => 'Saved';
+  String get libraryGridTilesSaved => 'Guardado';
 
   @override
   String libraryGridTilesSequence(String number) {
@@ -9374,137 +9472,142 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get libraryGridTilesUnknownSeries => 'Unknown Series';
+  String get libraryGridTilesUnknownSeries => 'Serie desconocida';
 
   @override
-  String get seriesCardUnknownSeries => 'Unknown Series';
+  String get seriesCardUnknownSeries => 'Serie desconocida';
 
   @override
   String seriesCardBookCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books',
-      one: '1 book',
+      other: '$count libros',
+      one: '1 libro',
     );
     return '$_temp0';
   }
 
   @override
-  String get cardProgressFineScrubbing => 'Fine Scrubbing';
+  String get cardProgressFineScrubbing => 'Ajuste fino';
 
   @override
-  String get cardProgressQuarterSpeed => 'Quarter Speed';
+  String get cardProgressQuarterSpeed => 'Un cuarto de velocidad';
 
   @override
-  String get cardProgressHalfSpeed => 'Half Speed';
+  String get cardProgressHalfSpeed => 'Media velocidad';
 
   @override
   String cardProgressChapterPrefix(String number) {
-    return 'Chapter $number';
+    return 'Capítulo $number';
   }
 
   @override
-  String get cardEdgeProgressFineScrubbing => 'Fine Scrubbing';
+  String get cardEdgeProgressFineScrubbing => 'Ajuste fino';
 
   @override
-  String get cardEdgeProgressQuarterSpeed => 'Quarter Speed';
+  String get cardEdgeProgressQuarterSpeed => 'Un cuarto de velocidad';
 
   @override
-  String get cardEdgeProgressHalfSpeed => 'Half Speed';
+  String get cardEdgeProgressHalfSpeed => 'Media velocidad';
 
   @override
-  String get authSessionExpired => 'Session expired. Please log in again.';
+  String get authSessionExpired =>
+      'La sesión ha caducado. Vuelve a iniciar sesión.';
 
   @override
   String authCannotReachServer(String url) {
-    return 'Cannot reach server at $url';
+    return 'No se puede acceder al servidor en $url';
   }
 
   @override
-  String get authInvalidUsernameOrPassword => 'Invalid username or password';
+  String get authInvalidUsernameOrPassword =>
+      'Usuario o contraseña incorrectos';
 
   @override
   String get authTooManyTries =>
-      'Too many sign-in tries. Wait a few minutes and try again.';
+      'Demasiados intentos. Espera unos minutos y vuelve a probar.';
 
   @override
-  String get authInvalidApiKey => 'Invalid API key';
+  String get authInvalidApiKey => 'Clave API no válida';
 
   @override
   String get authLoginFailedDetail =>
-      'Login failed - check your server address and credentials';
+      'Error al iniciar sesión: comprueba la dirección del servidor y las credenciales';
 
   @override
-  String get authUnexpectedServerResponse => 'Unexpected server response';
+  String get authUnexpectedServerResponse =>
+      'Respuesta inesperada del servidor';
 
   @override
-  String get authSsoUnexpectedResponse => 'SSO returned an unexpected response';
+  String get authSsoUnexpectedResponse =>
+      'El SSO ha devuelto una respuesta inesperada';
 
   @override
-  String get authSwitchedToLocalServer => 'Switched to local server';
+  String get authSwitchedToLocalServer => 'Cambiado al servidor local';
 
   @override
-  String get authSwitchedToRemoteServer => 'Switched to remote server';
+  String get authSwitchedToRemoteServer => 'Cambiado al servidor remoto';
 
   @override
-  String get lpDeletedFinishedDownload => 'Deleted finished download';
+  String get lpDeletedFinishedDownload => 'Descarga terminada borrada';
 
   @override
   String lpSubscribedPodcastDownloading(String showTitle, int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count new episodes downloading',
-      one: '1 new episode downloading',
+      other: 'descargando $count episodios nuevos',
+      one: 'descargando 1 episodio nuevo',
     );
     return '$showTitle: $_temp0';
   }
 
   @override
   String lpSubscribedEpisodeAddedStart(String showTitle) {
-    return '$showTitle added to the top of your queue';
+    return '$showTitle añadido al principio de la cola';
   }
 
   @override
   String lpSubscribedEpisodeAddedSecond(String showTitle) {
-    return '$showTitle added 2nd in your queue';
+    return '$showTitle añadido 2.º en la cola';
   }
 
   @override
   String lpSubscribedEpisodeAddedEnd(String showTitle) {
-    return '$showTitle added to the end of your queue';
+    return '$showTitle añadido al final de la cola';
   }
 
   @override
   String lpSubscribedEpisodeDownloaded(String showTitle) {
-    return 'New $showTitle episode downloaded';
+    return 'Nuevo episodio de $showTitle descargado';
   }
 
   @override
-  String get statsWeekStartsOn => 'Week starts on';
+  String get statsWeekStartsOn => 'La semana empieza el';
 
   @override
-  String get episodeListNewEpisodePosition => 'New episode position';
+  String get episodeListNewEpisodePosition => 'Posición de episodios nuevos';
 
   @override
-  String get episodeListPositionTop => 'Top of queue';
+  String get episodeListPositionTop => 'Principio de la cola';
 
   @override
-  String get episodeListPositionSecond => 'Second in queue';
+  String get episodeListPositionSecond => 'Segundo en la cola';
 
   @override
-  String get episodeListPositionEnd => 'End of queue';
+  String get episodeListPositionEnd => 'Final de la cola';
 
   @override
-  String get episodeListPositionNone => 'Don\'t add to queue';
+  String get episodeListPositionNone => 'No añadir a la cola';
 
   @override
-  String get episodeListPositionNoneDesc => 'Still notified and downloaded';
+  String get episodeListPositionNoneDesc =>
+      'Se notifica y se descarga igualmente';
 
   @override
   String sleepRewindUndoNote(int minutes) {
-    return 'Hit play within $minutes minutes and the rewind is undone';
+    return 'Pulsa reproducir antes de $minutes minutos y se deshará el retroceso';
   }
 
   @override
@@ -9512,8 +9615,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Queue: downloading $count items',
-      one: 'Queue: downloading 1 item',
+      other: 'Cola: descargando $count elementos',
+      one: 'Cola: descargando 1 elemento',
     );
     return '$_temp0';
   }
@@ -9523,8 +9626,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Downloading $count books',
-      one: 'Downloading 1 book',
+      other: 'Descargando $count libros',
+      one: 'Descargando 1 libro',
     );
     return '$_temp0';
   }
@@ -9534,71 +9637,71 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Downloading $count episodes',
-      one: 'Downloading 1 episode',
+      other: 'Descargando $count episodios',
+      one: 'Descargando 1 episodio',
     );
     return '$_temp0';
   }
 
   @override
-  String get downloadNotifProgressChannelName => 'Download Progress';
+  String get downloadNotifProgressChannelName => 'Progreso de descargas';
 
   @override
   String get downloadNotifProgressChannelDesc =>
-      'Shows progress during audiobook downloads';
+      'Muestra el progreso al descargar audiolibros';
 
   @override
-  String get downloadNotifAlertChannelName => 'Download Alerts';
+  String get downloadNotifAlertChannelName => 'Avisos de descargas';
 
   @override
   String get downloadNotifAlertChannelDesc =>
-      'Notifications when downloads finish or fail';
+      'Notificaciones cuando las descargas terminan o fallan';
 
   @override
-  String get downloadNotifDownloadingTitle => 'Downloading…';
+  String get downloadNotifDownloadingTitle => 'Descargando…';
 
   @override
   String downloadNotifActiveCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count downloads active',
-      one: '1 download active',
+      other: '$count descargas activas',
+      one: '1 descarga activa',
     );
     return '$_temp0';
   }
 
   @override
   String downloadNotifSlotTitle(String title) {
-    return 'Downloading: $title';
+    return 'Descargando: $title';
   }
 
   @override
-  String get downloadNotifStartingLabel => 'Starting…';
+  String get downloadNotifStartingLabel => 'Iniciando…';
 
   @override
-  String get downloadNotifCompleteTitle => 'Download Complete';
+  String get downloadNotifCompleteTitle => 'Descarga completada';
 
   @override
   String downloadNotifCompleteBody(String title) {
-    return '$title is ready to listen offline';
+    return '$title está listo para escuchar sin conexión';
   }
 
   @override
-  String get downloadNotifFailedTitle => 'Download Failed';
+  String get downloadNotifFailedTitle => 'Error en la descarga';
 
   @override
-  String get upcomingNotifChannelName => 'Upcoming Release Scan';
+  String get upcomingNotifChannelName => 'Búsqueda de próximos lanzamientos';
 
   @override
   String get upcomingNotifChannelDesc =>
-      'Shows progress while scanning for upcoming releases';
+      'Muestra el progreso al buscar próximos lanzamientos';
 
   @override
-  String get upcomingNotifScanTitle => 'Scanning for upcoming releases';
+  String get upcomingNotifScanTitle => 'Buscando próximos lanzamientos';
 
   @override
-  String get upcomingNotifStartingScan => 'Starting scan…';
+  String get upcomingNotifStartingScan => 'Iniciando búsqueda…';
 
   @override
   String upcomingNotifCheckingSeries(
@@ -9606,11 +9709,11 @@ class AppLocalizationsEs extends AppLocalizations {
     int current,
     int total,
   ) {
-    return 'Checking $seriesName… ($current/$total)';
+    return 'Comprobando $seriesName… ($current/$total)';
   }
 
   @override
-  String get upcomingNotifFoundTitle => 'Upcoming releases found!';
+  String get upcomingNotifFoundTitle => '¡Hay próximos lanzamientos!';
 
   @override
   String upcomingNotifFoundBody(int books, int series) {
@@ -9618,39 +9721,39 @@ class AppLocalizationsEs extends AppLocalizations {
       series,
       locale: localeName,
       other: '$series series',
-      one: '1 series',
+      one: '1 serie',
     );
-    return '$books upcoming across $_temp0';
+    return 'Próximos: $books en $_temp0';
   }
 
   @override
-  String get androidAutoTabContinue => 'Continue';
+  String get androidAutoTabContinue => 'Continuar';
 
   @override
-  String get androidAutoTabLibrary => 'Library';
+  String get androidAutoTabLibrary => 'Biblioteca';
 
   @override
-  String get androidAutoTabDownloads => 'Downloads';
+  String get androidAutoTabDownloads => 'Descargas';
 
   @override
-  String get settingsSearchHint => 'Search settings...';
+  String get settingsSearchHint => 'Buscar en ajustes...';
 
   @override
-  String get settingsSearchNoResults => 'No matching settings';
+  String get settingsSearchNoResults => 'No hay ajustes que coincidan';
 
   @override
-  String get carConnectAutoplay => 'Start playback when Android Auto connects';
+  String get carConnectAutoplay => 'Reproducir al conectar Android Auto';
 
   @override
-  String get carConnectAutoplayIos => 'Start playback when CarPlay connects';
+  String get carConnectAutoplayIos => 'Reproducir al conectar CarPlay';
 
   @override
   String get carConnectAutoplayOnSubtitle =>
-      'The last book you were listening to starts by itself when the car connects';
+      'El último libro que escuchabas empieza solo al conectar el coche';
 
   @override
   String get carConnectAutoplayOffSubtitle =>
-      'Playback waits for you to press play';
+      'La reproducción espera a que pulses reproducir';
 
   @override
   String get sectionCar => 'Android Auto';
@@ -9662,287 +9765,290 @@ class AppLocalizationsEs extends AppLocalizations {
   String get sectionSiri => 'Siri';
 
   @override
-  String get siriUseWithSiri => 'Use with Siri';
+  String get siriUseWithSiri => 'Usar con Siri';
 
   @override
   String get siriStatusOn =>
-      'On. Siri can find and play your books and podcasts by name.';
+      'Activado. Siri puede buscar y reproducir tus libros y podcasts por su nombre.';
 
   @override
   String get siriStatusAsk =>
-      'Let Siri find and play your books and podcasts by name.';
+      'Permite que Siri busque y reproduzca tus libros y podcasts por su nombre.';
 
   @override
   String get siriStatusOff =>
-      'Siri is turned off for Absorb. Turn it on in iOS Settings.';
+      'Siri está desactivado para Karbook. Actívalo en los Ajustes de iOS.';
 
   @override
-  String get siriAllow => 'Allow';
+  String get siriAllow => 'Permitir';
 
   @override
-  String get siriOpenSettings => 'Open Settings';
+  String get siriOpenSettings => 'Abrir Ajustes';
 
   @override
-  String get siriThingsToSay => 'Things to say';
+  String get siriThingsToSay => 'Qué puedes decir';
 
   @override
   String get siriExamples =>
-      '\"Play [book title] on Absorb\"\n\"Play [series name] on Absorb\"\n\"Play something by [author] on Absorb\"\n\"Play the latest episode of [podcast] on Absorb\"\n\"Resume Absorb\"\n\"Skip back in Absorb\"\n\"Next chapter in Absorb\"\n\"Set a sleep timer in Absorb\"\n\"Add a bookmark in Absorb\"\n\"What am I listening to in Absorb\"';
+      '\"Reproduce [título del libro] en Karbook\"\n\"Reproduce [nombre de la serie] en Karbook\"\n\"Reproduce algo de [autor] en Karbook\"\n\"Reproduce el último episodio de [podcast] en Karbook\"\n\"Reanuda Karbook\"\n\"Retrocede en Karbook\"\n\"Siguiente capítulo en Karbook\"\n\"Pon un temporizador de apagado en Karbook\"\n\"Añade un marcador en Karbook\"\n\"Qué estoy escuchando en Karbook\"';
 
   @override
   String get siriShortcutsNote =>
-      'Resume, pause, skips, chapters, the sleep timer, bookmarks and what\'s playing work even without this permission. They are also in the Shortcuts app for automations and the Action button.';
+      'Reanudar, pausar, saltos, capítulos, temporizador, marcadores y lo que suena funcionan incluso sin este permiso. También están en la app Atajos para automatizaciones y el botón de acción.';
 
   @override
-  String get carBookOrder => 'Book order in the car';
+  String get carBookOrder => 'Orden de libros en el coche';
 
   @override
-  String get carBookOrderReverse => 'Reverse book order';
+  String get carBookOrderReverse => 'Orden inverso de libros';
 
   @override
-  String get carBookOrderReverseSubtitle => 'Z to A, or oldest added first';
+  String get carBookOrderReverseSubtitle =>
+      'De la Z a la A, o primero los añadidos hace más tiempo';
 
   @override
-  String get carPodcastOrder => 'Podcast order in the car';
+  String get carPodcastOrder => 'Orden de podcasts en el coche';
 
   @override
-  String get carEpisodesOldestFirst => 'Oldest episodes first';
+  String get carEpisodesOldestFirst => 'Episodios antiguos primero';
 
   @override
   String get carEpisodesOldestFirstSubtitle =>
-      'For shows you listen to from the start';
+      'Para programas que escuchas desde el principio';
 
   @override
-  String get carGroupContinue => 'Group Continue by library';
+  String get carGroupContinue => 'Agrupar Continuar por biblioteca';
 
   @override
   String get carGroupContinueSubtitle =>
-      'A folder for each library, then your 10 most recent';
+      'Una carpeta por biblioteca y después tus 10 más recientes';
 
   @override
-  String get androidAutoCatBooks => 'Books';
+  String get androidAutoCatBooks => 'Libros';
 
   @override
   String get androidAutoCatSeries => 'Series';
 
   @override
-  String get androidAutoCatAuthors => 'Authors';
+  String get androidAutoCatAuthors => 'Autores';
 
   @override
-  String get androidAutoCatCollections => 'Collections';
+  String get androidAutoCatCollections => 'Colecciones';
 
   @override
-  String get androidAutoCatPlaylists => 'Playlists';
+  String get androidAutoCatPlaylists => 'Listas';
 
   @override
-  String get showTipsAgain => 'Show tips again';
+  String get showTipsAgain => 'Volver a mostrar consejos';
 
   @override
   String get showTipsAgainSubtitle =>
-      'Bring back feature tips you\'ve dismissed';
+      'Recupera los consejos que has descartado';
 
   @override
-  String get tipsRestored => 'Tips restored';
+  String get tipsRestored => 'Consejos restaurados';
 
   @override
-  String get resetSpeedPresets => 'Reset speed presets';
+  String get resetSpeedPresets => 'Restablecer velocidades';
 
   @override
   String get resetSpeedPresetsSubtitle =>
-      'Restore the default playback speed chips';
+      'Recupera los botones de velocidad predeterminados';
 
   @override
-  String get speedPresetsReset => 'Speed presets reset';
+  String get speedPresetsReset => 'Velocidades restablecidas';
 
   @override
-  String get editAuthor => 'Edit author';
+  String get editAuthor => 'Editar autor';
 
   @override
-  String get authorName => 'Name';
+  String get authorName => 'Nombre';
 
   @override
-  String get authorImage => 'Author image';
+  String get authorImage => 'Imagen del autor';
 
   @override
-  String get authorRemoveImage => 'Remove image';
+  String get authorRemoveImage => 'Quitar imagen';
 
   @override
-  String get authorRemoveImageTitle => 'Remove author image?';
+  String get authorRemoveImageTitle => '¿Quitar la imagen del autor?';
 
   @override
-  String get authorRemoveImageConfirm =>
-      'This deletes the image on the server.';
+  String get authorRemoveImageConfirm => 'Se borrará la imagen en el servidor.';
 
   @override
-  String get authorImageRemoved => 'Image removed';
+  String get authorImageRemoved => 'Imagen eliminada';
 
   @override
-  String get authorImageFailed => 'Couldn\'t update author image';
+  String get authorImageFailed => 'No se pudo actualizar la imagen del autor';
 
   @override
-  String get authorUpdated => 'Author updated';
+  String get authorUpdated => 'Autor actualizado';
 
   @override
-  String get authorUpdateFailed => 'Couldn\'t update author';
+  String get authorUpdateFailed => 'No se pudo actualizar el autor';
 
   @override
-  String get authorMatched => 'Author updated from match';
+  String get authorMatched => 'Autor actualizado con la coincidencia';
 
   @override
-  String get authorNoMatchFound => 'No match found';
+  String get authorNoMatchFound => 'Sin coincidencias';
 
   @override
   String authorMergedInto(String name) {
-    return 'Merged into $name';
+    return 'Fusionado con $name';
   }
 
   @override
   String get authorQuickMatchHint =>
-      'Pull name, ASIN, description and image from Audible for the chosen region.';
+      'Obtiene nombre, ASIN, descripción e imagen de Audible para la región elegida.';
 
   @override
-  String get region => 'Region';
+  String get region => 'Región';
 
   @override
-  String get editTabDetails => 'Details';
+  String get editTabDetails => 'Detalles';
 
   @override
-  String get editTabCover => 'Cover';
+  String get editTabCover => 'Portada';
 
   @override
-  String get editTabMatch => 'Match';
+  String get editTabMatch => 'Identificar';
 
   @override
-  String get editTabEmbed => 'Embed';
+  String get editTabEmbed => 'Incrustar';
 
   @override
-  String get chapterEditorTitle => 'Edit Chapters';
+  String get chapterEditorTitle => 'Editar capítulos';
 
   @override
-  String get chapterNotConnected => 'Not connected to a server';
+  String get chapterNotConnected => 'Sin conexión a un servidor';
 
   @override
-  String get chapterErrorFirstNotZero => 'First chapter must start at 0:00';
+  String get chapterErrorFirstNotZero =>
+      'El primer capítulo debe empezar en 0:00';
 
   @override
   String get chapterErrorStartAfterPrevious =>
-      'Start must come after the previous chapter';
+      'El inicio debe ser posterior al capítulo anterior';
 
   @override
-  String get chapterErrorStartBeforeEnd => 'Start must be before the book ends';
+  String get chapterErrorStartBeforeEnd =>
+      'El inicio debe ser anterior al final del libro';
 
   @override
-  String get chapterErrorTitleRequired => 'Title required';
+  String get chapterErrorTitleRequired => 'Falta el título';
 
   @override
-  String get chapterEditStartTitle => 'Edit start time';
+  String get chapterEditStartTitle => 'Editar hora de inicio';
 
   @override
-  String get chapterTimeHintSeconds => 'Seconds';
+  String get chapterTimeHintSeconds => 'Segundos';
 
   @override
-  String get chapterTimeHintFull => 'HH:MM:SS or seconds';
+  String get chapterTimeHintFull => 'HH:MM:SS o segundos';
 
   @override
-  String get chapterInvalidTime => 'Invalid time';
+  String get chapterInvalidTime => 'Tiempo no válido';
 
   @override
-  String get chapterLocked => 'Chapter is locked';
+  String get chapterLocked => 'El capítulo está bloqueado';
 
   @override
-  String get chapterAllLocked => 'All chapters are locked';
+  String get chapterAllLocked => 'Todos los capítulos están bloqueados';
 
   @override
   String chapterTrackTitle(int number) {
-    return 'Track $number';
+    return 'Pista $number';
   }
 
   @override
-  String get chapterNoAudioForPosition => 'No audio for this position';
+  String get chapterNoAudioForPosition => 'No hay audio en esta posición';
 
   @override
-  String get chapterCouldNotPlayPreview => 'Could not play preview';
+  String get chapterCouldNotPlayPreview =>
+      'No se pudo reproducir la vista previa';
 
   @override
   String chapterStartSetTo(String time) {
-    return 'Start set to $time';
+    return 'Inicio fijado en $time';
   }
 
   @override
-  String get chapterAddNumberedTitle => 'Add numbered chapters';
+  String get chapterAddNumberedTitle => 'Añadir capítulos numerados';
 
   @override
   String chapterNextPreview(String first, String second) {
-    return 'Next: \"$first\", \"$second\", ...';
+    return 'Siguientes: \"$first\", \"$second\", ...';
   }
 
   @override
-  String get chapterHowMany => 'How many chapters';
+  String get chapterHowMany => 'Cuántos capítulos';
 
   @override
-  String get add => 'Add';
+  String get add => 'Añadir';
 
   @override
-  String get chapterCountRange => 'Enter a count between 1 and 150';
+  String get chapterCountRange => 'Introduce un número entre 1 y 150';
 
   @override
-  String get chapterTitlesUpdated => 'Chapter titles updated';
+  String get chapterTitlesUpdated => 'Títulos de capítulos actualizados';
 
   @override
-  String get chaptersApplied => 'Chapters applied';
+  String get chaptersApplied => 'Capítulos aplicados';
 
   @override
-  String get chapterDiscardTitle => 'Discard changes?';
+  String get chapterDiscardTitle => '¿Descartar cambios?';
 
   @override
-  String get chapterDiscardMessage => 'Revert to the saved chapters.';
+  String get chapterDiscardMessage => 'Volver a los capítulos guardados.';
 
   @override
-  String get chapterRemoveAllTitle => 'Remove all chapters?';
+  String get chapterRemoveAllTitle => '¿Quitar todos los capítulos?';
 
   @override
   String get chapterRemoveAllMessage =>
-      'This removes every chapter from this book.';
+      'Se quitarán todos los capítulos de este libro.';
 
   @override
-  String get chapterAllRemoved => 'All chapters removed';
+  String get chapterAllRemoved => 'Capítulos eliminados';
 
   @override
-  String get chapterFixHighlighted => 'Fix the highlighted chapters first';
+  String get chapterFixHighlighted => 'Corrige primero los capítulos marcados';
 
   @override
-  String get chaptersUpdated => 'Chapters updated';
+  String get chaptersUpdated => 'Capítulos actualizados';
 
   @override
   String get chapterReadAlongOnly =>
-      'This book\'s chapters come from its read along ebook and can\'t be edited';
+      'Los capítulos vienen de su ebook para leer a la vez y no se pueden editar';
 
   @override
-  String get ok => 'OK';
+  String get ok => 'Aceptar';
 
   @override
-  String get chapterSaveButton => 'Save chapters';
+  String get chapterSaveButton => 'Guardar capítulos';
 
   @override
-  String get chapterAddHint => 'Add chapter (e.g. \"Chapter 01\")';
+  String get chapterAddHint => 'Añadir capítulo (p. ej. \"Capítulo 01\")';
 
   @override
-  String get chapterAddTooltip => 'Add chapter(s)';
+  String get chapterAddTooltip => 'Añadir capítulo(s)';
 
   @override
-  String get chapterRemoveAll => 'Remove All';
+  String get chapterRemoveAll => 'Quitar todo';
 
   @override
-  String get chapterShiftTimes => 'Shift Times';
+  String get chapterShiftTimes => 'Desplazar tiempos';
 
   @override
-  String get chapterFromTracks => 'From Tracks';
+  String get chapterFromTracks => 'Desde pistas';
 
   @override
-  String get chapterLookup => 'Lookup';
+  String get chapterLookup => 'Buscar';
 
   @override
-  String get chapterShowSeconds => 'Show seconds';
+  String get chapterShowSeconds => 'Mostrar segundos';
 
   @override
   String chapterWindowMinutes(int minutes) {
@@ -9950,194 +10056,194 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get chapterLoopCut => 'Loop the cut';
+  String get chapterLoopCut => 'Repetir el corte';
 
   @override
-  String get chapterFindStart => 'Find the start';
+  String get chapterFindStart => 'Buscar el inicio';
 
   @override
-  String get chapterFindStartListening => 'Listening around the marker';
+  String get chapterFindStartListening => 'Escuchando alrededor de la marca';
 
   @override
-  String get chapterFindStartNone => 'Nothing here sounds like a chapter start';
+  String get chapterFindStartNone => 'Nada suena a inicio de capítulo';
 
   @override
-  String get chapterFindStartWider => 'Search wider';
+  String get chapterFindStartWider => 'Ampliar búsqueda';
 
   @override
   String get chapterFindStartCeiling =>
-      'Searched half an hour around the marker. The start is further off than that, or there\'s no chapter announcement to hear.';
+      'Se ha buscado media hora alrededor de la marca. El inicio está más lejos o no hay anuncio de capítulo que oír.';
 
   @override
-  String get chapterFindStartStrong => 'Sounds like this chapter';
+  String get chapterFindStartStrong => 'Suena a este capítulo';
 
   @override
-  String get chapterFindStartMaybe => 'Chapter-like words';
+  String get chapterFindStartMaybe => 'Palabras de capítulo';
 
   @override
   String chapterFindStartGap(String seconds) {
-    return '${seconds}s gap';
+    return 'Silencio de $seconds s';
   }
 
   @override
   String chapterFindStartRange(String from, String to) {
-    return 'Searched $from to $to';
+    return 'Buscado de $from a $to';
   }
 
   @override
   String get chapterFindStartNeedsModel =>
-      'Turn on transcription in Settings and download a model first';
+      'Activa antes la transcripción en Ajustes y descarga un modelo';
 
   @override
-  String get chapterFindStartUseThis => 'Use this';
+  String get chapterFindStartUseThis => 'Usar este';
 
   @override
   String chapterFindStartTitle(String title) {
-    return 'Title: $title';
+    return 'Título: $title';
   }
 
   @override
-  String get chapterShiftBySeconds => 'Shift by (seconds)';
+  String get chapterShiftBySeconds => 'Desplazar (segundos)';
 
   @override
   String get chapterShiftHint =>
-      'Shifts every unlocked chapter. Use a negative value to move them earlier.';
+      'Desplaza todos los capítulos no bloqueados. Usa un valor negativo para adelantarlos.';
 
   @override
-  String get chapterTitleHint => 'Chapter title';
+  String get chapterTitleHint => 'Título del capítulo';
 
   @override
-  String get chapterStopPreview => 'Stop preview';
+  String get chapterStopPreview => 'Parar vista previa';
 
   @override
-  String get chapterPreviewFromHere => 'Preview from here';
+  String get chapterPreviewFromHere => 'Escuchar desde aquí';
 
   @override
-  String get chapterScrubHint => 'Drag or nudge to move the start';
+  String get chapterScrubHint => 'Arrastra o ajusta para mover el inicio';
 
   @override
   String chapterStartAt(String time) {
-    return 'Start at $time';
+    return 'Empieza en $time';
   }
 
   @override
-  String get chapterUnlock => 'Unlock';
+  String get chapterUnlock => 'Desbloquear';
 
   @override
-  String get chapterLock => 'Lock';
+  String get chapterLock => 'Bloquear';
 
   @override
-  String get chapterInsertBelow => 'Insert below';
+  String get chapterInsertBelow => 'Insertar debajo';
 
   @override
-  String get chapterFindTitle => 'Find chapters';
+  String get chapterFindTitle => 'Buscar capítulos';
 
   @override
   String get chapterFindSubtitle =>
-      'Looks up chapters from Audible/Audnexus by ASIN.';
+      'Busca capítulos en Audible/Audnexus por ASIN.';
 
   @override
-  String get chapterEnterAsin => 'Enter an ASIN';
+  String get chapterEnterAsin => 'Introduce un ASIN';
 
   @override
-  String get chapterLookupFailed => 'Lookup failed - check the ASIN';
+  String get chapterLookupFailed => 'Error en la búsqueda: revisa el ASIN';
 
   @override
-  String get chapterNoChaptersFound => 'No chapters found for that ASIN';
+  String get chapterNoChaptersFound => 'No hay capítulos para ese ASIN';
 
   @override
-  String get chapterRemoveBranding => 'Remove Audible branding (intro/outro)';
+  String get chapterRemoveBranding => 'Quitar marca de Audible (intro/final)';
 
   @override
   String chapterFoundCount(int count) {
-    return '$count chapters found';
+    return '$count capítulos encontrados';
   }
 
   @override
   String chapterAudibleVsBook(String audible, String book) {
-    return 'Audible $audible  -  Book $book';
+    return 'Audible $audible  -  Libro $book';
   }
 
   @override
   String get chapterAudibleLonger =>
-      'The Audible version is longer than your file - later chapters may not line up.';
+      'La versión de Audible es más larga que tu archivo: los últimos capítulos pueden no cuadrar.';
 
   @override
   String get chapterAudibleShorter =>
-      'The Audible version is shorter than your file - chapters may not line up.';
+      'La versión de Audible es más corta que tu archivo: los capítulos pueden no cuadrar.';
 
   @override
-  String get chapterTitlesOnly => 'Titles only';
+  String get chapterTitlesOnly => 'Solo títulos';
 
   @override
-  String get chapterApplyChapters => 'Apply chapters';
+  String get chapterApplyChapters => 'Aplicar capítulos';
 
   @override
-  String get coverSearchTitle => 'Search for a cover';
+  String get coverSearchTitle => 'Buscar portada';
 
   @override
   String get coverSearchRefineHint =>
-      'Refine the title/author to clean up results - this does not change the book.';
+      'Ajusta título/autor para afinar los resultados; el libro no cambia.';
 
   @override
-  String get coverNoneFound => 'No covers found';
+  String get coverNoneFound => 'No hay portadas';
 
   @override
-  String get coverEnterTitleFirst => 'Enter a title first';
+  String get coverEnterTitleFirst => 'Introduce antes un título';
 
   @override
-  String get coverUpdated => 'Cover updated';
+  String get coverUpdated => 'Portada actualizada';
 
   @override
-  String get coverCouldNotUpdate => 'Could not update cover';
+  String get coverCouldNotUpdate => 'No se pudo actualizar la portada';
 
   @override
-  String get coverApply => 'Apply cover';
+  String get coverApply => 'Aplicar portada';
 
   @override
-  String get coverUnknownResolution => 'Unknown resolution';
+  String get coverUnknownResolution => 'Resolución desconocida';
 
   @override
   String get embedIntro =>
-      'Embed metadata into audio files including cover image and chapters.';
+      'Incrusta los metadatos en los archivos de audio, incluidas portada y capítulos.';
 
   @override
-  String get embedBackupOption => 'Back up audio files first';
+  String get embedBackupOption => 'Hacer antes copia de los audios';
 
   @override
   String get embedNoteInFolder =>
-      'Metadata will be embedded in the audio tracks inside your audiobook folder.';
+      'Los metadatos se incrustarán en las pistas de la carpeta del audiolibro.';
 
   @override
   String get embedNoteMultiTrack =>
-      'Chapters are not embedded in multi-track audiobooks.';
+      'En audiolibros de varias pistas no se incrustan capítulos.';
 
   @override
   String get embedNoteNavigateAway =>
-      'Once the task is started you can navigate away from this page.';
+      'Una vez iniciada la tarea, puedes salir de esta página.';
 
   @override
-  String get embedStartButton => 'Start Metadata Embed';
+  String get embedStartButton => 'Incrustar metadatos';
 
   @override
   String embedProgress(String percent) {
-    return 'Embedding $percent%';
+    return 'Incrustando $percent%';
   }
 
   @override
-  String get embedProgressIndeterminate => 'Embedding...';
+  String get embedProgressIndeterminate => 'Incrustando...';
 
   @override
   String taskProgressKeepsRunning(String percent) {
-    return '$percent% - keeps running if you leave this page';
+    return '$percent% - sigue aunque salgas de esta página';
   }
 
   @override
-  String get taskStarting => 'Starting...';
+  String get taskStarting => 'Iniciando...';
 
   @override
   String get embedBackupNoteIntro =>
-      'A backup of your original audio files will be stored on the server in ';
+      'Se guardará en el servidor una copia de los audios originales en ';
 
   @override
   String embedBackupNotePath(String itemId) {
@@ -10146,1220 +10252,1224 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get embedBackupNoteOutro =>
-      '. Make sure to periodically purge the items cache.';
+      '. Acuérdate de purgar periódicamente la caché de elementos.';
 
   @override
-  String get embedDialogTitle => 'Embed metadata';
+  String get embedDialogTitle => 'Incrustar metadatos';
 
   @override
   String embedConfirmMessage(int count, String backup) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '# audio files',
-      one: '# audio file',
+      other: '# archivos de audio',
+      one: '# archivo de audio',
     );
-    return 'Embed metadata into $_temp0? Your audio files will be rewritten$backup.';
+    return '¿Incrustar metadatos en $_temp0? Se reescribirán tus archivos$backup.';
   }
 
   @override
-  String get embedConfirmBackupClause => ' (originals backed up first)';
+  String get embedConfirmBackupClause => ' (antes se copian los originales)';
 
   @override
-  String get embedConfirmAction => 'Embed';
+  String get embedConfirmAction => 'Incrustar';
 
   @override
-  String get embedCouldNotStart => 'Could not start embed';
+  String get embedCouldNotStart => 'No se pudo iniciar la incrustación';
 
   @override
-  String get embedStarted => 'Embed started';
+  String get embedStarted => 'Incrustación iniciada';
 
   @override
-  String get embedComplete => 'Embed complete';
+  String get embedComplete => 'Incrustación completada';
 
   @override
-  String get embedFailed => 'Embed failed';
+  String get embedFailed => 'Error al incrustar';
 
   @override
-  String get encodeComplete => 'Encode complete';
+  String get encodeComplete => 'Codificación completada';
 
   @override
-  String get encodeFailedTask => 'Encode failed';
+  String get encodeFailedTask => 'Error al codificar';
 
   @override
   String encodeProgress(String percent) {
-    return 'Encoding $percent%';
+    return 'Codificando $percent%';
   }
 
   @override
-  String get encodeProgressIndeterminate => 'Encoding...';
+  String get encodeProgressIndeterminate => 'Codificando...';
 
   @override
-  String get adminApiKeys => 'API Keys';
+  String get adminApiKeys => 'Claves API';
 
   @override
-  String get adminApiKeysSubtitle => 'Programmatic access tokens';
+  String get adminApiKeysSubtitle => 'Tokens de acceso para programas';
 
   @override
-  String get adminApiKeysNewTitle => 'New API Key';
+  String get adminApiKeysNewTitle => 'Nueva clave API';
 
   @override
-  String get adminApiKeysName => 'Name';
+  String get adminApiKeysName => 'Nombre';
 
   @override
-  String get adminApiKeysNameHint => 'e.g. Home Assistant';
+  String get adminApiKeysNameHint => 'p. ej. Home Assistant';
 
   @override
-  String get adminApiKeysOwner => 'User';
+  String get adminApiKeysOwner => 'Usuario';
 
   @override
-  String get adminApiKeysExpiration => 'Expiration';
+  String get adminApiKeysExpiration => 'Caducidad';
 
   @override
-  String get adminApiKeysActive => 'Active';
+  String get adminApiKeysActive => 'Activa';
 
   @override
-  String get adminApiKeysActiveSub => 'Key works as soon as it\'s created';
+  String get adminApiKeysActiveSub => 'La clave funciona en cuanto se crea';
 
   @override
-  String get adminApiKeysInactive => 'Inactive';
+  String get adminApiKeysInactive => 'Inactiva';
 
   @override
-  String get adminApiKeysExpired => 'Expired';
+  String get adminApiKeysExpired => 'Caducada';
 
   @override
-  String get adminApiKeysCreate => 'Create Key';
+  String get adminApiKeysCreate => 'Crear clave';
 
   @override
-  String get adminApiKeysCreated => 'API key created';
+  String get adminApiKeysCreated => 'Clave API creada';
 
   @override
-  String get adminApiKeysTokenLabel => 'Your new API key';
+  String get adminApiKeysTokenLabel => 'Tu nueva clave API';
 
   @override
   String get adminApiKeysCopyWarning =>
-      'Copy this key now. For security it won\'t be shown again.';
+      'Copia la clave ahora. Por seguridad no se volverá a mostrar.';
 
   @override
-  String get adminApiKeysCopy => 'Copy';
+  String get adminApiKeysCopy => 'Copiar';
 
   @override
-  String get adminApiKeysCopied => 'Copied to clipboard';
+  String get adminApiKeysCopied => 'Copiado al portapapeles';
 
   @override
-  String get adminApiKeysDone => 'Done';
+  String get adminApiKeysDone => 'Hecho';
 
   @override
-  String get adminApiKeysDeleteTitle => 'Revoke API key?';
+  String get adminApiKeysDeleteTitle => '¿Revocar clave API?';
 
   @override
-  String get adminApiKeysDeleted => 'API key revoked';
+  String get adminApiKeysDeleted => 'Clave API revocada';
 
   @override
-  String get adminApiKeysRevoke => 'Revoke';
+  String get adminApiKeysRevoke => 'Revocar';
 
   @override
-  String get adminApiKeysSetActive => 'Set active';
+  String get adminApiKeysSetActive => 'Activar';
 
   @override
-  String get adminApiKeysSetInactive => 'Set inactive';
+  String get adminApiKeysSetInactive => 'Desactivar';
 
   @override
-  String get adminApiKeysFailedCreate => 'Couldn\'t create API key';
+  String get adminApiKeysFailedCreate => 'No se pudo crear la clave API';
 
   @override
-  String get adminApiKeysFailedDelete => 'Couldn\'t revoke API key';
+  String get adminApiKeysFailedDelete => 'No se pudo revocar la clave API';
 
   @override
-  String get adminApiKeysFailedUpdate => 'Couldn\'t update API key';
+  String get adminApiKeysFailedUpdate => 'No se pudo actualizar la clave API';
 
   @override
-  String get adminApiKeysEmpty => 'No API keys yet';
+  String get adminApiKeysEmpty => 'Aún no hay claves API';
 
   @override
   String get adminApiKeysEmptySub =>
-      'Create one to let apps and scripts reach your server';
+      'Crea una para que apps y scripts accedan a tu servidor';
 
   @override
-  String get adminApiKeysNeverUsed => 'Never used';
+  String get adminApiKeysNeverUsed => 'Sin usar';
 
   @override
-  String get adminApiKeysNeverExpires => 'No expiration';
+  String get adminApiKeysNeverExpires => 'No caduca';
 
   @override
-  String get adminApiKeysNameRequired => 'Enter a name';
+  String get adminApiKeysNameRequired => 'Introduce un nombre';
 
   @override
-  String get adminApiKeysUserRequired => 'Pick a user';
+  String get adminApiKeysUserRequired => 'Elige un usuario';
 
   @override
-  String get adminApiKeysExpNever => 'Never';
+  String get adminApiKeysExpNever => 'Nunca';
 
   @override
-  String get adminApiKeysExp7d => '7 days';
+  String get adminApiKeysExp7d => '7 días';
 
   @override
-  String get adminApiKeysExp30d => '30 days';
+  String get adminApiKeysExp30d => '30 días';
 
   @override
-  String get adminApiKeysExp90d => '90 days';
+  String get adminApiKeysExp90d => '90 días';
 
   @override
-  String get adminApiKeysExp1y => '1 year';
+  String get adminApiKeysExp1y => '1 año';
 
   @override
   String adminApiKeysLastUsed(String time) {
-    return 'Last used $time';
+    return 'Último uso: $time';
   }
 
   @override
   String adminApiKeysExpiresOn(String date) {
-    return 'Expires $date';
+    return 'Caduca el $date';
   }
 
   @override
   String adminApiKeysDeleteContent(String name) {
-    return 'Revoke \"$name\"? Apps using this key will lose access immediately.';
+    return '¿Revocar \"$name\"? Las apps que usen esta clave perderán el acceso al momento.';
   }
 
   @override
-  String get endOfEpisode => 'End of Episode';
+  String get endOfEpisode => 'Fin del episodio';
 
   @override
-  String get sleepTimerSheetEpisodeSleepStart => 'Sleep at end of episode';
+  String get sleepTimerSheetEpisodeSleepStart => 'Apagar al final del episodio';
 
   @override
-  String get bookmarkListen => 'Listen';
+  String get bookmarkListen => 'Escuchar';
 
   @override
-  String get bookmarkPause => 'Pause';
+  String get bookmarkPause => 'Pausar';
 
   @override
-  String get bookmarkPreviewFailed => 'Couldn\'t play this spot.';
+  String get bookmarkPreviewFailed => 'No se pudo reproducir este punto.';
 
   @override
-  String get clipExport => 'Export clip';
+  String get clipExport => 'Exportar clip';
 
   @override
-  String get clipJumpToStart => 'Jump to start';
+  String get clipJumpToStart => 'Ir al inicio';
 
   @override
-  String get clipJumpToEnd => 'Jump to end';
+  String get clipJumpToEnd => 'Ir al final';
 
   @override
-  String get clipSetStart => 'Set start';
+  String get clipSetStart => 'Fijar inicio';
 
   @override
-  String get clipSetEnd => 'Set end';
+  String get clipSetEnd => 'Fijar fin';
 
   @override
-  String get clipInLabel => 'In';
+  String get clipInLabel => 'Inicio';
 
   @override
-  String get clipOutLabel => 'Out';
+  String get clipOutLabel => 'Fin';
 
   @override
-  String get clipSave => 'Save clip';
+  String get clipSave => 'Guardar clip';
 
   @override
   String clipExportSaved(String filename) {
-    return 'Saved $filename';
+    return '$filename guardado';
   }
 
   @override
   String get clipExportClamped =>
-      'Clip saved, shortened to the end of this track';
+      'Clip guardado, recortado al final de esta pista';
 
   @override
-  String get clipExportFailed => 'Couldn\'t export the clip.';
+  String get clipExportFailed => 'No se pudo exportar el clip.';
 
   @override
   String get clipDownloadToExport =>
-      'Download this book first to export a clip on iPhone.';
+      'Descarga antes este libro para exportar un clip en el iPhone.';
 
   @override
-  String get fsPickerTitle => 'Select folder';
+  String get fsPickerTitle => 'Elegir carpeta';
 
   @override
-  String get fsServerRoot => 'Server root';
+  String get fsServerRoot => 'Raíz del servidor';
 
   @override
-  String get fsEmptyFolder => 'No subfolders here';
+  String get fsEmptyFolder => 'No hay subcarpetas';
 
   @override
-  String get fsUseThisFolder => 'Use this folder';
+  String get fsUseThisFolder => 'Usar esta carpeta';
 
   @override
-  String get adminLibrariesManage => 'Libraries';
+  String get adminLibrariesManage => 'Bibliotecas';
 
   @override
-  String get adminLibrariesManageSubtitle => 'Create, edit and reorder';
+  String get adminLibrariesManageSubtitle => 'Crear, editar y reordenar';
 
   @override
-  String get adminUploadTitle => 'Upload media';
+  String get adminUploadTitle => 'Subir contenido';
 
   @override
-  String get adminUploadSubtitle => 'Add books and podcasts from files';
+  String get adminUploadSubtitle => 'Añade libros y podcasts desde archivos';
 
   @override
   String get adminUploadNoLibraries =>
-      'Create a library before uploading media.';
+      'Crea una biblioteca antes de subir contenido.';
 
   @override
-  String get adminUploadDestination => 'Destination';
+  String get adminUploadDestination => 'Destino';
 
   @override
-  String get adminUploadFolder => 'Library folder';
+  String get adminUploadFolder => 'Carpeta de la biblioteca';
 
   @override
-  String get adminUploadDetails => 'Item details';
+  String get adminUploadDetails => 'Detalles del elemento';
 
   @override
-  String get adminUploadOptional => 'Optional';
+  String get adminUploadOptional => 'Opcional';
 
   @override
-  String get adminUploadAutoMetadata => 'Auto-fetch metadata';
+  String get adminUploadAutoMetadata => 'Obtener metadatos automáticamente';
 
   @override
   String get adminUploadAutoMetadataSubtitle =>
-      'Fill title, author and series from the best match';
+      'Rellena título, autor y serie con la mejor coincidencia';
 
   @override
-  String get adminUploadMetadataProvider => 'Metadata provider';
+  String get adminUploadMetadataProvider => 'Proveedor de metadatos';
 
   @override
-  String get adminUploadMetadataSearching => 'Searching for metadata...';
+  String get adminUploadMetadataSearching => 'Buscando metadatos...';
 
   @override
   String get adminUploadMetadataNoResults =>
-      'No metadata match found. You can still upload this item.';
+      'No hay metadatos coincidentes. Puedes subirlo igualmente.';
 
   @override
   String get adminUploadMetadataFailed =>
-      'Couldn\'t search for metadata. You can still upload this item.';
+      'No se pudieron buscar metadatos. Puedes subirlo igualmente.';
 
   @override
-  String get adminUploadDestinationPreview => 'Server destination';
+  String get adminUploadDestinationPreview => 'Destino en el servidor';
 
   @override
-  String get adminUploadFiles => 'Files';
+  String get adminUploadFiles => 'Archivos';
 
   @override
   String adminUploadSelectedFiles(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count files',
-      one: '1 file',
+      other: '$count archivos',
+      one: '1 archivo',
     );
     return '$_temp0';
   }
 
   @override
-  String get adminUploadChooseFiles => 'Choose files';
+  String get adminUploadChooseFiles => 'Elegir archivos';
 
   @override
-  String get adminUploadAddFiles => 'Add files';
+  String get adminUploadAddFiles => 'Añadir archivos';
 
   @override
   String get adminUploadBookFilesHint =>
-      'Choose audio or ebook files. You can also include covers and metadata files.';
+      'Elige archivos de audio o ebook. También puedes incluir portadas y metadatos.';
 
   @override
   String get adminUploadPodcastFilesHint =>
-      'Choose one or more audio files. You can also include covers and metadata files.';
+      'Elige uno o varios archivos de audio. También puedes incluir portadas y metadatos.';
 
   @override
   String get adminUploadUnsupportedFiles =>
-      'Some selected files are not supported by Audiobookshelf.';
+      'Audiobookshelf no admite algunos de los archivos elegidos.';
 
   @override
   String get adminUploadFilePickerFailed =>
-      'Couldn\'t open the selected files.';
+      'No se pudieron abrir los archivos elegidos.';
 
   @override
-  String get adminUploadTitleRequired => 'Enter a title';
+  String get adminUploadTitleRequired => 'Introduce un título';
 
   @override
-  String get adminUploadLibraryRequired => 'Choose a library';
+  String get adminUploadLibraryRequired => 'Elige una biblioteca';
 
   @override
-  String get adminUploadFolderRequired => 'Choose a library folder';
+  String get adminUploadFolderRequired => 'Elige una carpeta de la biblioteca';
 
   @override
-  String get adminUploadFilesRequired => 'Choose at least one file';
+  String get adminUploadFilesRequired => 'Elige al menos un archivo';
 
   @override
   String get adminUploadPodcastFileRequired =>
-      'Choose at least one audio file for this podcast.';
+      'Elige al menos un archivo de audio para este podcast.';
 
   @override
   String get adminUploadBookFileRequired =>
-      'Choose at least one audio or ebook file for this book.';
+      'Elige al menos un archivo de audio o ebook para este libro.';
 
   @override
   String get adminUploadPathCheckFailed =>
-      'Couldn\'t check the destination folder. Nothing was uploaded.';
+      'No se pudo comprobar la carpeta de destino. No se ha subido nada.';
 
   @override
   String get adminUploadDestinationExists =>
-      'That destination folder already exists on the server.';
+      'Esa carpeta de destino ya existe en el servidor.';
 
   @override
   String adminUploadDestinationUsedBy(String title) {
-    return 'That destination is already used by \"$title\".';
+    return '\"$title\" ya usa ese destino.';
   }
 
   @override
-  String get adminUploadAddToExistingTitle => 'Folder already exists';
+  String get adminUploadAddToExistingTitle => 'La carpeta ya existe';
 
   @override
   String adminUploadAddToExisting(String title) {
-    return 'That folder belongs to \"$title\". Add the files to it? The server picks them up on its next scan.';
+    return 'Esa carpeta es de \"$title\". ¿Añadirle los archivos? El servidor los detectará en el próximo escaneo.';
   }
 
   @override
   String get adminUploadAddToExistingNoItem =>
-      'That folder already exists on the server. Add the files to it?';
+      'Esa carpeta ya existe en el servidor. ¿Añadirle los archivos?';
 
   @override
-  String get adminUploadAddToBook => 'Add to an existing book';
+  String get adminUploadAddToBook => 'Añadir a un libro existente';
 
   @override
-  String get adminUploadAddToBookHint => 'Search this library';
+  String get adminUploadAddToBookHint => 'Buscar en esta biblioteca';
 
   @override
-  String get adminUploadNoBooksFound => 'No books found';
+  String get adminUploadNoBooksFound => 'No hay libros';
 
   @override
   String adminUploadAddingTo(String title) {
-    return 'Adding files to \"$title\"';
+    return 'Añadiendo archivos a \"$title\"';
   }
 
   @override
   String adminUploadAddedTo(String title) {
-    return 'Added files to \"$title\"';
+    return 'Archivos añadidos a \"$title\"';
   }
 
   @override
   String get adminUploadTargetNoFolder =>
-      'Couldn\'t find that book\'s folder on the server.';
+      'No se encontró la carpeta del libro en el servidor.';
 
   @override
   String adminUploadTargetFolderMismatch(String preview, String folder) {
-    return 'The server would put these files in \"$preview\", not in that book\'s folder \"$folder\". Nothing was uploaded.';
+    return 'El servidor pondría los archivos en \"$preview\", no en la carpeta del libro \"$folder\". No se ha subido nada.';
   }
 
   @override
-  String get adminUploadUploading => 'Uploading...';
+  String get adminUploadUploading => 'Subiendo...';
 
   @override
   String adminUploadProgress(int percent) {
-    return 'Uploading $percent%';
+    return 'Subiendo $percent%';
   }
 
   @override
-  String get adminUploadButton => 'Upload';
+  String get adminUploadButton => 'Subir';
 
   @override
   String adminUploadComplete(String title) {
-    return 'Uploaded \"$title\"';
+    return '\"$title\" subido';
   }
 
   @override
-  String get adminUploadFailed => 'Upload failed';
+  String get adminUploadFailed => 'Error al subir';
 
   @override
   String adminUploadFailedReason(String error) {
-    return 'Upload failed: $error';
+    return 'Error al subir: $error';
   }
 
   @override
   String get adminUploadReselectFiles =>
-      'Choose the files again before retrying.';
+      'Vuelve a elegir los archivos antes de reintentar.';
 
   @override
-  String get adminServerSettings => 'Server settings';
+  String get adminServerSettings => 'Ajustes del servidor';
 
   @override
-  String get adminServerSettingsSubtitle => 'Scanner, storage and sorting';
+  String get adminServerSettingsSubtitle => 'Escáner, almacenamiento y orden';
 
   @override
-  String get adminAuthentication => 'Authentication';
+  String get adminAuthentication => 'Autenticación';
 
   @override
   String get adminAuthenticationSubtitle =>
-      'Password and OpenID Connect sign-in';
+      'Inicio de sesión con contraseña y OpenID Connect';
 
   @override
-  String get adminStats => 'Statistics';
+  String get adminStats => 'Estadísticas';
 
   @override
-  String get adminStatsSubtitle => 'Library and listening totals';
+  String get adminStatsSubtitle => 'Totales de biblioteca y escucha';
 
   @override
-  String get adminAllSessions => 'All sessions';
+  String get adminAllSessions => 'Todas las sesiones';
 
   @override
   String get adminAllSessionsSubtitle =>
-      'View and manage all listening sessions';
+      'Ver y gestionar las sesiones de escucha';
 
   @override
-  String get adminSessionsAllUsers => 'All users';
+  String get adminSessionsAllUsers => 'Todos los usuarios';
 
   @override
-  String get adminSessionsEmpty => 'No sessions';
+  String get adminSessionsEmpty => 'No hay sesiones';
 
   @override
-  String get statsLibraryTotals => 'Library totals';
+  String get statsLibraryTotals => 'Totales de la biblioteca';
 
   @override
-  String get statsTotalItems => 'Items';
+  String get statsTotalItems => 'Elementos';
 
   @override
-  String get statsAudioFiles => 'Audio files';
+  String get statsAudioFiles => 'Archivos de audio';
 
   @override
-  String get statsTotalSize => 'Total size';
+  String get statsTotalSize => 'Tamaño total';
 
   @override
-  String get statsBooks => 'Books';
+  String get statsBooks => 'Libros';
 
   @override
   String get statsPodcasts => 'Podcasts';
 
   @override
-  String get statsBooksSize => 'Books size';
+  String get statsBooksSize => 'Tamaño de libros';
 
   @override
-  String get statsYearReview => 'Year in Review';
+  String get statsYearReview => 'Resumen del año';
 
   @override
-  String get statsNoYearData => 'No data for this year';
+  String get statsNoYearData => 'No hay datos de este año';
 
   @override
-  String get statsListeningTime => 'Listening time';
+  String get statsListeningTime => 'Tiempo de escucha';
 
   @override
-  String get statsSessions => 'Sessions';
+  String get statsSessions => 'Sesiones';
 
   @override
-  String get statsBooksAdded => 'Books added';
+  String get statsBooksAdded => 'Libros añadidos';
 
   @override
-  String get statsAuthorsAdded => 'Authors added';
+  String get statsAuthorsAdded => 'Autores añadidos';
 
   @override
-  String get statsTopAuthors => 'Top authors';
+  String get statsTopAuthors => 'Autores principales';
 
   @override
-  String get statsTopNarrators => 'Top narrators';
+  String get statsTopNarrators => 'Narradores principales';
 
   @override
-  String get statsTopGenres => 'Top genres';
+  String get statsTopGenres => 'Géneros principales';
 
   @override
-  String get srvScannerSection => 'Scanner';
+  String get srvScannerSection => 'Escáner';
 
   @override
-  String get srvFindCovers => 'Find covers';
+  String get srvFindCovers => 'Buscar portadas';
 
   @override
-  String get srvCoverProvider => 'Cover provider';
+  String get srvCoverProvider => 'Proveedor de portadas';
 
   @override
-  String get srvParseSubtitles => 'Parse subtitles from filename';
+  String get srvParseSubtitles => 'Extraer subtítulos del nombre de archivo';
 
   @override
-  String get srvPreferMatched => 'Prefer matched metadata';
+  String get srvPreferMatched => 'Preferir metadatos identificados';
 
   @override
-  String get srvDisableWatcher => 'Disable folder watcher';
+  String get srvDisableWatcher => 'Desactivar vigilancia de carpetas';
 
   @override
-  String get srvStorageSection => 'Storage';
+  String get srvStorageSection => 'Almacenamiento';
 
   @override
-  String get srvStoreCover => 'Store cover with item';
+  String get srvStoreCover => 'Guardar portada con el elemento';
 
   @override
-  String get srvStoreMetadata => 'Store metadata with item';
+  String get srvStoreMetadata => 'Guardar metadatos con el elemento';
 
   @override
-  String get srvMetadataFormat => 'Metadata file format';
+  String get srvMetadataFormat => 'Formato del archivo de metadatos';
 
   @override
-  String get srvFormatSection => 'Display and format';
+  String get srvFormatSection => 'Visualización y formato';
 
   @override
-  String get srvDateFormat => 'Date format';
+  String get srvDateFormat => 'Formato de fecha';
 
   @override
-  String get srvTimeFormat => 'Time format';
+  String get srvTimeFormat => 'Formato de hora';
 
   @override
-  String get srvLanguage => 'Server language';
+  String get srvLanguage => 'Idioma del servidor';
 
   @override
-  String get srvChromecast => 'Chromecast support';
+  String get srvChromecast => 'Compatibilidad con Chromecast';
 
   @override
-  String get srvAllowIframe => 'Allow iframe embedding';
+  String get srvAllowIframe => 'Permitir incrustar en iframe';
 
   @override
-  String get srvSortingSection => 'Sorting';
+  String get srvSortingSection => 'Ordenación';
 
   @override
-  String get srvIgnorePrefixes => 'Ignore prefixes when sorting';
+  String get srvIgnorePrefixes => 'Ignorar prefijos al ordenar';
 
   @override
-  String get srvSortingPrefixes => 'Sorting prefixes';
+  String get srvSortingPrefixes => 'Prefijos de ordenación';
 
   @override
-  String get srvAddPrefix => 'Add prefix';
+  String get srvAddPrefix => 'Añadir prefijo';
 
   @override
-  String get srvSave => 'Save settings';
+  String get srvSave => 'Guardar ajustes';
 
   @override
-  String get srvSavePrefixes => 'Save prefixes';
+  String get srvSavePrefixes => 'Guardar prefijos';
 
   @override
-  String get srvSaved => 'Settings saved';
+  String get srvSaved => 'Ajustes guardados';
 
   @override
-  String get srvSaveFailed => 'Couldn\'t save settings';
+  String get srvSaveFailed => 'No se pudieron guardar los ajustes';
 
   @override
-  String get srvPrefixesSaved => 'Sorting prefixes updated';
+  String get srvPrefixesSaved => 'Prefijos de ordenación actualizados';
 
   @override
-  String get authSetLoadFailed => 'Couldn\'t load authentication settings';
+  String get authSetLoadFailed =>
+      'No se pudieron cargar los ajustes de autenticación';
 
   @override
-  String get authSetCustomMessage => 'Custom message on login';
+  String get authSetCustomMessage => 'Mensaje propio al iniciar sesión';
 
   @override
-  String get authSetMessage => 'Message';
+  String get authSetMessage => 'Mensaje';
 
   @override
-  String get authSetPasswordAuth => 'Password authentication';
+  String get authSetPasswordAuth => 'Autenticación con contraseña';
 
   @override
-  String get authSetOpenId => 'OpenID Connect authentication';
+  String get authSetOpenId => 'Autenticación OpenID Connect';
 
   @override
-  String get authSetGuide => 'Setup guide';
+  String get authSetGuide => 'Guía de configuración';
 
   @override
-  String get authSetIssuerUrl => 'Issuer URL';
+  String get authSetIssuerUrl => 'URL del emisor';
 
   @override
-  String get authSetAutoPopulate => 'Auto-populate';
+  String get authSetAutoPopulate => 'Autocompletar';
 
   @override
-  String get authSetAuthorizeUrl => 'Authorize URL';
+  String get authSetAuthorizeUrl => 'URL de autorización';
 
   @override
-  String get authSetTokenUrl => 'Token URL';
+  String get authSetTokenUrl => 'URL de token';
 
   @override
-  String get authSetUserinfoUrl => 'Userinfo URL';
+  String get authSetUserinfoUrl => 'URL de userinfo';
 
   @override
-  String get authSetJwksUrl => 'JWKS URL';
+  String get authSetJwksUrl => 'URL de JWKS';
 
   @override
-  String get authSetLogoutUrl => 'Logout URL';
+  String get authSetLogoutUrl => 'URL de cierre de sesión';
 
   @override
-  String get authSetClientId => 'Client ID';
+  String get authSetClientId => 'ID de cliente';
 
   @override
-  String get authSetClientSecret => 'Client secret';
+  String get authSetClientSecret => 'Secreto de cliente';
 
   @override
-  String get authSetSigningAlgorithm => 'Signing algorithm';
+  String get authSetSigningAlgorithm => 'Algoritmo de firma';
 
   @override
-  String get authSetRedirectUris => 'Allowed mobile redirect URIs';
+  String get authSetRedirectUris => 'URI de redirección móvil permitidas';
 
   @override
   String get authSetRedirectUrisInfo =>
-      'Apps can only return to these addresses after sign-in. Absorb uses absorb://oauth. An asterisk (*) as the only entry allows any address.';
+      'Las apps solo pueden volver a estas direcciones tras iniciar sesión. Karbook usa absorb://oauth. Un asterisco (*) como única entrada permite cualquier dirección.';
 
   @override
-  String get authSetAddRedirectUri => 'Add URI';
+  String get authSetAddRedirectUri => 'Añadir URI';
 
   @override
-  String get authSetAddAbsorbRedirect => 'Add absorb://oauth';
+  String get authSetAddAbsorbRedirect => 'Añadir absorb://oauth';
 
   @override
-  String get authSetSubfolder => 'Subfolder for redirect URLs';
+  String get authSetSubfolder => 'Subcarpeta para las URL de redirección';
 
   @override
-  String get authSetSubfolderNone => 'None';
+  String get authSetSubfolderNone => 'Ninguna';
 
   @override
   String get authSetWebRedirectInfo =>
-      'Allow these URLs in your OAuth provider so sign-in can return to the web app:';
+      'Permite estas URL en tu proveedor OAuth para que el inicio de sesión vuelva a la app web:';
 
   @override
-  String get authSetButtonText => 'Button text';
+  String get authSetButtonText => 'Texto del botón';
 
   @override
-  String get authSetMatchExisting => 'Match existing users by';
+  String get authSetMatchExisting => 'Vincular usuarios existentes por';
 
   @override
-  String get authSetMatchNone => 'Do not match';
+  String get authSetMatchNone => 'No vincular';
 
   @override
-  String get authSetMatchEmail => 'Email';
+  String get authSetMatchEmail => 'Correo electrónico';
 
   @override
-  String get authSetMatchUsername => 'Username';
+  String get authSetMatchUsername => 'Nombre de usuario';
 
   @override
   String get authSetMatchExistingInfo =>
-      'Used to link existing users. Once linked, users are matched by their unique ID from the provider.';
+      'Sirve para vincular usuarios existentes. Una vez vinculados, se identifican por su ID único del proveedor.';
 
   @override
-  String get authSetAutoLaunch => 'Auto launch';
+  String get authSetAutoLaunch => 'Inicio automático';
 
   @override
   String get authSetAutoLaunchInfo =>
-      'Open the provider automatically from the web login page. /login?autoLaunch=0 skips it.';
+      'Abre el proveedor automáticamente desde la página web de acceso. /login?autoLaunch=0 lo omite.';
 
   @override
-  String get authSetAutoRegister => 'Auto register';
+  String get authSetAutoRegister => 'Registro automático';
 
   @override
   String get authSetAutoRegisterInfo =>
-      'Create new users automatically after they sign in';
+      'Crear usuarios nuevos automáticamente tras iniciar sesión';
 
   @override
   String get authSetClaimsInfo =>
-      'Leave these empty to turn off group and permission assignment. New users then get the User role.';
+      'Déjalos vacíos para no asignar grupos ni permisos. Los usuarios nuevos tendrán el rol User.';
 
   @override
-  String get authSetGroupClaim => 'Group claim';
+  String get authSetGroupClaim => 'Claim de grupos';
 
   @override
   String get authSetGroupClaimInfo =>
-      'Claim that lists the user\'s groups, usually groups. Groups named admin, user or guest set the role, and the highest one wins. If no group matches, sign-in is refused.';
+      'Claim con los grupos del usuario, normalmente groups. Los grupos admin, user o guest fijan el rol y gana el más alto. Si ninguno coincide, se deniega el acceso.';
 
   @override
-  String get authSetPermsClaim => 'Advanced permission claim';
+  String get authSetPermsClaim => 'Claim de permisos avanzados';
 
   @override
   String get authSetPermsClaimInfo =>
-      'Claim with permissions for non-admin users. If the claim is missing, sign-in is refused, and a missing option counts as off. Expected format:';
+      'Claim con permisos para usuarios no administradores. Si falta, se deniega el acceso, y una opción ausente cuenta como desactivada. Formato esperado:';
 
   @override
   String get authSetRestartNote =>
-      'Restart the server after saving to apply OpenID Connect changes.';
+      'Reinicia el servidor tras guardar para aplicar los cambios de OpenID Connect.';
 
   @override
-  String get authSetNoChanges => 'No changes to save';
+  String get authSetNoChanges => 'No hay cambios que guardar';
 
   @override
-  String get authSetNeedOneMethod => 'Turn on at least one sign-in method';
+  String get authSetNeedOneMethod =>
+      'Activa al menos un método de inicio de sesión';
 
   @override
   String authSetFieldRequired(String field) {
-    return '$field is required';
+    return '$field es obligatorio';
   }
 
   @override
   String authSetInvalidRedirectUri(String uri) {
-    return 'Invalid redirect URI: $uri';
+    return 'URI de redirección no válida: $uri';
   }
 
   @override
   String get authSetAsteriskAlone =>
-      'An asterisk (*) must be the only redirect URI';
+      'El asterisco (*) debe ser la única URI de redirección';
 
   @override
   String authSetInvalidClaim(String field) {
-    return '$field is not a valid claim name';
+    return '$field no es un nombre de claim válido';
   }
 
   @override
   String authSetIssuerFailed(String error) {
-    return 'Couldn\'t read the issuer: $error';
+    return 'No se pudo leer el emisor: $error';
   }
 
   @override
-  String get libNoneYet => 'No libraries yet';
+  String get libNoneYet => 'Aún no hay bibliotecas';
 
   @override
-  String get libReorderFailed => 'Couldn\'t save the new order';
+  String get libReorderFailed => 'No se pudo guardar el nuevo orden';
 
   @override
-  String get libDeleteTitle => 'Delete library?';
+  String get libDeleteTitle => '¿Borrar biblioteca?';
 
   @override
   String get libDeleteBody =>
-      'This permanently removes the library and all of its items from the server.';
+      'Se eliminarán del servidor la biblioteca y todos sus elementos de forma permanente.';
 
   @override
-  String get libDeleted => 'Library deleted';
+  String get libDeleted => 'Biblioteca borrada';
 
   @override
-  String get libDeleteFailed => 'Couldn\'t delete library';
+  String get libDeleteFailed => 'No se pudo borrar la biblioteca';
 
   @override
   String libFolderCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count folders',
-      one: '1 folder',
+      other: '$count carpetas',
+      one: '1 carpeta',
     );
     return '$_temp0';
   }
 
   @override
-  String get libNewTitle => 'New library';
+  String get libNewTitle => 'Nueva biblioteca';
 
   @override
-  String get libEditTitle => 'Edit library';
+  String get libEditTitle => 'Editar biblioteca';
 
   @override
-  String get libName => 'Library name';
+  String get libName => 'Nombre de la biblioteca';
 
   @override
-  String get libMediaType => 'Media type';
+  String get libMediaType => 'Tipo de contenido';
 
   @override
-  String get libMediaBook => 'Books';
+  String get libMediaBook => 'Libros';
 
   @override
   String get libMediaPodcast => 'Podcasts';
 
   @override
-  String get libProvider => 'Metadata provider';
+  String get libProvider => 'Proveedor de metadatos';
 
   @override
-  String get libIcon => 'Icon';
+  String get libIcon => 'Icono';
 
   @override
-  String get libFolders => 'Folders';
+  String get libFolders => 'Carpetas';
 
   @override
-  String get libAddFolder => 'Add folder';
+  String get libAddFolder => 'Añadir carpeta';
 
   @override
-  String get libNoFolders => 'Add at least one folder';
+  String get libNoFolders => 'Añade al menos una carpeta';
 
   @override
-  String get libAdvanced => 'Advanced settings';
+  String get libAdvanced => 'Ajustes avanzados';
 
   @override
-  String get libCoverShape => 'Cover shape';
+  String get libCoverShape => 'Forma de portada';
 
   @override
-  String get libCoverSquare => 'Square';
+  String get libCoverSquare => 'Cuadrada';
 
   @override
-  String get libCoverStandard => 'Standard';
+  String get libCoverStandard => 'Estándar';
 
   @override
-  String get libDisableWatcher => 'Disable folder watcher';
+  String get libDisableWatcher => 'Desactivar vigilancia de carpetas';
 
   @override
-  String get libSkipAsin => 'Skip matching books that have an ASIN';
+  String get libSkipAsin => 'No identificar libros que ya tengan ASIN';
 
   @override
-  String get libSkipIsbn => 'Skip matching books that have an ISBN';
+  String get libSkipIsbn => 'No identificar libros que ya tengan ISBN';
 
   @override
-  String get libHideSingleSeries => 'Hide single-book series';
+  String get libHideSingleSeries => 'Ocultar series de un solo libro';
 
   @override
-  String get libAudiobooksOnly => 'Audiobooks only';
+  String get libAudiobooksOnly => 'Solo audiolibros';
 
   @override
-  String get libEpubScripted => 'Allow scripted ePub content';
+  String get libEpubScripted => 'Permitir scripts en ePub';
 
   @override
-  String get libLaterBooksOnly => 'Only show later books in Continue Series';
+  String get libLaterBooksOnly =>
+      'Mostrar solo libros posteriores en Continuar serie';
 
   @override
-  String get libPodcastRegion => 'Podcast search region';
+  String get libPodcastRegion => 'Región de búsqueda de podcasts';
 
   @override
-  String get libMarkPercent => 'Finished at % complete';
+  String get libMarkPercent => 'Terminado al % completado';
 
   @override
-  String get libMarkTime => 'Finished with seconds left';
+  String get libMarkTime => 'Terminado con segundos restantes';
 
   @override
-  String get libAutoScan => 'Auto-scan schedule (cron)';
+  String get libAutoScan => 'Programación de escaneo automático (cron)';
 
   @override
-  String get libCreate => 'Create library';
+  String get libCreate => 'Crear biblioteca';
 
   @override
-  String get libUpdate => 'Save changes';
+  String get libUpdate => 'Guardar cambios';
 
   @override
-  String get libNameRequired => 'Enter a library name';
+  String get libNameRequired => 'Introduce un nombre de biblioteca';
 
   @override
-  String get libCreated => 'Library created';
+  String get libCreated => 'Biblioteca creada';
 
   @override
-  String get libCreateFailed => 'Couldn\'t create library';
+  String get libCreateFailed => 'No se pudo crear la biblioteca';
 
   @override
-  String get libUpdated => 'Library updated';
+  String get libUpdated => 'Biblioteca actualizada';
 
   @override
-  String get libUpdateFailed => 'Couldn\'t update library';
+  String get libUpdateFailed => 'No se pudo actualizar la biblioteca';
 
   @override
-  String get libRemoveFoldersTitle => 'Remove folders?';
+  String get libRemoveFoldersTitle => '¿Quitar carpetas?';
 
   @override
   String get libRemoveFoldersBody =>
-      'Removing a folder deletes its items from the library. This can\'t be undone.';
+      'Al quitar una carpeta se borran sus elementos de la biblioteca. No se puede deshacer.';
 
   @override
-  String get readEbook => 'Read';
+  String get readEbook => 'Leer';
 
   @override
-  String get ebookDownload => 'Download';
+  String get ebookDownload => 'Descargar';
 
   @override
-  String get ebookDownloaded => 'Downloaded';
+  String get ebookDownloaded => 'Descargado';
 
   @override
-  String get ebookSavedOffline => 'Saved for offline reading';
+  String get ebookSavedOffline => 'Guardado para leer sin conexión';
 
   @override
-  String get ebookRemovedOffline => 'Removed from offline';
+  String get ebookRemovedOffline => 'Quitado de sin conexión';
 
   @override
-  String get ebookOfflineFailed => 'Couldn\'t download the ebook';
+  String get ebookOfflineFailed => 'No se pudo descargar el ebook';
 
   @override
-  String get ebookSaveToDevice => 'Save to device';
+  String get ebookSaveToDevice => 'Guardar en el dispositivo';
 
   @override
-  String get ebookSaveToDeviceTitle => 'Save to device?';
+  String get ebookSaveToDeviceTitle => '¿Guardar en el dispositivo?';
 
   @override
   String get ebookSaveToDeviceBody =>
-      'This saves a copy of the ebook file somewhere on your device (you pick where). It won\'t make the book available offline in the reader - use Download for that.';
+      'Guarda una copia del archivo del ebook en el dispositivo (tú eliges dónde). No lo deja disponible sin conexión en el lector; para eso usa Descargar.';
 
   @override
   String get ebookSaveNarratedBody =>
-      'This EPUB has its narration built in, so the full file is large. Text only saves just the book\'s text and pictures, which is much smaller.';
+      'Este EPUB lleva la narración incluida, así que el archivo completo es grande. Solo texto guarda únicamente el texto y las imágenes, mucho más ligero.';
 
   @override
-  String get ebookSaveTextOnly => 'Text only';
+  String get ebookSaveTextOnly => 'Solo texto';
 
   @override
-  String get ebookSaveWithNarration => 'With narration';
+  String get ebookSaveWithNarration => 'Con narración';
 
   @override
   String get readerFormatUnsupported =>
-      'This ebook format can\'t be opened in the reader yet';
+      'Este formato de ebook aún no se puede abrir en el lector';
 
   @override
   String get readerCouldNotOpen =>
-      'This ebook couldn\'t be opened. The file may be damaged.';
+      'No se pudo abrir el ebook. Puede que el archivo esté dañado.';
 
   @override
-  String get moreActions => 'More';
+  String get moreActions => 'Más';
 
   @override
-  String get readerChapters => 'Chapters';
+  String get readerChapters => 'Capítulos';
 
   @override
-  String get readerAudioChapters => 'Audio chapters';
+  String get readerAudioChapters => 'Capítulos de audio';
 
   @override
-  String get readerSettings => 'Reader Settings';
+  String get readerSettings => 'Ajustes del lector';
 
   @override
-  String get readerFontSize => 'Font Size';
+  String get readerFontSize => 'Tamaño de letra';
 
   @override
-  String get readerLineSpacing => 'Line Spacing';
+  String get readerLineSpacing => 'Interlineado';
 
   @override
-  String get readerTextAlignment => 'Alignment';
+  String get readerTextAlignment => 'Alineación';
 
   @override
-  String get readerAlignJustified => 'Justified';
+  String get readerAlignJustified => 'Justificado';
 
   @override
-  String get readerAlignLeft => 'Left';
+  String get readerAlignLeft => 'Izquierda';
 
   @override
-  String get readerSideMargins => 'Side margins';
+  String get readerSideMargins => 'Márgenes laterales';
 
   @override
-  String get readerTopBottom => 'Top & bottom';
+  String get readerTopBottom => 'Arriba y abajo';
 
   @override
-  String get readerPageLayout => 'Page layout';
+  String get readerPageLayout => 'Diseño de página';
 
   @override
-  String get readerPinTopBar => 'Keep the title and progress bar on screen';
+  String get readerPinTopBar => 'Mantener título y barra de progreso';
 
   @override
   String get readerPinTopBarHint =>
-      'Pins them above the page instead of showing them on tap. The page gets a little shorter so no text is covered.';
+      'Los fija sobre la página en vez de mostrarlos al tocar. La página queda un poco más corta para no tapar texto.';
 
   @override
-  String get readerTopBarProgress => 'Top bar progress';
+  String get readerTopBarProgress => 'Progreso en la barra superior';
 
   @override
-  String get readerTopBarProgressBook => 'Book';
+  String get readerTopBarProgressBook => 'Libro';
 
   @override
-  String get readerTopBarProgressChapter => 'Chapter';
+  String get readerTopBarProgressChapter => 'Capítulo';
 
   @override
-  String get readerTopBarProgressBoth => 'Both';
+  String get readerTopBarProgressBoth => 'Ambos';
 
   @override
-  String get readerSectionText => 'Text';
+  String get readerSectionText => 'Texto';
 
   @override
-  String get readerSectionPage => 'Page';
+  String get readerSectionPage => 'Página';
 
   @override
-  String get readerSectionTopBar => 'Top bar and screen';
+  String get readerSectionTopBar => 'Barra superior y pantalla';
 
   @override
-  String get readerSectionControls => 'Controls';
+  String get readerSectionControls => 'Controles';
 
   @override
-  String get readerSectionStats => 'Stats';
+  String get readerSectionStats => 'Estadísticas';
 
   @override
-  String get readerSectionReading => 'Reading';
+  String get readerSectionReading => 'Lectura';
 
   @override
-  String get readerSectionScreen => 'Screen';
+  String get readerSectionScreen => 'Pantalla';
 
   @override
-  String get readerParagraphSpacing => 'Paragraph spacing';
+  String get readerParagraphSpacing => 'Espacio entre párrafos';
 
   @override
-  String get readerParagraphSpacingBook => 'Book\'s own';
+  String get readerParagraphSpacingBook => 'El del libro';
 
   @override
-  String get readerTapZones => 'Tap zones';
+  String get readerTapZones => 'Zonas táctiles';
 
   @override
   String get readerTapZonesHint =>
-      'Drag the lines to resize the squares. Tap a square to change what it does, or start from a layout.';
+      'Arrastra las líneas para redimensionar los cuadros. Toca uno para cambiar lo que hace o empieza con un diseño.';
 
   @override
-  String get readerTapZonesCardTop => 'Move to the top';
+  String get readerTapZonesCardTop => 'Mover arriba';
 
   @override
-  String get readerTapZonesCardBottom => 'Move to the bottom';
+  String get readerTapZonesCardBottom => 'Mover abajo';
 
   @override
-  String get readerTapZonesCardHide => 'Shrink the card';
+  String get readerTapZonesCardHide => 'Encoger la tarjeta';
 
   @override
-  String get readerTapZonesCardShow => 'Show the card';
+  String get readerTapZonesCardShow => 'Mostrar la tarjeta';
 
   @override
-  String get readerTapPrev => 'Previous page';
+  String get readerTapPrev => 'Página anterior';
 
   @override
-  String get readerTapNext => 'Next page';
+  String get readerTapNext => 'Página siguiente';
 
   @override
-  String get readerTapMenu => 'Show controls';
+  String get readerTapMenu => 'Mostrar controles';
 
   @override
-  String get readerTapNothing => 'Nothing';
+  String get readerTapNothing => 'Nada';
 
   @override
-  String get readerTapKeepMenu => 'One square has to show the controls';
+  String get readerTapKeepMenu => 'Un cuadro tiene que mostrar los controles';
 
   @override
-  String get readerHideControls => 'Hide controls after';
+  String get readerHideControls => 'Ocultar controles tras';
 
   @override
-  String get readerHideControlsNever => 'Never';
+  String get readerHideControlsNever => 'Nunca';
 
   @override
-  String get readerBarNotes => 'Notes and highlights';
+  String get readerBarNotes => 'Notas y subrayados';
 
   @override
   String readerHideControlsAfter(int seconds) {
-    return '${seconds}s';
+    return '$seconds s';
   }
 
   @override
   String get playerDownloadStreamingInstead =>
-      'This download couldn\'t be played, so it\'s streaming from the server. Downloading it again may fix it.';
+      'Esta descarga no se puede reproducir, así que se emite desde el servidor. Volver a descargarla puede arreglarlo.';
 
   @override
-  String get readerPageTurn => 'Page turn';
+  String get readerPageTurn => 'Paso de página';
 
   @override
-  String get readerTurnInput => 'Turn pages with';
+  String get readerTurnInput => 'Pasar página con';
 
   @override
-  String get readerTurnInputBoth => 'Taps and swipes';
+  String get readerTurnInputBoth => 'Toques y deslizamientos';
 
   @override
-  String get readerTurnInputTap => 'Taps';
+  String get readerTurnInputTap => 'Toques';
 
   @override
-  String get readerTurnInputSwipe => 'Swipes';
+  String get readerTurnInputSwipe => 'Deslizamientos';
 
   @override
-  String get readerPageTurnNone => 'None';
+  String get readerPageTurnNone => 'Ninguno';
 
   @override
-  String get readerPageTurnSlide => 'Slide';
+  String get readerPageTurnSlide => 'Deslizar';
 
   @override
-  String get readerPageTurnCurl => 'Curl';
+  String get readerPageTurnCurl => 'Curvado';
 
   @override
-  String get readerPageTurnRipple => 'Ripple';
+  String get readerPageTurnRipple => 'Onda';
 
   @override
-  String get readerScrollMode => 'Scroll mode';
+  String get readerScrollMode => 'Modo desplazamiento';
 
   @override
-  String get readerSentenceMode => 'Sentence mode';
+  String get readerSentenceMode => 'Modo frase';
 
   @override
   String get readerSentenceModeHint =>
-      'One sentence at a time, tap or swipe to move on. Applies to every book.';
+      'Una frase cada vez; toca o desliza para avanzar. Se aplica a todos los libros.';
 
   @override
-  String get readerSentencesAtATime => 'Sentences at a time';
+  String get readerSentencesAtATime => 'Frases a la vez';
 
   @override
-  String get readerSentenceTransition => 'Transition';
+  String get readerSentenceTransition => 'Transición';
 
   @override
-  String get readerSentenceTransitionFade => 'Fade';
+  String get readerSentenceTransitionFade => 'Fundido';
 
   @override
-  String get readerSentenceTransitionBurst => 'Burst';
+  String get readerSentenceTransitionBurst => 'Estallido';
 
   @override
-  String get readerSentenceSpeed => 'Speed';
+  String get readerSentenceSpeed => 'Velocidad';
 
   @override
-  String get readerSentenceAutoAdvance => 'Auto advance';
+  String get readerSentenceAutoAdvance => 'Avance automático';
 
   @override
   String readerSentenceWpmValue(int wpm) {
-    return '$wpm words per minute';
+    return '$wpm palabras por minuto';
   }
 
   @override
-  String get readerSentencePreparing => 'Preparing sentences';
+  String get readerSentencePreparing => 'Preparando frases';
 
   @override
-  String get readerSentenceEnd => 'That\'s the end of the book';
+  String get readerSentenceEnd => 'Fin del libro';
 
   @override
   String get readerScrollModeHint =>
-      'Scroll down through the book instead of turning pages. Applies to every book.';
+      'Desplázate por el libro en vez de pasar páginas. Se aplica a todos los libros.';
 
   @override
-  String get readerKeepAwake => 'Keep the screen on';
+  String get readerKeepAwake => 'Mantener la pantalla encendida';
 
   @override
   String get readerKeepAwakeHint =>
-      'Stops the screen timing out while you read at your own pace. Auto scroll and read along always keep it on.';
+      'Evita que la pantalla se apague mientras lees a tu ritmo. El desplazamiento automático y Leer a la vez siempre la mantienen encendida.';
 
   @override
   String get readerLayoutAuto => 'Auto';
 
   @override
-  String get readerLayoutSingle => 'Single';
+  String get readerLayoutSingle => 'Una página';
 
   @override
-  String get readerLayoutTwoPage => 'Two-page';
+  String get readerLayoutTwoPage => 'Dos páginas';
 
   @override
-  String get readerTheme => 'Theme';
+  String get readerTheme => 'Tema';
 
   @override
-  String get readerFont => 'Font';
+  String get readerFont => 'Fuente';
 
   @override
-  String get readerVolumeNav => 'Volume keys turn pages';
+  String get readerVolumeNav => 'Pasar página con el volumen';
 
   @override
-  String get readerVolumeNavOff => 'Off';
+  String get readerVolumeNavOff => 'Desactivado';
 
   @override
   String get readerVolumeNavNormal => 'Normal';
 
   @override
-  String get readerVolumeNavMirrored => 'Mirrored';
+  String get readerVolumeNavMirrored => 'Invertido';
 
   @override
-  String get readerAutoScroll => 'Auto scroll';
+  String get readerAutoScroll => 'Desplazamiento automático';
 
   @override
   String get readerAutoScrollSubtitle =>
-      'The next page paints over this one from the top down - drag the middle of the screen to change speed, tap to stop';
+      'La página siguiente se pinta sobre esta de arriba abajo: arrastra el centro para cambiar la velocidad y toca para parar';
 
   @override
-  String get readerAutoScrollStarted => 'Auto scroll started';
+  String get readerAutoScrollStarted => 'Desplazamiento automático iniciado';
 
   @override
-  String get readerAutoScrollLook => 'Auto scroll look';
+  String get readerAutoScrollLook => 'Estilo de desplazamiento';
 
   @override
   String get readerAutoScrollLookHint =>
-      'Rolling blind paints the next page over this one from the top down. Disappearing Ink writes the page in at your reading speed and fades it out behind.';
+      'Persiana pinta la página siguiente sobre esta de arriba abajo. Tinta invisible escribe la página a tu ritmo de lectura y la va borrando detrás.';
 
   @override
-  String get readerAutoScrollLookBlind => 'Rolling blind';
+  String get readerAutoScrollLookBlind => 'Persiana';
 
   @override
-  String get readerAutoScrollPaused => 'Paused - press and hold to stop';
+  String get readerAutoScrollPaused => 'En pausa: mantén pulsado para parar';
 
   @override
-  String get readerAutoScrollResumed => 'Auto scroll resumed';
+  String get readerAutoScrollResumed => 'Desplazamiento reanudado';
 
   @override
-  String get readerAutoScrollStopped => 'Auto scroll off';
+  String get readerAutoScrollStopped => 'Desplazamiento desactivado';
 
   @override
-  String get readerAutoScrollEndOfBook => 'End of book - auto scroll off';
+  String get readerAutoScrollEndOfBook =>
+      'Fin del libro: desplazamiento desactivado';
 
   @override
-  String get readerMoreControls => 'More controls';
+  String get readerMoreControls => 'Más controles';
 
   @override
-  String get readerTuckPlayer => 'Tuck the player away';
+  String get readerTuckPlayer => 'Esconder el reproductor';
 
   @override
-  String get readerShowPlayer => 'Show the player';
+  String get readerShowPlayer => 'Mostrar el reproductor';
 
   @override
   String get readerSwipeToSkip =>
-      'Swipe the player right or left to skip. Swipe up for the rest of the controls.';
+      'Desliza el reproductor a derecha o izquierda para saltar. Hacia arriba para el resto de controles.';
 
   @override
-  String get readerAutoScrollSleep => 'Auto scroll sleep timer';
+  String get readerAutoScrollSleep => 'Apagado del desplazamiento';
 
   @override
   String get readerAutoScrollSleepHint =>
-      'Stops the scrolling after a while and lets the screen go dark.';
+      'Para el desplazamiento tras un rato y deja que la pantalla se apague.';
 
   @override
   String readerAutoScrollSleepMinutes(int minutes) {
@@ -11368,41 +11478,43 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String readerAutoScrollSleepLeft(int minutes) {
-    return '$minutes min left';
+    return 'Quedan $minutes min';
   }
 
   @override
   String readerAutoScrollSleepIn(int minutes) {
-    return 'Auto scroll stops in $minutes min';
+    return 'El desplazamiento para en $minutes min';
   }
 
   @override
-  String get readerAutoScrollSleepOff => 'Auto scroll sleep timer off';
+  String get readerAutoScrollSleepOff =>
+      'Temporizador de apagado del desplazamiento desactivado';
 
   @override
-  String get readerAutoScrollSleepEnded => 'Sleep timer - auto scroll off';
+  String get readerAutoScrollSleepEnded =>
+      'Temporizador de apagado: desplazamiento desactivado';
 
   @override
-  String get readerDownloadStarted => 'Download started';
+  String get readerDownloadStarted => 'Descarga iniciada';
 
   @override
-  String get detailChaptersJumpTitle => 'Jump to this chapter?';
+  String get detailChaptersJumpTitle => '¿Ir a este capítulo?';
 
   @override
   String detailChaptersJumpContent(String title) {
-    return 'Playback moves to \"$title\".';
+    return 'La reproducción pasa a \"$title\".';
   }
 
   @override
-  String get detailChaptersJump => 'Jump';
+  String get detailChaptersJump => 'Ir';
 
   @override
   String detailChaptersFinished(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count chapters finished',
-      one: '1 chapter finished',
+      other: '$count capítulos terminados',
+      one: '1 capítulo terminado',
     );
     return '$_temp0';
   }
@@ -11412,458 +11524,461 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count other listeners',
-      one: '1 other listener',
-      zero: 'No other listeners',
+      other: '$count oyentes más',
+      one: '1 oyente más',
+      zero: 'Ningún otro oyente',
     );
     return '$_temp0';
   }
 
   @override
-  String get seriesUpNext => 'Up next';
+  String get seriesUpNext => 'A continuación';
 
   @override
-  String get seriesJumpToUpNext => 'Jump to up next';
+  String get seriesJumpToUpNext => 'Ir al siguiente';
 
   @override
-  String get seriesStatsFinished => 'Finished';
+  String get seriesStatsFinished => 'Terminados';
 
   @override
-  String get seriesStatsListened => 'Listened';
+  String get seriesStatsListened => 'Escuchado';
 
   @override
-  String get seriesStatsLeft => 'Left';
+  String get seriesStatsLeft => 'Restante';
 
   @override
   String seriesFinishedOf(int done, int total) {
-    return '$done of $total';
+    return '$done de $total';
   }
 
   @override
-  String get detailSessionsNone => 'No listening sessions yet';
+  String get detailSessionsNone => 'Aún no hay sesiones de escucha';
 
   @override
   String detailSessionsAll(int count) {
-    return 'All $count sessions';
+    return 'Las $count sesiones';
   }
 
   @override
-  String get readerVolumeNavWhilePlaying => 'Even while audio is playing';
+  String get readerVolumeNavWhilePlaying => 'Incluso con audio sonando';
 
   @override
-  String get readerTranslateWith => 'Translate with';
+  String get readerTranslateWith => 'Traducir con';
 
   @override
-  String get readerTranslateApp => 'App on this device';
+  String get readerTranslateApp => 'App de este dispositivo';
 
   @override
-  String get readerTranslateApple => 'Built into iOS';
+  String get readerTranslateApple => 'Integrado en iOS';
 
   @override
-  String get readerTranslateWeb => 'Opens in your browser';
+  String get readerTranslateWeb => 'Se abre en el navegador';
 
   @override
   String get readerTranslateHint =>
-      'Selected text is sent to the translator you pick.';
+      'El texto seleccionado se envía al traductor que elijas.';
 
   @override
-  String get readerMoreFonts => 'Download more fonts';
+  String get readerMoreFonts => 'Descargar más fuentes';
 
   @override
-  String get readerFontRemove => 'Remove download';
+  String get readerFontRemove => 'Quitar descarga';
 
   @override
-  String get readerServerFonts => 'From your server';
+  String get readerServerFonts => 'De tu servidor';
 
   @override
   String readerFontNewerVersion(String name) {
-    return 'A newer version is out: $name';
+    return 'Hay una versión más reciente: $name';
   }
 
   @override
-  String get readerFontGetNewer => 'Get the newer version';
+  String get readerFontGetNewer => 'Obtener la nueva versión';
 
   @override
-  String get readerFontTooLarge => 'Too large to use in the reader';
+  String get readerFontTooLarge => 'Demasiado grande para usarla en el lector';
 
   @override
   String readerFontDownloadFailed(String font) {
-    return 'Couldn\'t download $font';
+    return 'No se pudo descargar $font';
   }
 
   @override
-  String get readerAnnotations => 'Annotations';
+  String get readerAnnotations => 'Anotaciones';
 
   @override
   String readerHighlights(int count) {
-    return 'Highlights ($count)';
+    return 'Subrayados ($count)';
   }
 
   @override
   String readerBookmarks(int count) {
-    return 'Bookmarks ($count)';
+    return 'Marcadores ($count)';
   }
 
   @override
-  String get readerNoHighlights => 'No highlights yet';
+  String get readerNoHighlights => 'Aún no hay subrayados';
 
   @override
   String readerWords(int count) {
-    return 'Words ($count)';
+    return 'Palabras ($count)';
   }
 
   @override
-  String get readerHistory => 'History';
+  String get readerHistory => 'Historial';
 
   @override
-  String get sessionReading => 'Reading';
+  String get sessionReading => 'Lectura';
 
   @override
   String get readerHistoryEmpty =>
-      'Pages you leave are listed here, so you can always get back to them.';
+      'Aquí aparecen las páginas que dejas, para que siempre puedas volver.';
 
   @override
-  String get readerHistoryClosed => 'Closed the book';
+  String get readerHistoryClosed => 'Cerraste el libro';
 
   @override
-  String get readerHistoryBeforeJump => 'Before a jump';
+  String get readerHistoryBeforeJump => 'Antes de un salto';
 
   @override
-  String get readerHistoryBeforeSync => 'Before matching the audio';
+  String get readerHistoryBeforeSync => 'Antes de ajustar al audio';
 
   @override
-  String get readerLogReading => 'Count reading time in stats';
+  String get readerLogReading => 'Contar la lectura en estadísticas';
 
   @override
   String get readerLogReadingHint =>
-      'Logs your time in the reader as a session so it shows in your stats. On Audiobookshelf it counts as listening time.';
+      'Registra tu tiempo en el lector como sesión para que salga en las estadísticas. En Audiobookshelf cuenta como tiempo de escucha.';
 
   @override
-  String get readerNoBookmarks => 'No bookmarks yet';
+  String get readerNoBookmarks => 'Aún no hay marcadores';
 
   @override
-  String get readerBookmarkDefault => 'Bookmark';
+  String get readerBookmarkDefault => 'Marcador';
 
   @override
-  String get readerNoteTitle => 'Note';
+  String get readerNoteTitle => 'Nota';
 
   @override
-  String get readerNoteHint => 'Add a note...';
+  String get readerNoteHint => 'Añade una nota...';
 
   @override
-  String get backupAndSync => 'Backup and sync';
+  String get backupAndSync => 'Copia de seguridad y sincronización';
 
   @override
   String get backupAndSyncSubtitle =>
-      'Save a backup file, or keep settings in step across devices';
+      'Guarda una copia o sincroniza ajustes entre dispositivos';
 
   @override
-  String get syncSettingsNeedServer => 'Need a server?';
+  String get syncSettingsNeedServer => '¿Necesitas un servidor?';
 
   @override
   String get syncSettingsNeedServerSub =>
-      'Any WebDAV server works. Nextcloud is a free self-hosted one.';
+      'Vale cualquier servidor WebDAV. Nextcloud es uno gratuito y autoalojado.';
 
   @override
-  String get syncSettingsConnection => 'Connection';
+  String get syncSettingsConnection => 'Conexión';
 
   @override
-  String get syncSettingsConnectionNotSet => 'Not set up yet';
+  String get syncSettingsConnectionNotSet => 'Sin configurar';
 
   @override
-  String get syncSettingsBackupFile => 'Backup file';
+  String get syncSettingsBackupFile => 'Archivo de copia';
 
   @override
   String get syncSettingsBackupFilePlain =>
-      'Save everything to a file you keep.';
+      'Guarda todo en un archivo para ti.';
 
   @override
   String get syncSettingsBackupFileWithSync =>
-      'Save everything to a file you keep. Include login info and restoring it on another phone turns sync on there too.';
+      'Guarda todo en un archivo para ti. Si incluyes los datos de acceso, al restaurarlo en otro móvil también se activa la sincronización.';
 
   @override
-  String get syncSettingsStatusOff => 'Not syncing';
+  String get syncSettingsStatusOff => 'Sin sincronizar';
 
   @override
-  String get syncSettingsStatusProblem => 'Could not reach your server';
+  String get syncSettingsStatusProblem => 'No se pudo acceder a tu servidor';
 
   @override
-  String get syncSettings => 'Sync settings between devices';
+  String get syncSettings => 'Sincronizar ajustes entre dispositivos';
 
   @override
-  String get syncSettingsExtras => 'Also sync';
+  String get syncSettingsExtras => 'Sincronizar también';
 
   @override
-  String get syncSettingsIncludeLook => 'Theme and look';
+  String get syncSettingsIncludeLook => 'Tema y apariencia';
 
   @override
   String get syncSettingsIncludeLookSub =>
-      'Turn off to keep this device\'s own theme, colors and card background';
+      'Desactívalo para que este dispositivo conserve su tema, colores y fondo de tarjetas';
 
   @override
-  String get syncSettingsIncludeRmab => 'ReadMeABook settings';
+  String get syncSettingsIncludeRmab => 'Ajustes de ReadMeABook';
 
   @override
   String get syncSettingsIncludeRmabSub =>
-      'Puts your ReadMeABook API token in the synced file';
+      'Incluye tu token API de ReadMeABook en el archivo sincronizado';
 
   @override
   String get syncSettingsSubtitle =>
-      'Keep your settings in step through your own WebDAV server';
+      'Mantén tus ajustes iguales con tu propio servidor WebDAV';
 
   @override
-  String get syncSettingsEnable => 'Sync settings';
+  String get syncSettingsEnable => 'Sincronizar ajustes';
 
   @override
-  String get syncSettingsServerUrl => 'WebDAV folder URL';
+  String get syncSettingsServerUrl => 'URL de carpeta WebDAV';
 
   @override
   String get syncSettingsServerUrlHint =>
       'https://cloud.example.com/remote.php/dav/files/you/Absorb';
 
   @override
-  String get syncSettingsUsername => 'Username';
+  String get syncSettingsUsername => 'Nombre de usuario';
 
   @override
-  String get syncSettingsPassword => 'Password';
+  String get syncSettingsPassword => 'Contraseña';
 
   @override
-  String get syncSettingsHeaders => 'Custom headers (optional)';
+  String get syncSettingsHeaders => 'Cabeceras personalizadas (opcional)';
 
   @override
   String get syncSettingsHeadersHint =>
-      'One per line, like CF-Access-Client-Id: abc123';
+      'Una por línea, p. ej. CF-Access-Client-Id: abc123';
 
   @override
-  String get syncSettingsTest => 'Test connection';
+  String get syncSettingsTest => 'Probar conexión';
 
   @override
-  String get syncSettingsHoldToUpload => 'Hold to upload now';
+  String get syncSettingsHoldToUpload => 'Mantén pulsado para subir ya';
 
   @override
-  String get syncSettingsUploadNow => 'Upload now';
+  String get syncSettingsUploadNow => 'Subir ahora';
 
   @override
-  String get syncSettingsDownloadNow => 'Download now';
+  String get syncSettingsDownloadNow => 'Descargar ahora';
 
   @override
-  String get syncSettingsOk => 'Connected';
+  String get syncSettingsOk => 'Conectado';
 
   @override
-  String get syncSettingsNoRemote => 'Connected - nothing synced yet';
+  String get syncSettingsNoRemote => 'Conectado: aún no hay nada sincronizado';
 
   @override
-  String get syncSettingsAuthFailed => 'Wrong username or password';
+  String get syncSettingsAuthFailed => 'Usuario o contraseña incorrectos';
 
   @override
-  String get syncSettingsNetworkError => 'Could not reach that address';
+  String get syncSettingsNetworkError => 'No se pudo acceder a esa dirección';
 
   @override
   String get syncSettingsNotConfigured =>
-      'Fill in the address, username and password first';
+      'Rellena antes la dirección, el usuario y la contraseña';
 
   @override
-  String get syncSettingsTooLarge => 'Your settings are too big to sync';
+  String get syncSettingsTooLarge =>
+      'Tus ajustes son demasiado grandes para sincronizar';
 
   @override
-  String get syncSettingsUploaded => 'Settings uploaded';
+  String get syncSettingsUploaded => 'Ajustes subidos';
 
   @override
-  String get syncSettingsApplied => 'Settings updated from your other device';
+  String get syncSettingsApplied =>
+      'Ajustes actualizados desde tu otro dispositivo';
 
   @override
   String syncSettingsAppliedCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count settings updated from your other device',
-      one: '1 setting updated from your other device',
+      other: '$count ajustes actualizados desde tu otro dispositivo',
+      one: '1 ajuste actualizado desde tu otro dispositivo',
     );
     return '$_temp0';
   }
 
   @override
-  String get syncSettingsUpToDate => 'Already up to date';
+  String get syncSettingsUpToDate => 'Ya está al día';
 
   @override
   String syncSettingsLastSynced(String when) {
-    return 'Last synced $when';
+    return 'Última sincronización: $when';
   }
 
   @override
-  String get syncSettingsNever => 'Not synced yet';
+  String get syncSettingsNever => 'Aún sin sincronizar';
 
   @override
   String navHoldPickTitle(String tab) {
-    return 'Holding $tab will...';
+    return 'Al mantener pulsado $tab...';
   }
 
   @override
   String get navHoldPickBody =>
-      'Choose what a long press on this tab does. You can change it later in Settings.';
+      'Elige qué hace una pulsación larga en esta pestaña. Puedes cambiarlo después en Ajustes.';
 
   @override
-  String get navHoldSettingTitle => 'Tab hold shortcuts';
+  String get navHoldSettingTitle => 'Atajos de pulsación larga';
 
   @override
-  String get navHoldSettingSubtitle => 'What holding each tab does';
+  String get navHoldSettingSubtitle =>
+      'Qué hace la pulsación larga en cada pestaña';
 
   @override
-  String get navHoldAskNextTime => 'Ask next time';
+  String get navHoldAskNextTime => 'Preguntar la próxima vez';
 
   @override
-  String get navHoldNothing => 'Nothing';
+  String get navHoldNothing => 'Nada';
 
   @override
-  String get navHoldPlayPause => 'Play / pause';
+  String get navHoldPlayPause => 'Reproducir / pausar';
 
   @override
-  String get navHoldOfflineMode => 'Offline mode';
+  String get navHoldOfflineMode => 'Modo sin conexión';
 
   @override
-  String get navHoldOfflineOn => 'Offline mode on';
+  String get navHoldOfflineOn => 'Modo sin conexión activado';
 
   @override
-  String get navHoldOfflineOff => 'Offline mode off';
+  String get navHoldOfflineOff => 'Modo sin conexión desactivado';
 
   @override
-  String get navHoldMenu => 'Always show menu';
+  String get navHoldMenu => 'Mostrar siempre el menú';
 
   @override
-  String get navHoldStop => 'Stop playback';
+  String get navHoldStop => 'Detener reproducción';
 
   @override
-  String get navHoldRmabSearch => 'ReadMeABook search';
+  String get navHoldRmabSearch => 'Búsqueda en ReadMeABook';
 
   @override
-  String get navHoldRmabRequests => 'My book requests';
+  String get navHoldRmabRequests => 'Mis peticiones de libros';
 
   @override
-  String get navHoldRmabWeb => 'ReadMeABook site';
+  String get navHoldRmabWeb => 'Web de ReadMeABook';
 
   @override
-  String get navHoldAdd => 'Add';
+  String get navHoldAdd => 'Añadir';
 
   @override
-  String get navHoldMoveLeft => 'Move left';
+  String get navHoldMoveLeft => 'Mover a la izquierda';
 
   @override
-  String get navHoldMoveRight => 'Move right';
+  String get navHoldMoveRight => 'Mover a la derecha';
 
   @override
-  String get navHoldRemoveFromMenu => 'Remove from menu';
+  String get navHoldRemoveFromMenu => 'Quitar del menú';
 
   @override
-  String get navHoldEditHint => 'Hold an item to move or remove it';
+  String get navHoldEditHint =>
+      'Mantén pulsado un elemento para moverlo o quitarlo';
 
   @override
-  String get navHoldResetMenu => 'Reset the hold menu items';
+  String get navHoldResetMenu => 'Restablecer el menú';
 
   @override
-  String get navHoldMenuReset => 'Menu items reset';
+  String get navHoldMenuReset => 'Menú restablecido';
 
   @override
-  String get bookStatsAction => 'Listening stats';
+  String get bookStatsAction => 'Estadísticas de escucha';
 
   @override
-  String get bookStatsYou => 'You';
+  String get bookStatsYou => 'Tú';
 
   @override
-  String get bookStatsEveryone => 'Everyone';
+  String get bookStatsEveryone => 'Todos';
 
   @override
-  String get bookStatsListened => 'Time listened';
+  String get bookStatsListened => 'Tiempo escuchado';
 
   @override
-  String get bookStatsSessions => 'Sessions';
+  String get bookStatsSessions => 'Sesiones';
 
   @override
-  String get bookStatsFirst => 'First listened';
+  String get bookStatsFirst => 'Primera escucha';
 
   @override
-  String get bookStatsLast => 'Last listened';
+  String get bookStatsLast => 'Última escucha';
 
   @override
-  String get bookStatsListeners => 'People who started it';
+  String get bookStatsListeners => 'Personas que lo empezaron';
 
   @override
-  String get bookStatsFinishedCount => 'People who finished it';
+  String get bookStatsFinishedCount => 'Personas que lo terminaron';
 
   @override
-  String get bookStatsTotalTime => 'Time listened by everyone';
+  String get bookStatsTotalTime => 'Tiempo escuchado entre todos';
 
   @override
-  String get bookStatsNobody => 'Nobody has started this yet';
+  String get bookStatsNobody => 'Aún no lo ha empezado nadie';
 
   @override
-  String get bookStatsScanning =>
-      'Scanning through sessions, this could take a while...';
+  String get bookStatsScanning => 'Revisando sesiones, puede tardar un poco...';
 
   @override
   String bookStatsScanningCount(int done, int total) {
-    return 'Scanning through sessions, $done of $total people...';
+    return 'Revisando sesiones, $done de $total personas...';
   }
 
   @override
   String bookStatsLastChecked(String when) {
-    return 'Checked $when';
+    return 'Comprobado $when';
   }
 
   @override
-  String get activityYourReading => 'Your reading';
+  String get activityYourReading => 'Tu lectura';
 
   @override
-  String get activityYourListening => 'Your listening';
+  String get activityYourListening => 'Tu escucha';
 
   @override
   String activityLastRead(String when) {
-    return 'Last read $when';
+    return 'Última lectura: $when';
   }
 
   @override
   String activityLastListened(String when) {
-    return 'Last listened $when';
+    return 'Última escucha: $when';
   }
 
   @override
-  String get activityNotStarted => 'Not started';
+  String get activityNotStarted => 'Sin empezar';
 
   @override
-  String get activityNoReading => 'No reading sessions yet';
+  String get activityNoReading => 'Aún no hay sesiones de lectura';
 
   @override
-  String get activityTime => 'Time';
+  String get activityTime => 'Tiempo';
 
   @override
-  String get activityAverage => 'Avg';
+  String get activityAverage => 'Media';
 
   @override
-  String get activityProgress => 'Progress';
+  String get activityProgress => 'Progreso';
 
   @override
   String activityReached(String percent) {
-    return '$percent reached';
+    return 'Alcanzado: $percent';
   }
 
   @override
-  String get readingLogTitle => 'Reading log';
+  String get readingLogTitle => 'Registro de lectura';
 
   @override
-  String get readingLogTotalTime => 'Total time';
+  String get readingLogTotalTime => 'Tiempo total';
 
   @override
-  String get readingLogAverageSession => 'Average session';
+  String get readingLogAverageSession => 'Sesión media';
 
   @override
-  String get readingLogActiveDays => 'Active days';
+  String get readingLogActiveDays => 'Días activos';
 
   @override
   String readingLogActiveDaysOf(int active, int total) {
-    return '$active of $total';
+    return '$active de $total';
   }
 
   @override
-  String get readingLogPace => 'Pace';
+  String get readingLogPace => 'Ritmo';
 
   @override
   String readingLogPacePerHour(String percent) {
@@ -11871,169 +11986,169 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get readingLogLastRead => 'Last read';
+  String get readingLogLastRead => 'Última lectura';
 
   @override
-  String get readingLogStarted => 'Started';
+  String get readingLogStarted => 'Empezado';
 
   @override
-  String get readingLogFinished => 'Finished';
+  String get readingLogFinished => 'Terminado';
 
   @override
-  String get readingLogNotSet => 'Not set';
+  String get readingLogNotSet => 'Sin definir';
 
   @override
   String readingLogLeftMinutes(int m) {
-    return 'About ${m}m to finish';
+    return 'Unos $m min para terminar';
   }
 
   @override
   String readingLogLeftHours(int h) {
-    return 'About ${h}h to finish';
+    return 'Unas $h h para terminar';
   }
 
   @override
   String readingLogLeftHoursMinutes(int h, int m) {
-    return 'About ${h}h ${m}m to finish';
+    return 'Unas $h h $m min para terminar';
   }
 
   @override
-  String get readingLogLeftMax => 'Over 99h to finish';
+  String get readingLogLeftMax => 'Más de 99 h para terminar';
 
   @override
   String readingLogUpOnLastWeek(int percent) {
-    return 'Up $percent% on the week before';
+    return '$percent% más que la semana anterior';
   }
 
   @override
   String readingLogDownOnLastWeek(int percent) {
-    return 'Down $percent% on the week before';
+    return '$percent% menos que la semana anterior';
   }
 
   @override
-  String get readingLogNewThisWeek => 'New this week';
+  String get readingLogNewThisWeek => 'Nuevo esta semana';
 
   @override
-  String get readingLogSameAsLastWeek => 'Same as the week before';
+  String get readingLogSameAsLastWeek => 'Igual que la semana anterior';
 
   @override
-  String get readingLogQuietTwoWeeks => 'Nothing in the last two weeks';
+  String get readingLogQuietTwoWeeks => 'Nada en las últimas dos semanas';
 
   @override
-  String get readingLogWhereYouRead => 'Where you read it';
+  String get readingLogWhereYouRead => 'Dónde lo leíste';
 
   @override
-  String get readingLogSourceIos => 'iOS app';
+  String get readingLogSourceIos => 'App de iOS';
 
   @override
-  String get readingLogSourceAndroid => 'Android app';
+  String get readingLogSourceAndroid => 'App de Android';
 
   @override
-  String get readingLogChartTitle => 'Progress over time';
+  String get readingLogChartTitle => 'Progreso en el tiempo';
 
   @override
-  String get readingLogChartPosition => 'Position reached';
+  String get readingLogChartPosition => 'Posición alcanzada';
 
   @override
-  String get readingLogChartMinutes => 'Minutes';
+  String get readingLogChartMinutes => 'Minutos';
 
   @override
-  String get readingLogRecords => 'Records';
+  String get readingLogRecords => 'Récords';
 
   @override
-  String get readingLogLongestSession => 'Longest session';
+  String get readingLogLongestSession => 'Sesión más larga';
 
   @override
-  String get readingLogBestDay => 'Best day';
+  String get readingLogBestDay => 'Mejor día';
 
   @override
-  String get readingLogLongestStreak => 'Longest streak';
+  String get readingLogLongestStreak => 'Racha más larga';
 
   @override
   String readingLogStreakDays(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count days',
-      one: '1 day',
+      other: '$count días',
+      one: '1 día',
     );
     return '$_temp0';
   }
 
   @override
-  String get readingLogJumpedBack => 'Jumped back';
+  String get readingLogJumpedBack => 'Saltos atrás';
 
   @override
   String readingLogJumpedBackTimes(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count times',
-      one: '1 time',
+      other: '$count veces',
+      one: '1 vez',
     );
     return '$_temp0';
   }
 
   @override
-  String get readingLogFirstOpened => 'First opened';
+  String get readingLogFirstOpened => 'Abierto por primera vez';
 
   @override
-  String get readingLogAttempts => 'Attempts';
+  String get readingLogAttempts => 'Intentos';
 
   @override
   String readingLogAttempt(int index) {
-    return 'Attempt $index';
+    return 'Intento $index';
   }
 
   @override
   String readingLogAttemptBegan(int index) {
-    return 'Attempt $index began';
+    return 'Empezó el intento $index';
   }
 
   @override
-  String get readingLogOutcomeCompleted => 'Completed';
+  String get readingLogOutcomeCompleted => 'Completado';
 
   @override
-  String get readingLogOutcomeSkimmed => 'Skimmed';
+  String get readingLogOutcomeSkimmed => 'Hojeado';
 
   @override
-  String get readingLogOutcomeAbandoned => 'Abandoned';
+  String get readingLogOutcomeAbandoned => 'Abandonado';
 
   @override
-  String get readingLogOutcomeInProgress => 'In progress';
+  String get readingLogOutcomeInProgress => 'En curso';
 
   @override
   String readingLogSpanRange(String from, String to) {
-    return '$from to $to';
+    return 'De $from a $to';
   }
 
   @override
   String readingLogSpanSince(String from) {
-    return 'Since $from';
+    return 'Desde $from';
   }
 
   @override
   String readingLogSpanEnded(String to) {
-    return 'Ended $to';
+    return 'Terminó $to';
   }
 
   @override
-  String get readingLogSpanUnknown => 'No dates recorded';
+  String get readingLogSpanUnknown => 'Sin fechas registradas';
 
   @override
   String readingLogSessionCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count sessions',
-      one: '1 session',
+      other: '$count sesiones',
+      one: '1 sesión',
     );
     return '$_temp0';
   }
 
   @override
   String readingLogShowing(int shown, int total) {
-    return '$shown of $total';
+    return '$shown de $total';
   }
 
   @override
@@ -12041,96 +12156,96 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count days without reading',
-      one: '1 day without reading',
+      other: '$count días sin leer',
+      one: '1 día sin leer',
     );
     return '$_temp0';
   }
 
   @override
-  String get readingLogEmpty => 'No sessions recorded yet';
+  String get readingLogEmpty => 'Aún no hay sesiones registradas';
 
   @override
   String get readingLogEmptyHint =>
-      'Sessions show up here as you read or listen, from any app or device that syncs with BookOrbit.';
+      'Las sesiones aparecen aquí según lees o escuchas, desde cualquier app o dispositivo que sincronice con BookOrbit.';
 
   @override
-  String get readingLogNoMatches => 'No sessions in this range';
+  String get readingLogNoMatches => 'No hay sesiones en este periodo';
 
   @override
-  String get readingLogAllTime => 'All time';
+  String get readingLogAllTime => 'Desde siempre';
 
   @override
-  String get readingLogLast30 => 'Last 30 days';
+  String get readingLogLast30 => 'Últimos 30 días';
 
   @override
-  String get readingLogLast90 => 'Last 90 days';
+  String get readingLogLast90 => 'Últimos 90 días';
 
   @override
-  String get readingLogThisYear => 'This year';
+  String get readingLogThisYear => 'Este año';
 
   @override
-  String get readingLogAllFormats => 'All formats';
+  String get readingLogAllFormats => 'Todos los formatos';
 
   @override
-  String get readingLogSortBy => 'Sort by';
+  String get readingLogSortBy => 'Ordenar por';
 
   @override
-  String get readingLogSortDay => 'Day';
+  String get readingLogSortDay => 'Día';
 
   @override
-  String get readingLogSortLength => 'Length';
+  String get readingLogSortLength => 'Duración';
 
   @override
-  String get readingLogSortChange => 'Change';
+  String get readingLogSortChange => 'Cambio';
 
   @override
-  String get readingLogSortReached => 'Reached';
+  String get readingLogSortReached => 'Alcanzado';
 
   @override
-  String get readingLogNewestFirst => 'Newest first';
+  String get readingLogNewestFirst => 'Más recientes primero';
 
   @override
-  String get readingLogOldestFirst => 'Oldest first';
+  String get readingLogOldestFirst => 'Más antiguas primero';
 
   @override
-  String get readingLogMostFirst => 'Most first';
+  String get readingLogMostFirst => 'De mayor a menor';
 
   @override
-  String get readingLogLeastFirst => 'Least first';
+  String get readingLogLeastFirst => 'De menor a mayor';
 
   @override
-  String get readingLogDeleteTitle => 'Delete this session?';
+  String get readingLogDeleteTitle => '¿Borrar esta sesión?';
 
   @override
   String get readingLogDeleteBody =>
-      'It comes off the book\'s reading log and your stats on BookOrbit.';
+      'Se quitará del registro de lectura del libro y de tus estadísticas en BookOrbit.';
 
   @override
-  String get readingLogDeleteFailed => 'Couldn\'t delete the session';
+  String get readingLogDeleteFailed => 'No se pudo borrar la sesión';
 
   @override
-  String get readingLogLoadFailed => 'Couldn\'t load the reading log';
+  String get readingLogLoadFailed => 'No se pudo cargar el registro de lectura';
 
   @override
-  String get navHoldServerScan => 'Server scan';
+  String get navHoldServerScan => 'Escaneo del servidor';
 
   @override
-  String get navHoldScanAll => 'Scan all libraries';
+  String get navHoldScanAll => 'Escanear todas las bibliotecas';
 
   @override
   String navHoldScanLibrary(String name) {
-    return 'Scan $name';
+    return 'Escanear $name';
   }
 
   @override
-  String get navHoldScanStarted => 'Scan started';
+  String get navHoldScanStarted => 'Escaneo iniciado';
 
   @override
-  String get navHoldScanFailed => 'Could not start the scan';
+  String get navHoldScanFailed => 'No se pudo iniciar el escaneo';
 
   @override
-  String get navHoldAdminLogs => 'Server logs';
+  String get navHoldAdminLogs => 'Registros del servidor';
 
   @override
   String navHoldAdminPage(String page) {
@@ -12138,781 +12253,786 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get navHoldNothingPlaying => 'Nothing to play yet';
+  String get navHoldNothingPlaying => 'Aún no hay nada que reproducir';
 
   @override
-  String get navHoldReadBook => 'Read current book';
+  String get navHoldReadBook => 'Leer el libro actual';
 
   @override
-  String get navHoldBookDetails => 'Current book details';
+  String get navHoldBookDetails => 'Detalles del libro actual';
 
   @override
-  String get syncSourceTitle => 'Which copy should sync keep?';
+  String get syncSourceTitle => '¿Qué copia debe conservar la sincronización?';
 
   @override
   String get syncSourceBody =>
-      'This backup turned settings sync on. Use the server\'s last sync, or make this backup the source of truth? Choosing the backup replaces the copy on the server for all your synced devices.';
+      'Esta copia de seguridad activó la sincronización de ajustes. ¿Usar la última sincronización del servidor o tomar esta copia como referencia? Si eliges la copia, se sustituye la del servidor en todos tus dispositivos sincronizados.';
 
   @override
-  String get syncSourceUseServer => 'Server\'s last sync';
+  String get syncSourceUseServer => 'La del servidor';
 
   @override
-  String get syncSourceUseBackup => 'This backup';
+  String get syncSourceUseBackup => 'Esta copia';
 
   @override
   String get syncSettingsWhatTravels =>
-      'Your preferences, per-book speeds, home layout, Absorbing order, notes and ebook highlights travel. Logins, download folders, auto-download switches, reader looks and anything not yet sent to your server stay on this device.';
+      'Se sincronizan tus preferencias, velocidades por libro, diseño de inicio, orden de En curso, notas y subrayados del ebook. Los accesos, carpetas de descarga, descargas automáticas, estilos del lector y lo que aún no se haya enviado al servidor se quedan en este dispositivo.';
 
   @override
   String get syncSettingsDownloadWarnTitle =>
-      'Replace this device\'s settings?';
+      '¿Sustituir los ajustes de este dispositivo?';
 
   @override
   String get syncSettingsDownloadWarnBody =>
-      'The synced copy will overwrite the settings on this device.';
+      'La copia sincronizada sobrescribirá los ajustes de este dispositivo.';
 
   @override
-  String get syncSettingsDownloadWarnConfirm => 'Replace';
+  String get syncSettingsDownloadWarnConfirm => 'Sustituir';
 
   @override
-  String get syncFirstTitle => 'Your server already has settings';
+  String get syncFirstTitle => 'Tu servidor ya tiene ajustes';
 
   @override
   String get syncFirstBody =>
-      'Another device has synced settings for this account. Download them to this device, or replace them with the settings on this device? Replacing changes them on every synced device.';
+      'Otro dispositivo ha sincronizado ajustes de esta cuenta. ¿Descargarlos aquí o sustituirlos por los de este dispositivo? Sustituirlos los cambia en todos los dispositivos sincronizados.';
 
   @override
-  String get syncFirstDownload => 'Download';
+  String get syncFirstDownload => 'Descargar';
 
   @override
-  String get syncFirstUseDevice => 'Use this device';
+  String get syncFirstUseDevice => 'Usar este dispositivo';
 
   @override
-  String get syncHistoryTitle => 'Earlier settings';
+  String get syncHistoryTitle => 'Ajustes anteriores';
 
   @override
   String get syncHistoryBody =>
-      'This device keeps its settings from before a sync changed them, so you can go back. Lists, notes and highlights are not included.';
+      'Este dispositivo guarda sus ajustes de antes de que una sincronización los cambiara, para que puedas volver. No incluye listas, notas ni subrayados.';
 
   @override
-  String get syncHistoryKeep => 'Copies to keep';
+  String get syncHistoryKeep => 'Copias a conservar';
 
   @override
-  String get syncHistoryEmpty => 'Nothing kept yet';
+  String get syncHistoryEmpty => 'Aún no hay copias';
 
   @override
-  String get syncHistoryBeforeSync => 'Before a sync';
+  String get syncHistoryBeforeSync => 'Antes de sincronizar';
 
   @override
-  String get syncHistoryBeforeDownload => 'Before a download';
+  String get syncHistoryBeforeDownload => 'Antes de descargar';
 
   @override
-  String get syncHistoryBeforeGoBack => 'Before going back';
+  String get syncHistoryBeforeGoBack => 'Antes de volver atrás';
 
   @override
-  String get syncHistoryGoBack => 'Go back';
+  String get syncHistoryGoBack => 'Volver';
 
   @override
-  String get syncHistoryGoBackTitle => 'Go back to these settings?';
+  String get syncHistoryGoBackTitle => '¿Volver a estos ajustes?';
 
   @override
   String syncHistoryGoBackBody(String when) {
-    return 'This device goes back to its settings from $when. Your other devices get them on their next sync.';
+    return 'Este dispositivo vuelve a sus ajustes de $when. Los demás los recibirán en su próxima sincronización.';
   }
 
   @override
-  String get syncHistoryRestored => 'Settings restored';
+  String get syncHistoryRestored => 'Ajustes restaurados';
 
   @override
-  String get readerCopied => 'Copied to clipboard';
+  String get readerCopied => 'Copiado al portapapeles';
 
   @override
-  String get dictionaryNotFound => 'No definition found for this word.';
+  String get dictionaryNotFound => 'No hay definición para esta palabra.';
 
   @override
   String get dictionaryError =>
-      'Couldn\'t reach the dictionary. Check your connection.';
+      'No se pudo acceder al diccionario. Revisa tu conexión.';
 
   @override
-  String get dictionaryRetry => 'Retry';
+  String get dictionaryRetry => 'Reintentar';
 
   @override
-  String get dictionarySearchWeb => 'Search the web';
+  String get dictionarySearchWeb => 'Buscar en la web';
 
   @override
-  String get readerTooltipCopy => 'Copy';
+  String get readerTooltipCopy => 'Copiar';
 
   @override
-  String get readerTooltipSearch => 'Search';
+  String get readerTooltipSearch => 'Buscar';
 
   @override
-  String get readerTooltipDefine => 'Define';
+  String get readerTooltipDefine => 'Definir';
 
   @override
-  String get readerTooltipTranslate => 'Translate';
+  String get readerTooltipTranslate => 'Traducir';
 
   @override
-  String get readerSearchHint => 'Search this book…';
+  String get readerSearchHint => 'Buscar en este libro…';
 
   @override
   String readerSearchMatches(int count, String query) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count matches for \"$query\"',
-      one: '$count match for \"$query\"',
+      other: '$count coincidencias de \"$query\"',
+      one: '$count coincidencia de \"$query\"',
     );
     return '$_temp0';
   }
 
   @override
-  String get readerSearchEmpty => 'Type a word or phrase and tap search.';
+  String get readerSearchEmpty => 'Escribe una palabra o frase y toca buscar.';
 
   @override
   String readerSearchNoResults(String query) {
-    return 'No matches for \"$query\".';
+    return 'No hay coincidencias de \"$query\".';
   }
 
   @override
-  String get transcriptionTitle => 'Transcription';
+  String get transcriptionTitle => 'Transcripción';
 
   @override
   String get transcriptionAdvancedSubtitle =>
-      'For transcribing bookmarks and finding your spot between audiobook and ebook';
+      'Para transcribir marcadores y encontrar tu punto entre audiolibro y ebook';
 
   @override
-  String get transcriptionEnable => 'Enable transcription';
+  String get transcriptionEnable => 'Activar transcripción';
 
   @override
   String get transcriptionEnableSubtitle =>
-      'Adds Transcribe to bookmarks, Find position in ebook to the player, and Find in audiobook to the reader';
+      'Añade Transcribir a los marcadores, Buscar posición en ebook al reproductor y Buscar en audiolibro al lector';
 
   @override
   String get transcriptionDisclaimer =>
-      'Runs entirely on your device, nothing is sent anywhere. It uses extra battery and processing while it works, and only downloaded books can be transcribed.';
+      'Funciona por completo en tu dispositivo, no se envía nada. Gasta más batería y procesador mientras trabaja, y solo se pueden transcribir libros descargados.';
 
   @override
   String get transcriptionNeedModelHint =>
-      'Download a model below to start transcribing.';
+      'Descarga un modelo abajo para empezar a transcribir.';
 
   @override
-  String get transcriptionModelSection => 'Models';
+  String get transcriptionModelSection => 'Modelos';
 
   @override
   String get transcriptionModelTiny => 'Tiny';
 
   @override
   String get transcriptionModelTinyDesc =>
-      'Quickest, less accurate. About 31 MB.';
+      'El más rápido, menos preciso. Unos 31 MB.';
 
   @override
   String get transcriptionModelBase => 'Base';
 
   @override
-  String get transcriptionModelBaseDesc => 'A good middle ground. About 57 MB.';
+  String get transcriptionModelBaseDesc => 'Un buen término medio. Unos 57 MB.';
 
   @override
   String get transcriptionModelSmall => 'Small';
 
   @override
   String get transcriptionModelSmallDesc =>
-      'Slower but most accurate - best on a high-end phone. About 182 MB.';
+      'Más lento pero el más preciso; ideal en un móvil de gama alta. Unos 182 MB.';
 
   @override
   String get transcriptionAutoHint =>
-      'With more than one downloaded, each job picks between them. Books with an ebook get the quickest one, since the exact words come from the ebook anyway. Books without one get the most accurate - except read along, which stays below Small so it can keep up with the narration.';
+      'Con varios descargados, cada tarea elige entre ellos. Los libros con ebook usan el más rápido, porque las palabras exactas salen del ebook. Los que no tienen usan el más preciso, salvo Leer a la vez, que se queda por debajo de Small para seguir el ritmo de la narración.';
 
   @override
-  String get transcriptionDownload => 'Download';
+  String get transcriptionDownload => 'Descargar';
 
   @override
   String get transcriptionDownloadFailed =>
-      'Download failed. Check your connection and try again.';
+      'Error en la descarga. Revisa la conexión y vuelve a probar.';
 
   @override
-  String get transcribe => 'Transcribe';
+  String get transcribe => 'Transcribir';
 
   @override
-  String get transcribing => 'Transcribing...';
+  String get transcribing => 'Transcribiendo...';
 
   @override
-  String get transcriptionResultTitle => 'Transcript';
+  String get transcriptionResultTitle => 'Transcripción';
 
   @override
-  String get transcriptionSaveToNote => 'Save to note';
+  String get transcriptionSaveToNote => 'Guardar en la nota';
 
   @override
-  String get transcriptionSavedToNote => 'Saved to bookmark note';
+  String get transcriptionSavedToNote => 'Guardado en la nota del marcador';
 
   @override
   String get transcriptionDisabledHint =>
-      'Turn on bookmark transcription in Settings, under Advanced.';
+      'Activa la transcripción de marcadores en Ajustes, en Avanzado.';
 
   @override
   String get transcriptionNoModelDownloaded =>
-      'Download a transcription model in Settings first.';
+      'Descarga antes un modelo de transcripción en Ajustes.';
 
   @override
   String get transcriptionNotDownloadedBook =>
-      'Download this book or connect to your server to transcribe it.';
+      'Descarga este libro o conéctate al servidor para transcribirlo.';
 
   @override
   String get transcriptionNoMetadataMsg =>
-      'Can\'t locate this spot in the download. Try re-downloading the book.';
+      'No se localiza este punto en la descarga. Prueba a descargar el libro de nuevo.';
 
   @override
   String get transcriptionBusyMsg =>
-      'Already transcribing something. Give it a moment.';
+      'Ya se está transcribiendo algo. Espera un momento.';
 
   @override
-  String get transcriptionEmptyMsg => 'No speech was found at this spot.';
+  String get transcriptionEmptyMsg => 'No se ha detectado voz en este punto.';
 
   @override
   String get transcriptionFailedMsg =>
-      'Couldn\'t transcribe this spot. Please try again.';
+      'No se pudo transcribir este punto. Vuelve a probar.';
 
   @override
-  String get transcriptionPlaySnippet => 'Listen';
+  String get transcriptionPlaySnippet => 'Escuchar';
 
   @override
-  String get transcriptionPauseSnippet => 'Pause';
+  String get transcriptionPauseSnippet => 'Pausar';
 
   @override
   String get transcriptionIntroBody =>
-      'This listens to the chosen amount of audio, starting just before the bookmark, and turns it into text on your device. Longer clips take longer, and transcription isn\'t 100% accurate. The text is saved into the bookmark\'s note when it\'s done, ready to fix up or share.';
+      'Escucha la cantidad de audio elegida, empezando justo antes del marcador, y la convierte en texto en tu dispositivo. Los clips largos tardan más y la transcripción no es 100% precisa. Al terminar, el texto se guarda en la nota del marcador, listo para corregir o compartir.';
 
   @override
   String get transcriptionUseEbookText =>
-      'Use the ebook\'s exact text when it can be matched';
+      'Usar el texto exacto del ebook si coincide';
 
   @override
-  String get lyricsMode => 'Live transcript';
+  String get lyricsMode => 'Transcripción en directo';
 
   @override
-  String get lyricsListeningAhead => 'Listening ahead...';
+  String get lyricsListeningAhead => 'Escuchando por adelantado...';
 
   @override
-  String get lyricsFindingWords => 'Opening the book...';
+  String get lyricsFindingWords => 'Abriendo el libro...';
 
   @override
   String get lyricsAudioUnreadable =>
-      'Live transcript stopped. Couldn\'t load this book\'s audio.';
+      'Transcripción en directo detenida. No se pudo cargar el audio del libro.';
 
   @override
-  String get lyricsNoWords => 'Couldn\'t load the words for this book';
+  String get lyricsNoWords => 'No se pudo cargar el texto de este libro';
 
   @override
-  String get cardShowCover => 'Cover';
+  String get cardShowCover => 'Portada';
 
   @override
-  String get lyricsDisplaySection => 'Live transcript';
+  String get lyricsDisplaySection => 'Transcripción en directo';
 
   @override
-  String get lyricsFontSize => 'Line size';
+  String get lyricsFontSize => 'Tamaño de línea';
 
   @override
   String get readAlongSettingsSubtitle =>
-      'What it needs, and how the words look';
+      'Qué necesita y cómo se ven las palabras';
 
   @override
-  String get readAlongNeedsOne => 'Read along needs one of these';
+  String get readAlongNeedsOne => 'Leer a la vez necesita uno de estos';
 
   @override
-  String get readAlongNeedsThis => 'Read along needs this';
+  String get readAlongNeedsThis => 'Leer a la vez necesita esto';
 
   @override
-  String get readAlongNeedsEpub => 'A read aloud EPUB';
+  String get readAlongNeedsEpub => 'Un EPUB con narración';
 
   @override
   String get readAlongNeedsEpubHint =>
-      'The narration and its timing are already in the book, so there is nothing to set up.';
+      'La narración y sus tiempos ya están en el libro, no hay que configurar nada.';
 
   @override
-  String get readAlongNeedsWhisper => 'Transcription';
+  String get readAlongNeedsWhisper => 'Transcripción';
 
   @override
   String get readAlongNeedsWhisperHint =>
-      'For other audiobooks, Whisper listens along and writes out the words on this device.';
+      'En otros audiolibros, Whisper escucha a la vez y escribe las palabras en este dispositivo.';
 
   @override
-  String get readAlongWhisperReady => 'Ready';
+  String get readAlongWhisperReady => 'Listo';
 
   @override
-  String get readAlongWhisperSetUp => 'Set up';
+  String get readAlongWhisperSetUp => 'Configurar';
 
   @override
-  String get readAlongOpens => 'Read along opens';
+  String get readAlongOpens => 'Leer a la vez se abre';
 
   @override
   String get readAlongOpensHint =>
-      'The card shows the words in place of the cover while you listen. The reader opens the whole ebook.';
+      'La tarjeta muestra las palabras en lugar de la portada mientras escuchas. El lector abre el ebook completo.';
 
   @override
-  String get readAlongOpensCard => 'On the card';
+  String get readAlongOpensCard => 'En la tarjeta';
 
   @override
-  String get readAlongOpensReader => 'In the reader';
+  String get readAlongOpensReader => 'En el lector';
 
   @override
   String get lyricsBatteryInfo =>
-      'Transcribing while you listen uses extra battery and processing. On phones with slower processors, lines can take longer to appear.';
+      'Transcribir mientras escuchas gasta más batería y procesador. En móviles lentos las líneas pueden tardar más en aparecer.';
 
   @override
-  String get lyricsClearCache => 'Clear transcript cache';
+  String get lyricsClearCache => 'Borrar caché de transcripciones';
 
   @override
   String lyricsClearCacheHint(String size) {
-    return '$size of saved transcript lines. Cleared books and episodes are transcribed again as you listen.';
+    return '$size de líneas transcritas guardadas. Los libros y episodios borrados se vuelven a transcribir al escucharlos.';
   }
 
   @override
   String get lyricsClearCacheConfirm =>
-      'Delete the saved transcripts for every book and episode? They rebuild automatically as you listen.';
+      '¿Borrar las transcripciones guardadas de todos los libros y episodios? Se regeneran solas al escuchar.';
 
   @override
-  String get lyricsCacheCleared => 'Transcript cache cleared';
+  String get lyricsCacheCleared => 'Caché de transcripciones borrada';
 
   @override
   String get lyricsIntroBody =>
-      'This listens a little ahead of the narration and shows each line as it is spoken, transcribed on your phone - nothing leaves the device. After turning it on, hold off on pressing play for a few seconds while it gets ahead. The transcript appears once its head start is ready, and starting paused gives it the smoothest run. It uses extra battery and processing while it runs.';
+      'Escucha un poco por delante de la narración y muestra cada línea al pronunciarse, transcrita en tu móvil: nada sale del dispositivo. Tras activarlo, espera unos segundos antes de reproducir para que tome ventaja. La transcripción aparece cuando la tiene, y empezar en pausa da el resultado más fluido. Gasta más batería y procesador mientras funciona.';
 
   @override
   String lyricsBuildingLead(String percent) {
-    return 'Getting ahead of the narration... $percent';
+    return 'Adelantándose a la narración... $percent';
   }
 
   @override
   String lyricsCantKeepUp(String speed) {
-    return 'Can\'t transcribe as fast as you\'re listening at $speed';
+    return 'No se puede transcribir al ritmo de tu escucha a $speed';
   }
 
   @override
-  String get lyricsTurnOn => 'Turn on';
+  String get lyricsTurnOn => 'Activar';
 
   @override
-  String get readAlong => 'Read along';
+  String get readAlong => 'Leer a la vez';
 
   @override
-  String get readAlongNeedsPlaying => 'Play this book\'s audiobook first';
+  String get readAlongNeedsPlaying => 'Reproduce antes el audiolibro';
 
   @override
-  String get narrationListen => 'Listen';
+  String get narrationListen => 'Escuchar';
 
   @override
-  String get narrationPlayFromHere => 'Play from here';
+  String get narrationPlayFromHere => 'Reproducir desde aquí';
 
   @override
-  String get narrationPreparing => 'Getting the narration ready';
+  String get narrationPreparing => 'Preparando la narración';
 
   @override
-  String get narrationNone => 'This ebook has no narration to play';
+  String get narrationNone => 'Este ebook no tiene narración';
 
   @override
-  String get narrationDownloadTitle => 'Download to listen';
+  String get narrationDownloadTitle => 'Descargar para escuchar';
 
   @override
   String get narrationDownloadBody =>
-      'This book is an EPUB3 that reads itself aloud. Audiobookshelf can\'t stream its narration, so the audio needs to be downloaded before it plays.';
+      'Este libro es un EPUB3 que se lee solo en voz alta. Audiobookshelf no puede emitir su narración, así que hay que descargar el audio antes de reproducirlo.';
 
   @override
   String get narrationDownloadStarted =>
-      'Downloading the narration. Tap Absorb when it finishes.';
+      'Descargando la narración. Toca Reproducir cuando termine.';
 
   @override
   String get narrationTextBody =>
-      'This book\'s EPUB has its own words for every moment of the audio, so the text is copied straight from the book. Pick how much to add to the bookmark\'s note.';
+      'El EPUB de este libro tiene las palabras de cada momento del audio, así que el texto se copia directamente del libro. Elige cuánto añadir a la nota del marcador.';
 
   @override
-  String get narrationTextLoading => 'Getting the words from the book';
+  String get narrationTextLoading => 'Obteniendo el texto del libro';
 
   @override
-  String get downloadToAbsorb => 'Download to Absorb';
+  String get downloadToAbsorb => 'Descargar para reproducir';
 
   @override
-  String get narrationUpNextTitle => 'Download what\'s up next';
+  String get narrationUpNextTitle => 'Descarga lo siguiente';
 
   @override
   String narrationUpNextBody(String title) {
-    return '$title is next in your queue. It\'s an EPUB3 that reads itself aloud, so it needs to be downloaded before it can play.';
+    return '$title es el siguiente de tu cola. Es un EPUB3 que se lee solo, así que hay que descargarlo antes de reproducirlo.';
   }
 
   @override
   String narrationQueueStopped(String title) {
-    return 'Stopped before $title. Download it to keep going.';
+    return 'Detenido antes de $title. Descárgalo para seguir.';
   }
 
   @override
   String get transcriptionNeedsDownload =>
-      'This needs the audio on your phone. Download it now?';
+      'Necesita el audio en el móvil. ¿Descargarlo ahora?';
 
   @override
   String get transcriptionDownloadStarted =>
-      'Downloading. Turn this on again when it finishes';
+      'Descargando. Vuelve a activarlo cuando termine';
 
   @override
-  String get readAlongFollow => 'Read along follows';
+  String get readAlongFollow => 'Leer a la vez sigue';
 
   @override
-  String get syncReadingListening => 'Keep reading and listening in sync';
+  String get syncReadingListening => 'Sincronizar lectura y escucha';
 
   @override
   String get syncReadingListeningHint =>
-      'For books with an audiobook and an ebook. When you stop listening, the ebook moves to where you stopped. When you leave the reader, the audiobook moves to your page. Only moves forward.';
+      'Para libros con audiolibro y ebook. Al dejar de escuchar, el ebook avanza hasta donde paraste. Al salir del lector, el audiolibro avanza hasta tu página. Solo se mueve hacia delante.';
 
   @override
-  String get syncEbookMoved => 'Ebook moved to where you stopped listening';
+  String get syncEbookMoved => 'Ebook movido a donde dejaste de escuchar';
 
   @override
-  String get syncAudioMoved => 'Audiobook moved to where you stopped reading';
+  String get syncAudioMoved => 'Audiolibro movido a donde dejaste de leer';
 
   @override
-  String get syncAudioOffer => 'Tap to jump to where you stopped reading';
+  String get syncAudioOffer => 'Toca para ir a donde dejaste de leer';
 
   @override
-  String get syncFindingAudio => 'Finding your page in the audiobook';
+  String get syncFindingAudio => 'Buscando tu página en el audiolibro';
 
   @override
-  String get syncFindingEbook => 'Finding your spot in the ebook';
+  String get syncFindingEbook => 'Buscando tu posición en el ebook';
 
   @override
-  String get syncFailed => 'Couldn\'t sync your place';
+  String get syncFailed => 'No se ha podido sincronizar tu posición';
 
   @override
-  String get syncAlreadyTogether => 'Already in sync';
+  String get syncAlreadyTogether => 'Ya está sincronizado';
 
   @override
-  String get syncPosition => 'Sync position';
+  String get syncPosition => 'Sincronizar posición';
 
   @override
   String get readAlongFollowHint =>
-      'Most read aloud EPUBs only have timing for whole sentences. With transcription, word timing is worked out and can drift slightly.';
+      'La mayoría de los EPUB con lectura en voz alta solo tienen tiempos por frase. Con la transcripción se calculan los de cada palabra y pueden desviarse un poco.';
 
   @override
-  String get readAlongFollowWord => 'Word';
+  String get readAlongFollowWord => 'Palabra';
 
   @override
-  String get readAlongFollowSentence => 'Sentence';
+  String get readAlongFollowSentence => 'Frase';
 
   @override
-  String get readAlongStyle => 'Highlight style';
+  String get readAlongStyle => 'Estilo de resaltado';
 
   @override
   String get readAlongStyleHint =>
-      'Classic colors the words as they are read. Disappearing Ink writes them onto the page as they are read and fades them out behind. Only used in the reader.';
+      'Clásico colorea las palabras según se leen. Tinta invisible las escribe en la página según se leen y las desvanece después. Solo en el lector.';
 
   @override
-  String get readAlongStyleClassic => 'Classic';
+  String get readAlongStyleClassic => 'Clásico';
 
   @override
-  String get readAlongStyleInk => 'Disappearing Ink';
+  String get readAlongStyleInk => 'Tinta invisible';
 
   @override
-  String get readAlongAsReading => 'Count read along as reading time';
+  String get readAlongAsReading => 'Contar Leer a la vez como lectura';
 
   @override
   String get readAlongAsReadingHint =>
-      'When this is off, it counts as listening time in your stats.';
+      'Si está desactivado, cuenta como tiempo de escucha en tus estadísticas.';
 
   @override
-  String get readAlongColor => 'Read along color';
+  String get readAlongColor => 'Color de Leer a la vez';
 
   @override
-  String get readAlongLost => 'Can\'t find the narration on the page';
+  String get readAlongLost => 'No se encuentra la narración en la página';
 
   @override
-  String get readAlongBackToNarration => 'Back to narration';
+  String get readAlongBackToNarration => 'Volver a la narración';
 
   @override
-  String get findInEbook => 'Find in ebook';
+  String get findInEbook => 'Buscar en el ebook';
 
   @override
-  String get findInEbookSearching => 'Finding this spot in the ebook...';
+  String get findInEbookSearching => 'Buscando este punto en el ebook...';
 
   @override
-  String get findInEbookNotFound => 'Couldn\'t find this spot in the ebook.';
+  String get findInEbookNotFound =>
+      'No se ha encontrado este punto en el ebook.';
 
   @override
-  String get findInEbookNeedsEpub => 'Find in ebook needs an EPUB ebook.';
+  String get findInEbookNeedsEpub =>
+      'Para buscar en el ebook hace falta un EPUB.';
 
   @override
-  String get findInEbookNoEbook => 'This book doesn\'t have an ebook.';
+  String get findInEbookNoEbook => 'Este libro no tiene ebook.';
 
   @override
-  String get findInAudiobook => 'Find in audiobook';
+  String get findInAudiobook => 'Buscar en el audiolibro';
 
   @override
   String get findInAudiobookSearching =>
-      'Finding this spot in the audiobook...';
+      'Buscando este punto en el audiolibro...';
 
   @override
   String get findInAudiobookStillSearching =>
-      'Still searching the audio for this spot...';
+      'Aún buscando este punto en el audio...';
 
   @override
   String get findInAudiobookSearchingLong =>
-      'Long chapter, still searching. This can take a minute or two...';
+      'Capítulo largo, seguimos buscando. Puede tardar un minuto o dos...';
 
   @override
   String get findInAudiobookNotFound =>
-      'Couldn\'t find this spot in the audiobook.';
+      'No se ha encontrado este punto en el audiolibro.';
 
   @override
   String get transcriptionWhisperInfo =>
-      'Transcription is powered by Whisper, an open speech recognition model that listens to the narration and writes out the words - all on this device.';
+      'La transcripción usa Whisper, un modelo abierto de reconocimiento de voz que escucha la narración y escribe las palabras, todo en este dispositivo.';
 
   @override
-  String get transcriptionWhisperLearnMore => 'Learn more about Whisper';
+  String get transcriptionWhisperLearnMore => 'Más información sobre Whisper';
 
   @override
   String get findInAudiobookIntroBody =>
-      'This listens to the audiobook near where you\'re reading and matches it to this passage, all on your device. It can take up to a minute. If the spot can\'t be matched confidently, nothing moves.';
+      'Escucha el audiolibro cerca de donde estás leyendo y lo compara con este pasaje, todo en tu dispositivo. Puede tardar hasta un minuto. Si no hay una coincidencia fiable, no se mueve nada.';
 
   @override
-  String get findInAudiobookAfterLabel => 'When the spot is found';
+  String get findInAudiobookAfterLabel => 'Al encontrar el punto';
 
   @override
-  String get findInAudiobookStay => 'Keep reading';
+  String get findInAudiobookStay => 'Seguir leyendo';
 
   @override
-  String get findInAudiobookGoPlayer => 'Open the player';
+  String get findInAudiobookGoPlayer => 'Abrir el reproductor';
 
   @override
-  String get findInAudiobookPlaying => 'Playing this passage in the audiobook';
+  String get findInAudiobookPlaying =>
+      'Reproduciendo este pasaje en el audiolibro';
 
   @override
   String get catchUpAudioAhead =>
-      'The audiobook is further along. Tap to go there.';
+      'El audiolibro va más avanzado. Toca para ir allí.';
 
   @override
   String get catchUpPageAhead =>
-      'This page is ahead of the audiobook. Tap to move the audiobook here.';
+      'Esta página va por delante del audiolibro. Toca para traerlo aquí.';
 
   @override
-  String get readerShortcutButton => 'Shortcut button';
+  String get readerShortcutButton => 'Botón de acceso rápido';
 
   @override
-  String get keepScreenOn => 'Keep screen on';
+  String get keepScreenOn => 'Mantener pantalla encendida';
 
   @override
-  String get keepScreenOnActive => 'Screen stays on';
+  String get keepScreenOnActive => 'La pantalla seguirá encendida';
 
   @override
   String get keepScreenOnUntilClosed =>
-      'Screen stays on until you close the app';
+      'La pantalla seguirá encendida hasta que cierres la app';
 
   @override
-  String get keepScreenOnOff => 'Screen can turn off again';
+  String get keepScreenOnOff => 'La pantalla puede volver a apagarse';
 
   @override
   String get keepScreenOnOffUntilRestart =>
-      'Off until the app restarts. The Settings switch stays on';
+      'Desactivado hasta reiniciar la app. El ajuste sigue activado';
 
   @override
-  String get keepScreenOnPlayer => 'Keep the screen on in the player';
+  String get keepScreenOnPlayer => 'Pantalla encendida en el reproductor';
 
   @override
   String get keepScreenOnPlayerSubtitle =>
-      'The screen stays on while the player is open';
+      'La pantalla no se apaga con el reproductor abierto';
 
   @override
-  String get keepScreenOnCarMode => 'Keep the screen on in car mode';
+  String get keepScreenOnCarMode => 'Pantalla encendida en modo coche';
 
   @override
   String get keepScreenOnCarModeSubtitle =>
-      'The screen stays on while car mode is open';
+      'La pantalla no se apaga con el modo coche abierto';
 
   @override
-  String get loginServerType => 'Server type';
+  String get loginServerType => 'Tipo de servidor';
 
   @override
   String get authBookOrbitDefaultPassword =>
-      'This account still has its default password. Change it in BookOrbit, then sign in again.';
+      'Esta cuenta aún tiene la contraseña predeterminada. Cámbiala en BookOrbit y vuelve a iniciar sesión.';
 
   @override
   String get authBookOrbitPasswordOff =>
-      'Password sign-in is turned off on this server. Sign in with a magic link or single sign-on.';
+      'El inicio de sesión con contraseña está desactivado en este servidor. Usa un enlace mágico o el inicio de sesión único.';
 
   @override
   String get authServerIsBookOrbit =>
-      'This is a BookOrbit server. Choose BookOrbit above the server address.';
+      'Este es un servidor BookOrbit. Elige BookOrbit encima de la dirección del servidor.';
 
   @override
   String get authServerIsAudiobookshelf =>
-      'This is an Audiobookshelf server. Choose Audiobookshelf above the server address.';
+      'Este es un servidor Audiobookshelf. Elige Audiobookshelf encima de la dirección del servidor.';
 
   @override
   String get castNotAvailableBookOrbit =>
-      'Casting is not available with BookOrbit servers';
+      'No se puede transmitir con servidores BookOrbit';
 
   @override
-  String get loginMagicLink => 'Magic link';
+  String get loginMagicLink => 'Enlace mágico';
 
   @override
   String get loginMagicLinkDescription =>
-      'Sign in with a BookOrbit magic link, or paste a password link to set your password.';
+      'Inicia sesión con un enlace mágico de BookOrbit, o pega un enlace de contraseña para establecerla.';
 
   @override
-  String get collectionPublicTitle => 'Public';
+  String get collectionPublicTitle => 'Pública';
 
   @override
   String get collectionPublicSubtitle =>
-      'Everyone on this server can see this collection';
+      'Todos en este servidor pueden ver esta colección';
 
   @override
   String loginSignInWithProvider(String provider) {
-    return 'Sign in with $provider';
+    return 'Iniciar sesión con $provider';
   }
 
   @override
-  String get loginSignInWithSso => 'Sign in with SSO';
+  String get loginSignInWithSso => 'Iniciar sesión con SSO';
 
   @override
-  String get loginChooseSsoProvider => 'Choose how to sign in';
+  String get loginChooseSsoProvider => 'Elige cómo iniciar sesión';
 
   @override
   String get loginRedirectUriBookOrbit =>
-      'Redirect URI: bookorbit://oauth2-callback';
+      'URI de redirección: bookorbit://oauth2-callback';
 
   @override
-  String get readStatusTitle => 'Reading status';
+  String get readStatusTitle => 'Estado de lectura';
 
   @override
   String get readStatusHint =>
-      'Listening to or reading the book can change this again.';
+      'Escuchar o leer el libro puede cambiarlo de nuevo.';
 
   @override
-  String get readStatusUnread => 'Unread';
+  String get readStatusUnread => 'Sin leer';
 
   @override
-  String get readStatusWantToRead => 'Want to read';
+  String get readStatusWantToRead => 'Quiero leerlo';
 
   @override
-  String get readStatusReading => 'Reading';
+  String get readStatusReading => 'Leyendo';
 
   @override
-  String get readStatusOnHold => 'On hold';
+  String get readStatusOnHold => 'En pausa';
 
   @override
-  String get readStatusRereading => 'Rereading';
+  String get readStatusRereading => 'Releyendo';
 
   @override
-  String get readStatusRead => 'Read';
+  String get readStatusRead => 'Leído';
 
   @override
-  String get readStatusSkimmed => 'Skimmed';
+  String get readStatusSkimmed => 'Leído por encima';
 
   @override
-  String get readStatusAbandoned => 'Abandoned';
+  String get readStatusAbandoned => 'Abandonado';
 
   @override
-  String get personalNoteTitle => 'Your note';
+  String get personalNoteTitle => 'Tu nota';
 
   @override
-  String get personalNoteAdd => 'Add a private note';
+  String get personalNoteAdd => 'Añadir una nota privada';
 
   @override
-  String get personalNoteHint => 'Only you can see this note.';
+  String get personalNoteHint => 'Solo tú puedes ver esta nota.';
 
   @override
-  String get moreLikeThis => 'More like this';
+  String get moreLikeThis => 'Más como este';
 
   @override
-  String get coverSlotAudiobook => 'Audiobook cover';
+  String get coverSlotAudiobook => 'Portada del audiolibro';
 
   @override
-  String get coverSlotBook => 'Book cover';
+  String get coverSlotBook => 'Portada del libro';
 
   @override
-  String get cardButtonShape => 'Button shape';
+  String get cardButtonShape => 'Forma de los botones';
 
   @override
   String get cardButtonShapeSubtitle =>
-      'Wide pills in a grid, round buttons with their names under them, or one bar of icons';
+      'Píldoras anchas en cuadrícula, botones redondos con su nombre debajo o una barra de iconos';
 
   @override
-  String get cardButtonShapePills => 'Pills';
+  String get cardButtonShapePills => 'Píldoras';
 
   @override
-  String get cardButtonShapeRound => 'Round';
+  String get cardButtonShapeRound => 'Redondos';
 
   @override
-  String get cardButtonShapeBar => 'Bar';
+  String get cardButtonShapeBar => 'Barra';
 
   @override
-  String get cardButtonFill => 'Button background';
+  String get cardButtonFill => 'Fondo de los botones';
 
   @override
   String get cardButtonFillSubtitle =>
-      'How the buttons on the player card are filled';
+      'Cómo se rellenan los botones de la tarjeta del reproductor';
 
   @override
-  String get cardButtonFillClear => 'Clear';
+  String get cardButtonFillClear => 'Transparente';
 
   @override
-  String get cardButtonFillSubtle => 'Subtle';
+  String get cardButtonFillSubtle => 'Sutil';
 
   @override
-  String get cardButtonFillSolid => 'Solid';
+  String get cardButtonFillSolid => 'Sólido';
 
   @override
-  String get signedOutTapToSignIn => 'Signed out. Tap to sign in again.';
+  String get signedOutTapToSignIn =>
+      'Sesión cerrada. Toca para volver a entrar.';
 
   @override
   String get authSignedOutKeepListening =>
-      'You\'ve been signed out. Downloads still play. Tap the red cloud to sign in again.';
+      'Se ha cerrado tu sesión. Las descargas siguen funcionando. Toca la nube roja para volver a entrar.';
 
   @override
   String signedOutSyncNote(String username, String server) {
-    return 'What you listen to while signed out is kept on this phone and syncs when you sign back in as $username on $server. Any way of signing in to that account works.';
+    return 'Lo que escuches sin sesión se guarda en este teléfono y se sincroniza cuando vuelvas a entrar como $username en $server. Sirve cualquier forma de acceder a esa cuenta.';
   }
 
   @override
-  String get comicReadingDirection => 'Reading direction';
+  String get comicReadingDirection => 'Sentido de lectura';
 
   @override
   String comicPageNumber(int page) {
-    return 'Page $page';
+    return 'Página $page';
   }
 
   @override
   String get comicBookmarkRemoveFailed =>
-      'Couldn\'t remove the bookmark from the server. Try again when you\'re online.';
+      'No se ha podido quitar el marcador del servidor. Inténtalo cuando tengas conexión.';
 
   @override
-  String get comicLeftToRight => 'Left to right';
+  String get comicLeftToRight => 'De izquierda a derecha';
 
   @override
-  String get comicRightToLeft => 'Right to left (manga)';
+  String get comicRightToLeft => 'De derecha a izquierda (manga)';
 
   @override
-  String get readerDirection => 'Direction';
+  String get readerDirection => 'Sentido';
 
   @override
   String get comicNeedsConnection =>
-      'This comic opens page by page from your server, so it needs a connection.';
+      'Este cómic se abre página a página desde tu servidor, así que necesita conexión.';
 
   @override
-  String get comicNoPages => 'No pages found in this comic.';
+  String get comicNoPages => 'No hay páginas en este cómic.';
 
   @override
-  String get boAdminTitle => 'Server admin';
+  String get boAdminTitle => 'Administración del servidor';
 
   @override
-  String get boAdminSubtitle => 'Users and libraries on this BookOrbit server';
+  String get boAdminSubtitle =>
+      'Usuarios y bibliotecas de este servidor BookOrbit';
 
   @override
-  String get boAdminUsers => 'Users';
+  String get boAdminUsers => 'Usuarios';
 
   @override
-  String get boAdminLibraries => 'Libraries';
+  String get boAdminLibraries => 'Bibliotecas';
 
   @override
   String boAdminUserCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count people',
-      one: '1 person',
+      other: '$count personas',
+      one: '1 persona',
     );
     return '$_temp0';
   }
@@ -12922,860 +13042,867 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count libraries',
-      one: '1 library',
+      other: '$count bibliotecas',
+      one: '1 biblioteca',
     );
     return '$_temp0';
   }
 
   @override
-  String get boAdminSaved => 'Saved';
+  String get boAdminSaved => 'Guardado';
 
   @override
-  String get boAdminFailed => 'That didn\'t work. Try again.';
+  String get boAdminFailed => 'No ha funcionado. Inténtalo de nuevo.';
 
   @override
-  String get boAdminOffline => 'Couldn\'t reach the server.';
+  String get boAdminOffline => 'No se ha podido conectar con el servidor.';
 
   @override
-  String get boUsersSearch => 'Search users';
+  String get boUsersSearch => 'Buscar usuarios';
 
   @override
-  String get boUsersNone => 'No users here';
+  String get boUsersNone => 'No hay usuarios';
 
   @override
-  String get boUsersFilterAll => 'All';
+  String get boUsersFilterAll => 'Todos';
 
   @override
   String get boUsersFilterAdmins => 'Admins';
 
   @override
-  String get boUsersFilterActive => 'Active';
+  String get boUsersFilterActive => 'Activos';
 
   @override
-  String get boUsersFilterInactive => 'Inactive';
+  String get boUsersFilterInactive => 'Inactivos';
 
   @override
-  String get boUsersFilterAttention => 'Needs attention';
+  String get boUsersFilterAttention => 'Requieren atención';
 
   @override
   String get boUserBadgeAdmin => 'Admin';
 
   @override
-  String get boUserBadgeInactive => 'Inactive';
+  String get boUserBadgeInactive => 'Inactivo';
 
   @override
-  String get boUserBadgeLocked => 'Locked';
+  String get boUserBadgeLocked => 'Bloqueado';
 
   @override
-  String get boUserBadgeNoPassword => 'No password yet';
+  String get boUserBadgeNoPassword => 'Sin contraseña aún';
 
   @override
   String boUserLastActive(String date) {
-    return 'Last active $date';
+    return 'Última actividad: $date';
   }
 
   @override
-  String get boUserNeverSignedIn => 'Never signed in';
+  String get boUserNeverSignedIn => 'Nunca ha entrado';
 
   @override
-  String get boUserNew => 'New user';
+  String get boUserNew => 'Nuevo usuario';
 
   @override
-  String get boUserCreate => 'Create';
+  String get boUserCreate => 'Crear';
 
   @override
-  String get boUserUsername => 'Username';
+  String get boUserUsername => 'Nombre de usuario';
 
   @override
   String get boUserUsernameHint =>
-      'At least 3 characters. It cannot be changed later.';
+      'Mínimo 3 caracteres. No se puede cambiar después.';
 
   @override
-  String get boUserName => 'Name';
+  String get boUserName => 'Nombre';
 
   @override
-  String get boUserEmail => 'Email';
+  String get boUserEmail => 'Correo';
 
   @override
-  String get boUserEmailInvalid => 'Enter a valid email address';
+  String get boUserEmailInvalid => 'Introduce un correo válido';
 
   @override
-  String get boUserActive => 'Active';
+  String get boUserActive => 'Activo';
 
   @override
-  String get boUserActiveSubtitle => 'Inactive users can\'t sign in';
+  String get boUserActiveSubtitle =>
+      'Los usuarios inactivos no pueden iniciar sesión';
 
   @override
-  String get boUserAdmin => 'Administrator';
+  String get boUserAdmin => 'Administrador';
 
   @override
-  String get boUserAdminSubtitle => 'Full access to everything on the server';
+  String get boUserAdminSubtitle => 'Acceso total a todo el servidor';
 
   @override
   String get boUserAdminHasAll =>
-      'Administrators have every permission and see every library.';
+      'Los administradores tienen todos los permisos y ven todas las bibliotecas.';
 
   @override
-  String get boUserPermissions => 'Permissions';
+  String get boUserPermissions => 'Permisos';
 
   @override
-  String get boUserPresetNone => 'None';
+  String get boUserPresetNone => 'Ninguno';
 
   @override
-  String get boUserPresetStandard => 'Standard';
+  String get boUserPresetStandard => 'Estándar';
 
   @override
-  String get boUserPresetEverything => 'Everything';
+  String get boUserPresetEverything => 'Todo';
 
   @override
-  String get boUserLibraries => 'Libraries';
+  String get boUserLibraries => 'Bibliotecas';
 
   @override
-  String get boUserLibrariesHint => 'The libraries this person can see.';
+  String get boUserLibrariesHint =>
+      'Las bibliotecas que puede ver esta persona.';
 
   @override
-  String get boUserPasswordLink => 'Send password link';
+  String get boUserPasswordLink => 'Enviar enlace de contraseña';
 
   @override
-  String get boUserPasswordLinkSubtitle => 'A link to set a new password';
+  String get boUserPasswordLinkSubtitle =>
+      'Un enlace para establecer una contraseña nueva';
 
   @override
   String get boUserExternal =>
-      'Signs in through single sign-on, so the password is managed there.';
+      'Entra con inicio de sesión único, así que la contraseña se gestiona allí.';
 
   @override
-  String get boUserUnlock => 'Unlock account';
+  String get boUserUnlock => 'Desbloquear cuenta';
 
   @override
-  String get boUserUnlocked => 'Account unlocked';
+  String get boUserUnlocked => 'Cuenta desbloqueada';
 
   @override
-  String get boUserDelete => 'Delete user';
+  String get boUserDelete => 'Borrar usuario';
 
   @override
   String boUserDeleteTitle(String name) {
-    return 'Delete $name?';
+    return '¿Borrar a $name?';
   }
 
   @override
   String get boUserDeleteBody =>
-      'Their account and everything they have on this server are removed. This cannot be undone.';
+      'Se eliminan su cuenta y todo lo que tiene en este servidor. No se puede deshacer.';
 
   @override
-  String get boUserDeleted => 'User deleted';
+  String get boUserDeleted => 'Usuario borrado';
 
   @override
-  String get boUserLinkTitle => 'Password link';
+  String get boUserLinkTitle => 'Enlace de contraseña';
 
   @override
   String boUserLinkBody(String name) {
-    return 'Share this link with $name. It lets them set a password and works for 15 minutes.';
+    return 'Comparte este enlace con $name. Permite establecer una contraseña y dura 15 minutos.';
   }
 
   @override
   String boUserLinkBodyUntil(String name, String time) {
-    return 'Share this link with $name. It lets them set a password and works until $time.';
+    return 'Comparte este enlace con $name. Permite establecer una contraseña y funciona hasta $time.';
   }
 
   @override
   String get boPasswordRules =>
-      'At least 8 characters, with an uppercase letter, a lowercase letter and a number.';
+      'Mínimo 8 caracteres, con una mayúscula, una minúscula y un número.';
 
   @override
-  String get boSetPasswordTitle => 'Set your password';
+  String get boSetPasswordTitle => 'Establece tu contraseña';
 
   @override
-  String get boSetPasswordSubmit => 'Set password and sign in';
+  String get boSetPasswordSubmit => 'Guardar contraseña y entrar';
 
   @override
   String boSetPasswordLinkBody(String username, String server) {
-    return 'Choose a password for $username on $server.';
+    return 'Elige una contraseña para $username en $server.';
   }
 
   @override
   String boSetPasswordLinkBodyNoName(String server) {
-    return 'Choose a password for your account on $server.';
+    return 'Elige una contraseña para tu cuenta en $server.';
   }
 
   @override
   String get boSetPasswordStartingBody =>
-      'This account still has the password it was created with. Choose a new one to finish signing in.';
+      'Esta cuenta aún tiene la contraseña con la que se creó. Elige una nueva para terminar de entrar.';
 
   @override
   String get boSetPasswordTrust =>
-      'Only continue if you trust who sent this link.';
+      'Continúa solo si confías en quien te ha enviado este enlace.';
 
   @override
   String get boPasswordLinkExpired =>
-      'This link has expired or was already used. Ask your server admin for a new one.';
+      'Este enlace ha caducado o ya se ha usado. Pide otro al admin del servidor.';
 
   @override
   String boPasswordSetSignInFailed(String error) {
-    return 'Your password is set, but signing in failed: $error';
+    return 'Tu contraseña está guardada, pero no se ha podido iniciar sesión: $error';
   }
 
   @override
-  String get boChangePasswordSubtitle => 'Update your BookOrbit password';
+  String get boChangePasswordSubtitle => 'Cambia tu contraseña de BookOrbit';
 
   @override
   String get boPasswordChangeEffect =>
-      'Changing your password signs out your other BookOrbit sessions. This device stays signed in.';
+      'Al cambiar la contraseña se cierran tus otras sesiones de BookOrbit. Este dispositivo sigue conectado.';
 
   @override
   String get boPasswordChanged =>
-      'Password changed. Other signed-in devices were signed out.';
+      'Contraseña cambiada. Se ha cerrado la sesión en los demás dispositivos.';
 
   @override
   String boPasswordShareDescription(String username) {
-    return 'Send this link or have $username scan the QR code to choose a password and sign in to Absorb. It works for 15 minutes.';
+    return 'Envía este enlace o haz que $username escanee el código QR para elegir contraseña y entrar en Karbook. Dura 15 minutos.';
   }
 
   @override
   String boPasswordShareDescriptionUntil(String username, String time) {
-    return 'Send this link or have $username scan the QR code to choose a password and sign in to Absorb. It works until $time.';
+    return 'Envía este enlace o haz que $username escanee el código QR para elegir contraseña y entrar en Karbook. Funciona hasta $time.';
   }
 
   @override
   String boPasswordShareWarning(String username) {
-    return 'Anyone with this link can choose the password for $username until it is used or expires.';
+    return 'Cualquiera con este enlace puede elegir la contraseña de $username hasta que se use o caduque.';
   }
 
   @override
-  String get setupLinkCopyWebLink => 'Copy web link';
+  String get setupLinkCopyWebLink => 'Copiar enlace web';
 
   @override
-  String get boUserLinkCopy => 'Copy link';
+  String get boUserLinkCopy => 'Copiar enlace';
 
   @override
-  String get boUserLinkCopied => 'Link copied';
+  String get boUserLinkCopied => 'Enlace copiado';
 
   @override
-  String get boUserLinkShare => 'Share';
+  String get boUserLinkShare => 'Compartir';
 
   @override
   String get boUserNoLink =>
-      'The user was added, but the server sent no password link. Send one from their page.';
+      'Se ha añadido el usuario, pero el servidor no ha enviado enlace de contraseña. Envíalo desde su página.';
 
   @override
-  String get boPermGroupLibrary => 'Library and books';
+  String get boPermGroupLibrary => 'Biblioteca y libros';
 
   @override
-  String get boPermGroupRequests => 'Book requests';
+  String get boPermGroupRequests => 'Peticiones de libros';
 
   @override
-  String get boPermGroupDevices => 'Devices';
+  String get boPermGroupDevices => 'Dispositivos';
 
   @override
-  String get boPermGroupIntegrations => 'Reading integrations';
+  String get boPermGroupIntegrations => 'Integraciones de lectura';
 
   @override
   String get boPermGroupDock => 'Book Dock';
 
   @override
-  String get boPermGroupEmail => 'Email and notifications';
+  String get boPermGroupEmail => 'Correo y notificaciones';
 
   @override
-  String get boPermGroupAdmin => 'Administration';
+  String get boPermGroupAdmin => 'Administración';
 
   @override
-  String get boPermLibraryDownload => 'Download books';
+  String get boPermLibraryDownload => 'Descargar libros';
 
   @override
-  String get boPermLibraryUpload => 'Upload books';
+  String get boPermLibraryUpload => 'Subir libros';
 
   @override
-  String get boPermLibraryEditMetadata => 'Edit metadata';
+  String get boPermLibraryEditMetadata => 'Editar metadatos';
 
   @override
-  String get boPermLibraryDeleteBooks => 'Delete books';
+  String get boPermLibraryDeleteBooks => 'Borrar libros';
 
   @override
-  String get boPermBookRequestAccess => 'Request books';
+  String get boPermBookRequestAccess => 'Pedir libros';
 
   @override
-  String get boPermBookRequestAutoApprove => 'Requests approved automatically';
+  String get boPermBookRequestAutoApprove =>
+      'Peticiones aprobadas automáticamente';
 
   @override
   String get boPermBookRequestSelfFulfill =>
-      'Download requested books directly';
+      'Descargar directamente los libros pedidos';
 
   @override
-  String get boPermManageBookRequests => 'Manage book requests';
+  String get boPermManageBookRequests => 'Gestionar peticiones de libros';
 
   @override
-  String get boPermKoboSync => 'Kobo sync';
+  String get boPermKoboSync => 'Sincronización con Kobo';
 
   @override
-  String get boPermKoreaderSync => 'KOReader sync';
+  String get boPermKoreaderSync => 'Sincronización con KOReader';
 
   @override
-  String get boPermOpdsAccess => 'OPDS access';
+  String get boPermOpdsAccess => 'Acceso OPDS';
 
   @override
-  String get boPermHardcoverSync => 'Hardcover sync';
+  String get boPermHardcoverSync => 'Sincronización con Hardcover';
 
   @override
-  String get boPermReadwiseSync => 'Readwise sync';
+  String get boPermReadwiseSync => 'Sincronización con Readwise';
 
   @override
-  String get boPermStorygraphSync => 'StoryGraph sync';
+  String get boPermStorygraphSync => 'Sincronización con StoryGraph';
 
   @override
-  String get boPermBookDockAccess => 'Use the Book Dock';
+  String get boPermBookDockAccess => 'Usar Book Dock';
 
   @override
-  String get boPermManageBookDock => 'Manage the Book Dock';
+  String get boPermManageBookDock => 'Gestionar Book Dock';
 
   @override
-  String get boPermEmailSend => 'Send books by email';
+  String get boPermEmailSend => 'Enviar libros por correo';
 
   @override
-  String get boPermNotificationAccess => 'Notifications';
+  String get boPermNotificationAccess => 'Notificaciones';
 
   @override
-  String get boPermManageEmail => 'Manage email';
+  String get boPermManageEmail => 'Gestionar correo';
 
   @override
-  String get boPermManageLibraries => 'Manage libraries';
+  String get boPermManageLibraries => 'Gestionar bibliotecas';
 
   @override
-  String get boPermManageMetadataConfig => 'Metadata settings';
+  String get boPermManageMetadataConfig => 'Ajustes de metadatos';
 
   @override
-  String get boPermManageIcons => 'Manage icons';
+  String get boPermManageIcons => 'Gestionar iconos';
 
   @override
-  String get boPermManageUsers => 'Manage users';
+  String get boPermManageUsers => 'Gestionar usuarios';
 
   @override
-  String get boPermViewUserActivity => 'View user activity';
+  String get boPermViewUserActivity => 'Ver actividad de usuarios';
 
   @override
-  String get boPermViewAuditLog => 'View the audit log';
+  String get boPermViewAuditLog => 'Ver el registro de auditoría';
 
   @override
-  String get boPermManageAppSettings => 'App settings';
+  String get boPermManageAppSettings => 'Ajustes de la app';
 
   @override
-  String get boLibsNone => 'No libraries yet';
+  String get boLibsNone => 'Aún no hay bibliotecas';
 
   @override
   String boLibBookCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books',
-      one: '1 book',
+      other: '$count libros',
+      one: '1 libro',
     );
     return '$_temp0';
   }
 
   @override
-  String get boLibScanNow => 'Scan now';
+  String get boLibScanNow => 'Escanear ahora';
 
   @override
-  String get boLibScanStarted => 'Scan started';
+  String get boLibScanStarted => 'Escaneo iniciado';
 
   @override
-  String get boLibScanning => 'Scanning';
+  String get boLibScanning => 'Escaneando';
 
   @override
   String boLibLastScan(String date, int added, int updated, int missing) {
-    return 'Scanned $date: $added added, $updated updated, $missing missing';
+    return 'Escaneada el $date: $added añadidos, $updated actualizados, $missing desaparecidos';
   }
 
   @override
-  String get boLibScanFailed => 'The last scan failed';
+  String get boLibScanFailed => 'El último escaneo ha fallado';
 
   @override
-  String get boLibNeverScanned => 'Not scanned yet';
+  String get boLibNeverScanned => 'Aún sin escanear';
 
   @override
-  String get boLibNew => 'New library';
+  String get boLibNew => 'Nueva biblioteca';
 
   @override
-  String get boLibName => 'Name';
+  String get boLibName => 'Nombre';
 
   @override
-  String get boLibNeedName => 'Give the library a name';
+  String get boLibNeedName => 'Ponle nombre a la biblioteca';
 
   @override
-  String get boLibIcon => 'Icon';
+  String get boLibIcon => 'Icono';
 
   @override
-  String get boLibFolders => 'Folders';
+  String get boLibFolders => 'Carpetas';
 
   @override
   String get boLibFoldersHint =>
-      'Folders on the server where this library\'s books live.';
+      'Carpetas del servidor donde están los libros de esta biblioteca.';
 
   @override
-  String get boLibNeedFolder => 'Add at least one folder';
+  String get boLibNeedFolder => 'Añade al menos una carpeta';
 
   @override
-  String get boLibAddFolder => 'Add folder';
+  String get boLibAddFolder => 'Añadir carpeta';
 
   @override
   String boLibFolderFiles(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count files',
-      one: '1 file',
+      other: '$count archivos',
+      one: '1 archivo',
     );
     return '$_temp0';
   }
 
   @override
   String boLibFolderInUse(String library) {
-    return 'Already in $library';
+    return 'Ya está en $library';
   }
 
   @override
-  String get boLibFolderUnreadable => 'The server can\'t read this folder';
+  String get boLibFolderUnreadable => 'El servidor no puede leer esta carpeta';
 
   @override
-  String get boLibFolderRescan => 'Changing the folders rescans the library.';
+  String get boLibFolderRescan =>
+      'Al cambiar las carpetas se vuelve a escanear la biblioteca.';
 
   @override
-  String get boLibOrganization => 'Books are stored as';
+  String get boLibOrganization => 'Los libros se guardan como';
 
   @override
-  String get boLibPerFolder => 'One book per folder';
+  String get boLibPerFolder => 'Un libro por carpeta';
 
   @override
-  String get boLibPerFile => 'One book per file';
+  String get boLibPerFile => 'Un libro por archivo';
 
   @override
   String get boLibOrganizationFixed =>
-      'This cannot be changed after the library is created.';
+      'No se puede cambiar una vez creada la biblioteca.';
 
   @override
-  String get boLibWatch => 'Watch for changes';
+  String get boLibWatch => 'Vigilar cambios';
 
   @override
   String get boLibWatchSubtitle =>
-      'Pick up new and changed files as they appear';
+      'Detecta archivos nuevos y modificados según aparecen';
 
   @override
-  String get boLibSchedule => 'Scheduled scan';
+  String get boLibSchedule => 'Escaneo programado';
 
   @override
-  String get boLibScheduleOff => 'Off';
+  String get boLibScheduleOff => 'Apagado';
 
   @override
-  String get boLibScheduleDaily => 'Daily';
+  String get boLibScheduleDaily => 'Diario';
 
   @override
-  String get boLibScheduleWeekly => 'Weekly';
+  String get boLibScheduleWeekly => 'Semanal';
 
   @override
   String boLibScheduleCustom(String cron) {
-    return 'Custom ($cron)';
+    return 'Personalizado ($cron)';
   }
 
   @override
-  String get boLibScheduleHint => 'Runs at 3 AM server time.';
+  String get boLibScheduleHint => 'Se ejecuta a las 3:00, hora del servidor.';
 
   @override
-  String get boLibCovers => 'Cover shape';
+  String get boLibCovers => 'Forma de la portada';
 
   @override
-  String get boLibCoverBook => 'Book (2:3)';
+  String get boLibCoverBook => 'Libro (2:3)';
 
   @override
-  String get boLibCoverSquare => 'Square (1:1)';
+  String get boLibCoverSquare => 'Cuadrada (1:1)';
 
   @override
-  String get boLibAccess => 'Who can see it';
+  String get boLibAccess => 'Quién puede verla';
 
   @override
   String get boLibAccessHint =>
-      'Administrators see every library. Others need access here.';
+      'Los administradores ven todas las bibliotecas. El resto necesita acceso aquí.';
 
   @override
-  String get boLibAccessNone => 'Only administrators so far';
+  String get boLibAccessNone => 'De momento, solo administradores';
 
   @override
-  String get boLibAccessAdd => 'Add person';
+  String get boLibAccessAdd => 'Añadir persona';
 
   @override
-  String get boLibAccessEveryoneHas => 'Everyone already has access';
+  String get boLibAccessEveryoneHas => 'Todos tienen ya acceso';
 
   @override
-  String get boLibLevelViewer => 'Viewer';
+  String get boLibLevelViewer => 'Lector';
 
   @override
   String get boLibLevelEditor => 'Editor';
 
   @override
-  String get boLibLevelOwner => 'Owner';
+  String get boLibLevelOwner => 'Propietario';
 
   @override
-  String get boLibAccessRemove => 'Remove access';
+  String get boLibAccessRemove => 'Quitar acceso';
 
   @override
-  String get boLibDelete => 'Delete library';
+  String get boLibDelete => 'Borrar biblioteca';
 
   @override
   String boLibDeleteTitle(String name) {
-    return 'Delete $name?';
+    return '¿Borrar $name?';
   }
 
   @override
   String get boLibDeleteBody =>
-      'The library is removed from BookOrbit, with its books\' progress and highlights. The files on the server stay where they are.';
+      'La biblioteca se elimina de BookOrbit, junto con el progreso y los subrayados de sus libros. Los archivos del servidor no se tocan.';
 
   @override
-  String get boLibDeleted => 'Library deleted';
+  String get boLibDeleted => 'Biblioteca borrada';
 
   @override
-  String get boFolderPickTitle => 'Choose a folder';
+  String get boFolderPickTitle => 'Elige una carpeta';
 
   @override
-  String get boFolderUseThis => 'Use this folder';
+  String get boFolderUseThis => 'Usar esta carpeta';
 
   @override
-  String get boFolderEmpty => 'No folders inside';
+  String get boFolderEmpty => 'No hay carpetas dentro';
 
   @override
-  String get statsTotalTime => 'TOTAL TIME';
+  String get statsTotalTime => 'TIEMPO TOTAL';
 
   @override
-  String get statsTotalReadingTime => 'TOTAL READING TIME';
+  String get statsTotalReadingTime => 'TIEMPO TOTAL DE LECTURA';
 
   @override
   String statsDaysOfTime(String days) {
-    return 'That\'s $days days';
+    return 'Son $days días';
   }
 
   @override
   String statsHoursOfTime(String hours) {
-    return 'That\'s $hours hours';
+    return 'Son $hours horas';
   }
 
   @override
-  String get statsMediaAll => 'All';
+  String get statsMediaAll => 'Todo';
 
   @override
-  String get statsMediaListening => 'Listening';
+  String get statsMediaListening => 'Escucha';
 
   @override
-  String get statsMediaReading => 'Reading';
+  String get statsMediaReading => 'Lectura';
 
   @override
   String statsZoneMismatch(String server, String phone) {
-    return 'BookOrbit counts your days in $server, but this phone is set to $phone. Time late in the day can land on the wrong day.';
+    return 'BookOrbit cuenta tus días según la zona $server, pero este teléfono usa $phone. El tiempo de última hora puede caer en el día equivocado.';
   }
 
   @override
   String statsZoneUse(String zone) {
-    return 'Use $zone';
+    return 'Usar $zone';
   }
 
   @override
   String statsZoneSaved(String zone) {
-    return 'BookOrbit now uses $zone. Older days can take a few minutes to catch up.';
+    return 'BookOrbit ya usa $zone. Los días anteriores pueden tardar unos minutos en actualizarse.';
   }
 
   @override
-  String get statsZoneFailed => 'Couldn\'t change the time zone on BookOrbit';
+  String get statsZoneFailed =>
+      'No se ha podido cambiar la zona horaria en BookOrbit';
 
   @override
-  String get statsTimeOfDay => 'Time of day';
+  String get statsTimeOfDay => 'Hora del día';
 
   @override
   String statsBusiestAround(String time) {
-    return 'Busiest around $time';
+    return 'Más actividad hacia las $time';
   }
 
   @override
-  String get statsFinishedByMonth => 'Books finished by month';
+  String get statsFinishedByMonth => 'Libros terminados por mes';
 
   @override
   String statsFinishedLast12(int count) {
-    return '$count in the last 12 months';
+    return '$count en los últimos 12 meses';
   }
 
   @override
-  String get statsWhereTitle => 'Where you listen and read';
+  String get statsWhereTitle => 'Dónde escuchas y lees';
 
   @override
-  String get statsLast12Months => 'Last 12 months';
+  String get statsLast12Months => 'Últimos 12 meses';
 
   @override
-  String get statsHabits => 'Habits';
+  String get statsHabits => 'Hábitos';
 
   @override
-  String get statsTypicalSession => 'Typical session';
+  String get statsTypicalSession => 'Sesión habitual';
 
   @override
-  String get statsProgressPerSession => 'Progress per session';
+  String get statsProgressPerSession => 'Progreso por sesión';
 
   @override
-  String get statsTimeToFinish => 'Time to finish';
+  String get statsTimeToFinish => 'Tiempo para terminar';
 
   @override
   String statsDayCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count days',
-      one: '1 day',
+      other: '$count días',
+      one: '1 día',
     );
     return '$_temp0';
   }
 
   @override
-  String get statsBooksStarted => 'Books started';
+  String get statsBooksStarted => 'Libros empezados';
 
   @override
-  String get statsBooksInProgress => 'In progress';
+  String get statsBooksInProgress => 'En curso';
 
   @override
-  String get statsAverageProgress => 'Average progress';
+  String get statsAverageProgress => 'Progreso medio';
 
   @override
-  String get statsTopBooks => 'Top books';
+  String get statsTopBooks => 'Libros destacados';
 
   @override
-  String get statsYearRead => 'Read';
+  String get statsYearRead => 'Leídos';
 
   @override
   String boNotificationsUnread(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count unread',
-      one: '1 unread',
-      zero: 'Nothing new',
+      other: '$count sin leer',
+      one: '1 sin leer',
+      zero: 'Nada nuevo',
     );
     return '$_temp0';
   }
 
   @override
-  String get boNotificationsMarkAllRead => 'Mark all read';
+  String get boNotificationsMarkAllRead => 'Marcar todo leído';
 
   @override
-  String get boNotificationsClearAll => 'Clear all';
+  String get boNotificationsClearAll => 'Borrar todo';
 
   @override
-  String get boNotificationsClearTitle => 'Clear all notifications?';
+  String get boNotificationsClearTitle => '¿Borrar todas las notificaciones?';
 
   @override
   String get boNotificationsClearBody =>
-      'This removes every notification from your BookOrbit account.';
+      'Se eliminan todas las notificaciones de tu cuenta de BookOrbit.';
 
   @override
-  String get boNotificationsEmpty => 'No notifications yet';
+  String get boNotificationsEmpty => 'Aún no hay notificaciones';
 
   @override
-  String get boNotificationsLoadFailed => 'Couldn\'t load notifications';
+  String get boNotificationsLoadFailed =>
+      'No se han podido cargar las notificaciones';
 
   @override
   String get boNotificationsUpdateFailed =>
-      'Couldn\'t update notifications on BookOrbit';
+      'No se han podido actualizar las notificaciones en BookOrbit';
 
   @override
   String boNotificationsOccurrences(int count) {
-    return 'Happened $count times';
+    return 'Ha ocurrido $count veces';
   }
 
   @override
-  String get boNotificationsSettings => 'Notification settings';
+  String get boNotificationsSettings => 'Ajustes de notificaciones';
 
   @override
   String get boNotificationsSettingsIntro =>
-      'Choose which notifications BookOrbit keeps for you.';
+      'Elige qué notificaciones guarda BookOrbit para ti.';
 
   @override
   String get boNotificationsProblemsHint =>
-      'Problems only notifies you when something fails or needs attention.';
+      '«Problemas» te avisa únicamente cuando algo falla o requiere atención.';
 
   @override
-  String get boNotificationLevelOff => 'Off';
+  String get boNotificationLevelOff => 'Apagado';
 
   @override
-  String get boNotificationLevelProblems => 'Problems';
+  String get boNotificationLevelProblems => 'Problemas';
 
   @override
-  String get boNotificationLevelAll => 'All';
+  String get boNotificationLevelAll => 'Todo';
 
   @override
-  String get boNotificationsSaved => 'Notification settings saved';
+  String get boNotificationsSaved => 'Ajustes de notificaciones guardados';
 
   @override
   String get boNotificationsSaveFailed =>
-      'Couldn\'t save notification settings';
+      'No se han podido guardar los ajustes de notificaciones';
 
   @override
-  String get boNotificationGroupLibrary => 'Library';
+  String get boNotificationGroupLibrary => 'Biblioteca';
 
   @override
-  String get boNotificationGroupFiles => 'Files';
+  String get boNotificationGroupFiles => 'Archivos';
 
   @override
-  String get boNotificationGroupIntegrations => 'Integrations';
+  String get boNotificationGroupIntegrations => 'Integraciones';
 
   @override
   String get boNotificationGroupPersonal => 'Personal';
 
   @override
-  String get boNotifyScanning => 'Library scanning';
+  String get boNotifyScanning => 'Escaneo de bibliotecas';
 
   @override
   String get boNotifyScanningDesc =>
-      'When a library scan finishes, fails, or finds missing books.';
+      'Cuando un escaneo termina, falla o detecta libros desaparecidos.';
 
   @override
-  String get boNotifyMetadata => 'Metadata fetching';
+  String get boNotifyMetadata => 'Obtención de metadatos';
 
   @override
   String get boNotifyMetadataDesc =>
-      'When metadata lookups for your books finish or fail.';
+      'Cuando las búsquedas de metadatos de tus libros terminan o fallan.';
 
   @override
-  String get boNotifyAuthorEnrichment => 'Author details';
+  String get boNotifyAuthorEnrichment => 'Datos de autores';
 
   @override
   String get boNotifyAuthorEnrichmentDesc =>
-      'When author biographies and photos finish downloading.';
+      'Cuando terminan de descargarse biografías y fotos de autores.';
 
   @override
-  String get boNotifyFileWriteBack => 'Saving to files';
+  String get boNotifyFileWriteBack => 'Guardado en archivos';
 
   @override
   String get boNotifyFileWriteBackDesc =>
-      'When edited details are saved into the book files on disk.';
+      'Cuando los datos editados se guardan en los archivos de los libros.';
 
   @override
-  String get boNotifyFileRename => 'File renaming';
+  String get boNotifyFileRename => 'Cambio de nombre de archivos';
 
   @override
   String get boNotifyFileRenameDesc =>
-      'When a book file is renamed to match your naming pattern.';
+      'Cuando un archivo se renombra según tu patrón de nombres.';
 
   @override
-  String get boNotifyBulkRename => 'Bulk renaming';
+  String get boNotifyBulkRename => 'Renombrado masivo';
 
   @override
   String get boNotifyBulkRenameDesc =>
-      'When renaming many books, or moving books between libraries, finishes or fails.';
+      'Cuando renombrar muchos libros, o moverlos entre bibliotecas, termina o falla.';
 
   @override
-  String get boNotifyMigration => 'Imports';
+  String get boNotifyMigration => 'Importaciones';
 
   @override
   String get boNotifyMigrationDesc =>
-      'When an import from another library app finishes or fails.';
+      'Cuando una importación desde otra app de biblioteca termina o falla.';
 
   @override
   String get boNotifyBookDock => 'Book Dock';
 
   @override
   String get boNotifyBookDockDesc =>
-      'When Book Dock finishes adding books or runs into problems.';
+      'Cuando Book Dock termina de añadir libros o tiene problemas.';
 
   @override
-  String get boNotifyBookRequests => 'Book requests';
+  String get boNotifyBookRequests => 'Peticiones de libros';
 
   @override
   String get boNotifyBookRequestsDesc =>
-      'When a book request is submitted or decided, or the book becomes available.';
+      'Cuando se envía o resuelve una petición, o el libro pasa a estar disponible.';
 
   @override
-  String get boNotifyEmail => 'Email delivery';
+  String get boNotifyEmail => 'Envío por correo';
 
   @override
   String get boNotifyEmailDesc =>
-      'When sending a book by email works or fails.';
+      'Cuando el envío de un libro por correo funciona o falla.';
 
   @override
-  String get boNotifyAchievements => 'Achievements';
+  String get boNotifyAchievements => 'Logros';
 
   @override
-  String get boNotifyAchievementsDesc => 'When you unlock a new achievement.';
+  String get boNotifyAchievementsDesc => 'Cuando desbloqueas un logro nuevo.';
 
   @override
-  String get achievementsTitle => 'Achievements';
+  String get achievementsTitle => 'Logros';
 
   @override
   String achievementsEarnedSummary(int earned, int total) {
-    return '$earned of $total earned';
+    return '$earned de $total conseguidos';
   }
 
   @override
-  String get achievementsFilterAll => 'All';
+  String get achievementsFilterAll => 'Todos';
 
   @override
-  String get achievementsFilterEarned => 'Earned';
+  String get achievementsFilterEarned => 'Conseguidos';
 
   @override
-  String get achievementsFilterInProgress => 'In progress';
+  String get achievementsFilterInProgress => 'En curso';
 
   @override
-  String get achievementsFilterLocked => 'Locked';
+  String get achievementsFilterLocked => 'Bloqueados';
 
   @override
-  String get achievementsCategoryReading => 'Reading';
+  String get achievementsCategoryReading => 'Lectura';
 
   @override
-  String get achievementsCategoryLibrary => 'Library';
+  String get achievementsCategoryLibrary => 'Biblioteca';
 
   @override
-  String get achievementsCategoryExploration => 'Exploration';
+  String get achievementsCategoryExploration => 'Exploración';
 
   @override
-  String get achievementsCategoryDedication => 'Dedication';
+  String get achievementsCategoryDedication => 'Dedicación';
 
   @override
-  String get achievementsCategoryDevices => 'Devices';
+  String get achievementsCategoryDevices => 'Dispositivos';
 
   @override
-  String get achievementsRarityCommon => 'Common';
+  String get achievementsRarityCommon => 'Común';
 
   @override
-  String get achievementsRarityRare => 'Rare';
+  String get achievementsRarityRare => 'Raro';
 
   @override
-  String get achievementsRarityEpic => 'Epic';
+  String get achievementsRarityEpic => 'Épico';
 
   @override
-  String get achievementsRarityLegendary => 'Legendary';
+  String get achievementsRarityLegendary => 'Legendario';
 
   @override
-  String get achievementsLoadFailed => 'Couldn\'t load achievements';
+  String get achievementsLoadFailed => 'No se han podido cargar los logros';
 
   @override
-  String get achievementsNoneMatch => 'No achievements match this filter';
+  String get achievementsNoneMatch => 'Ningún logro coincide con este filtro';
 
   @override
-  String get achievementsSecretName => 'Secret achievement';
+  String get achievementsSecretName => 'Logro secreto';
 
   @override
-  String get achievementsSecretHint => 'Keep reading to reveal this one.';
+  String get achievementsSecretHint => 'Sigue leyendo para descubrirlo.';
 
   @override
   String achievementsEarnedOn(String date) {
-    return 'Earned $date';
+    return 'Conseguido el $date';
   }
 
   @override
   String achievementsWhileReading(String title) {
-    return 'While reading $title';
+    return 'Leyendo $title';
   }
 
   @override
   String achievementsTierOf(int earned, int total) {
-    return 'Tier $earned of $total';
+    return 'Nivel $earned de $total';
   }
 
   @override
-  String get achievementsTiers => 'Tiers';
+  String get achievementsTiers => 'Niveles';
 
   @override
-  String get achievementsAllTiers => 'Every tier earned';
+  String get achievementsAllTiers => 'Todos los niveles conseguidos';
 
   @override
   String achievementsProgress(String current, String threshold) {
@@ -13784,54 +13911,54 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String achievementsProgressBooks(String current, String threshold) {
-    return '$current / $threshold books';
+    return '$current / $threshold libros';
   }
 
   @override
   String achievementsProgressPages(String current, String threshold) {
-    return '$current / $threshold pages';
+    return '$current / $threshold páginas';
   }
 
   @override
   String achievementsProgressHours(String current, String threshold) {
-    return '$current / $threshold hours';
+    return '$current / $threshold horas';
   }
 
   @override
   String achievementsProgressAnnotations(String current, String threshold) {
-    return '$current / $threshold highlights and notes';
+    return '$current / $threshold subrayados y notas';
   }
 
   @override
   String achievementsProgressRatings(String current, String threshold) {
-    return '$current / $threshold ratings';
+    return '$current / $threshold valoraciones';
   }
 
   @override
   String achievementsProgressGenres(String current, String threshold) {
-    return '$current / $threshold genres';
+    return '$current / $threshold géneros';
   }
 
   @override
   String achievementsProgressLanguages(String current, String threshold) {
-    return '$current / $threshold languages';
+    return '$current / $threshold idiomas';
   }
 
   @override
   String achievementsProgressDays(String current, String threshold) {
-    return '$current / $threshold days';
+    return '$current / $threshold días';
   }
 
   @override
-  String get achievementsHowToGetIt => 'How to get it';
+  String get achievementsHowToGetIt => 'Cómo conseguirlo';
 
   @override
   String achievementsHintReadingPace(int count, int days) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You read $count hours in the last $days days.',
-      one: 'You read 1 hour in the last $days days.',
+      other: 'Has leído $count horas en los últimos $days días.',
+      one: 'Has leído 1 hora en los últimos $days días.',
     );
     return '$_temp0';
   }
@@ -13841,8 +13968,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'About $count days at this pace.',
-      one: 'About 1 day at this pace.',
+      other: 'Unos $count días a este ritmo.',
+      one: 'Alrededor de 1 día a este ritmo.',
     );
     return '$_temp0';
   }
@@ -13852,8 +13979,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'About $count weeks at this pace.',
-      one: 'About 1 week at this pace.',
+      other: 'Unas $count semanas a este ritmo.',
+      one: 'Alrededor de 1 semana a este ritmo.',
     );
     return '$_temp0';
   }
@@ -13863,8 +13990,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'About $count months at this pace.',
-      one: 'About 1 month at this pace.',
+      other: 'Unos $count meses a este ritmo.',
+      one: 'Alrededor de 1 mes a este ritmo.',
     );
     return '$_temp0';
   }
@@ -13874,8 +14001,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books from the ${decade}s are waiting on your shelves.',
-      one: '1 book from the ${decade}s is waiting on your shelves.',
+      other: '$count libros de los años $decade te esperan en tus estanterías.',
+      one: '1 libro de los años $decade te espera en tus estanterías.',
     );
     return '$_temp0';
   }
@@ -13885,32 +14012,33 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books from the ${century}s are waiting on your shelves.',
-      one: '1 book from the ${century}s is waiting on your shelves.',
+      other:
+          '$count libros de los años $century te esperan en tus estanterías.',
+      one: '1 libro de los años $century te espera en tus estanterías.',
     );
     return '$_temp0';
   }
 
   @override
   String achievementsHintStalled(String title, String percent, String date) {
-    return '$title is $percent read and was started on $date.';
+    return 'Llevas un $percent de $title, empezado el $date.';
   }
 
   @override
   String achievementsHintStalledNoProgress(String title, String date) {
-    return '$title was started on $date.';
+    return 'Empezaste $title el $date.';
   }
 
   @override
-  String get achievementsHintUntitledBook => 'A book in progress';
+  String get achievementsHintUntitledBook => 'Un libro en curso';
 
   @override
   String achievementsHintNearlyFinished(int count, String percent) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books in progress are past $percent.',
-      one: '1 book in progress is past $percent.',
+      other: '$count libros en curso superan el $percent.',
+      one: '1 libro en curso supera el $percent.',
     );
     return '$_temp0';
   }
@@ -13920,8 +14048,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books you finished have no rating yet.',
-      one: '1 book you finished has no rating yet.',
+      other: '$count libros que terminaste aún no tienen valoración.',
+      one: '1 libro que terminaste aún no tiene valoración.',
     );
     return '$_temp0';
   }
@@ -13931,8 +14059,9 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books under $pages pages are waiting on your shelves.',
-      one: '1 book under $pages pages is waiting on your shelves.',
+      other:
+          '$count libros de menos de $pages páginas te esperan en tus estanterías.',
+      one: '1 libro de menos de $pages páginas te espera en tus estanterías.',
     );
     return '$_temp0';
   }
@@ -13942,8 +14071,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count are already in progress.',
-      one: '1 is already in progress.',
+      other: '$count ya están en curso.',
+      one: '1 ya está en curso.',
     );
     return '$_temp0';
   }
@@ -13954,8 +14083,8 @@ class AppLocalizationsEs extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          '$count books of $pages pages or more are waiting on your shelves.',
-      one: '1 book of $pages pages or more is waiting on your shelves.',
+          '$count libros de $pages páginas o más te esperan en tus estanterías.',
+      one: '1 libro de $pages páginas o más te espera en tus estanterías.',
     );
     return '$_temp0';
   }
@@ -13965,15 +14094,16 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books published before $year are waiting on your shelves.',
-      one: '1 book published before $year is waiting on your shelves.',
+      other:
+          '$count libros publicados antes de $year te esperan en tus estanterías.',
+      one: '1 libro publicado antes de $year te espera en tus estanterías.',
     );
     return '$_temp0';
   }
 
   @override
   String achievementsHintAuthorUnread(String author, int finished, int count) {
-    return '$author: $finished finished, $count more on your shelves.';
+    return '$author: $finished terminados, $count más en tus estanterías.';
   }
 
   @override
@@ -13981,8 +14111,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books in $language are waiting on your shelves.',
-      one: '1 book in $language is waiting on your shelves.',
+      other: '$count libros en $language te esperan en tus estanterías.',
+      one: '1 libro en $language te espera en tus estanterías.',
     );
     return '$_temp0';
   }
@@ -13992,8 +14122,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You have read in $count months of $year so far.',
-      one: 'You have read in 1 month of $year so far.',
+      other: 'Has leído en $count meses de $year hasta ahora.',
+      one: 'Has leído en 1 mes de $year hasta ahora.',
     );
     return '$_temp0';
   }
@@ -14003,20 +14133,20 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$months are left.',
-      one: '$months is left.',
+      other: 'Faltan $months.',
+      one: 'Falta $months.',
     );
     return '$_temp0';
   }
 
   @override
   String achievementsHintNoLongBook(String pages) {
-    return 'No book on your shelves has $pages pages or more yet.';
+    return 'Ningún libro de tus estanterías tiene aún $pages páginas o más.';
   }
 
   @override
   String achievementsHintNothingBefore(String year) {
-    return 'Nothing on your shelves was published before $year.';
+    return 'Nada de tus estanterías se publicó antes de $year.';
   }
 
   @override
@@ -14024,8 +14154,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Your shelves span only $count decades so far.',
-      one: 'Your shelves span only 1 decade so far.',
+      other: 'Tus estanterías solo abarcan $count décadas por ahora.',
+      one: 'Tus estanterías solo abarcan 1 década por ahora.',
     );
     return '$_temp0';
   }
@@ -14035,187 +14165,186 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Your shelves span only $count centuries so far.',
-      one: 'Your shelves span only 1 century so far.',
+      other: 'Tus estanterías solo abarcan $count siglos por ahora.',
+      one: 'Tus estanterías solo abarcan 1 siglo por ahora.',
     );
     return '$_temp0';
   }
 
   @override
   String achievementsHintMissedMonth(String month, String year) {
-    return 'You did not read in $month, so $year is out of reach. The count starts again in January.';
+    return 'No leíste en $month, así que $year ya no es posible. La cuenta vuelve a empezar en enero.';
   }
 
   @override
-  String get achievementsSwitch => 'Achievements';
+  String get achievementsSwitch => 'Logros';
 
   @override
   String get achievementsSwitchSubtitle =>
-      'Track achievements on BookOrbit. Turning this off hides them here and on the web.';
+      'Registra logros en BookOrbit. Si lo desactivas, se ocultan aquí y en la web.';
 
   @override
-  String get achievementsTurnedOn => 'Achievements turned on';
+  String get achievementsTurnedOn => 'Logros activados';
 
   @override
-  String get achievementsTurnedOff => 'Achievements turned off';
+  String get achievementsTurnedOff => 'Logros desactivados';
 
   @override
   String get achievementsSwitchFailed =>
-      'Couldn\'t change achievements on BookOrbit';
+      'No se han podido cambiar los logros en BookOrbit';
 
   @override
-  String get boLibraryVisibilityTitle => 'Library visibility';
+  String get boLibraryVisibilityTitle => 'Visibilidad de bibliotecas';
 
   @override
   String get boLibraryVisibilityIntro =>
-      'Hide a library from any of these places. It stays in the library list, search and its own page. This is saved on your account, so the web app follows it too.';
+      'Oculta una biblioteca en cualquiera de estos sitios. Sigue en la lista de bibliotecas, en la búsqueda y en su página. Se guarda en tu cuenta, así que la web también lo aplica.';
 
   @override
-  String get boLibraryVisibilityShelves => 'Shelves';
+  String get boLibraryVisibilityShelves => 'Estanterías';
 
   @override
   String get boLibraryVisibilityShelvesDesc =>
-      'Continue Reading, Continue Listening, Up Next in Series and Discover Something New.';
+      'Seguir leyendo, Continuar escuchando, Siguiente en la serie y Descubrir algo nuevo.';
 
   @override
   String get boLibraryVisibilitySeries => 'Series';
 
   @override
   String get boLibraryVisibilitySeriesDesc =>
-      'The Series page. A series split across libraries keeps the books from libraries still shown.';
+      'La página Series. Una serie repartida entre bibliotecas conserva los libros de las que sigan visibles.';
 
   @override
-  String get boLibraryVisibilityStats => 'Stats';
+  String get boLibraryVisibilityStats => 'Estadísticas';
 
   @override
   String get boLibraryVisibilityStatsDesc =>
-      'Stats, reading history and Year in Review. Reading is still recorded, so showing the library again brings its numbers back.';
+      'Estadísticas, historial de lectura y Resumen del año. La lectura se sigue registrando, así que al volver a mostrarla regresan sus cifras.';
 
   @override
   String get boLibraryVisibilitySaveFailed =>
-      'Couldn\'t save library visibility';
+      'No se ha podido guardar la visibilidad';
 
   @override
-  String get readAlongPaused => 'Paused';
+  String get readAlongPaused => 'En pausa';
 
   @override
-  String get readAlongPausedHint =>
-      'It keeps its place and starts again once resumed.';
+  String get readAlongPausedHint => 'Conserva la posición y sigue al reanudar.';
 
   @override
-  String get readAlongPause => 'Pause';
+  String get readAlongPause => 'Pausar';
 
   @override
-  String get readAlongResume => 'Resume';
+  String get readAlongResume => 'Reanudar';
 
   @override
   String boQuickMatchStillRunning(int count) {
-    return 'Still matching on the server ($count)';
+    return 'El servidor sigue buscando coincidencias ($count)';
   }
 
   @override
   String get boQuickMatchBusy =>
-      'The server already has too many matches waiting. Try again once some finish.';
+      'El servidor ya tiene demasiadas búsquedas en espera. Inténtalo cuando terminen algunas.';
 
   @override
-  String get boNotifyStoryGuides => 'Story guides';
+  String get boNotifyStoryGuides => 'Guías de la historia';
 
   @override
   String get boNotifyStoryGuidesDesc =>
-      'When a story guide you started building is ready or fails.';
+      'Cuando una guía que empezaste a crear está lista o falla.';
 
   @override
-  String get boNotifyBulkActions => 'Bulk actions';
+  String get boNotifyBulkActions => 'Acciones masivas';
 
   @override
   String get boNotifyBulkActionsDesc =>
-      'When a bulk action you started finishes after you left it, stops, or is cut short by a restart.';
+      'Cuando una acción masiva tuya termina tras salir de ella, se detiene o la corta un reinicio.';
 
   @override
-  String get boNotifyReadAlong => 'Read alongs';
+  String get boNotifyReadAlong => 'Versiones para leer a la vez';
 
   @override
   String get boNotifyReadAlongDesc =>
-      'When a read along you started is ready, needs a look, or fails.';
+      'Cuando una versión para leer a la vez tuya está lista, requiere revisión o falla.';
 
   @override
-  String get readAlongCreate => 'Create read along';
+  String get readAlongCreate => 'Crear versión para leer a la vez';
 
   @override
   String get readAlongLoadFailed =>
-      'Couldn\'t check whether a read along can be made for this book.';
+      'No se ha podido comprobar si se puede crear una versión para leer a la vez de este libro.';
 
   @override
-  String get readAlongCheckAgain => 'Check again';
+  String get readAlongCheckAgain => 'Comprobar de nuevo';
 
   @override
   String get readAlongWhyWorkerOffline =>
-      'BookOrbit\'s read along worker is offline right now.';
+      'El worker de Leer a la vez de BookOrbit está sin conexión.';
 
   @override
   String get readAlongWhyWorkerOutdated =>
-      'BookOrbit\'s read along worker needs an update to work with this server.';
+      'Hay que actualizar el worker de Leer a la vez de BookOrbit para este servidor.';
 
   @override
   String get readAlongWhyFilesMissing =>
-      'Restore this book\'s missing files to make a read along.';
+      'Restaura los archivos que faltan para crear una versión para leer a la vez.';
 
   @override
   String get readAlongWhyNoEpub =>
-      'Add a plain EPUB to this book to make a read along.';
+      'Añade un EPUB normal a este libro para crear una versión para leer a la vez.';
 
   @override
   String get readAlongWhyNoEpubHasOne =>
-      'This book already has a read along and no plain EPUB to make another from.';
+      'Este libro ya tiene versión para leer a la vez y no hay un EPUB normal para crear otra.';
 
   @override
   String get readAlongWhyTooManyTracks =>
-      'This audiobook has more files than a read along can be made from.';
+      'Este audiolibro tiene demasiados archivos para crear una versión para leer a la vez.';
 
   @override
   String get readAlongWhyEpubNotAllowed =>
-      'This library doesn\'t take EPUB files, so a read along can\'t be added.';
+      'Esta biblioteca no admite EPUB, así que no se puede añadir una versión para leer a la vez.';
 
   @override
   String get readAlongWhyNotMounted =>
-      'BookOrbit\'s read along worker can\'t reach this library\'s folder.';
+      'El worker de Leer a la vez de BookOrbit no accede a la carpeta de esta biblioteca.';
 
   @override
   String get readAlongWhyReadOnly =>
-      'This library is read only, so BookOrbit can\'t add a read along to it.';
+      'Esta biblioteca es de solo lectura y BookOrbit no puede añadirle una versión para leer a la vez.';
 
   @override
   String get readAlongWhyRunning =>
-      'A read along is already being made for this book.';
+      'Ya se está creando una versión para leer a la vez para este libro.';
 
   @override
   String get readAlongWhyUnknown =>
-      'A read along can\'t be made for this book right now.';
+      'Ahora mismo no se puede crear una versión para leer a la vez para este libro.';
 
   @override
-  String get readAlongSheetTitle => 'Create a read along';
+  String get readAlongSheetTitle => 'Crear versión para leer a la vez';
 
   @override
   String get readAlongSheetIntro =>
-      'BookOrbit matches the narration to the ebook text and adds an EPUB that highlights along with the audio.';
+      'BookOrbit ajusta la narración al texto del ebook y añade un EPUB que se resalta al ritmo del audio.';
 
   @override
   String get readAlongEbook => 'Ebook';
 
   @override
   String get readAlongEbookHint =>
-      'Pick the plain EPUB that matches the narration.';
+      'Elige el EPUB normal que corresponde a la narración.';
 
   @override
-  String get readAlongAudio => 'Audiobook';
+  String get readAlongAudio => 'Audiolibro';
 
   @override
   String readAlongTracks(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count tracks',
-      one: '1 track',
+      other: '$count pistas',
+      one: '1 pista',
     );
     return '$_temp0';
   }
@@ -14225,15 +14354,15 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'This book already has $count read alongs',
-      one: 'This book already has a read along',
+      other: 'Este libro ya tiene $count versiones para leer a la vez',
+      one: 'Este libro ya tiene una versión para leer a la vez',
     );
     return '$_temp0';
   }
 
   @override
   String readAlongReplace(String name) {
-    return 'Replace $name';
+    return 'Sustituir $name';
   }
 
   @override
@@ -14241,278 +14370,282 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Keep all of them',
-      one: 'Keep both',
+      other: 'Conservar todas',
+      one: 'Conservar ambas',
     );
     return '$_temp0';
   }
 
   @override
-  String get readAlongKeepHint =>
-      'The new read along is added as another file.';
+  String get readAlongKeepHint => 'La nueva se añade como otro archivo.';
 
   @override
   String get readAlongReplaceHint =>
-      'The old file is only replaced once the new one passes its checks, and reading spots carry over.';
+      'El archivo antiguo solo se sustituye cuando el nuevo pasa las comprobaciones, y se conservan las posiciones de lectura.';
 
   @override
   String get readAlongReplaceNotAllowed =>
-      'Replacing a read along needs permission to delete books, so the new one is added as another file.';
+      'Para sustituirla necesitas permiso para borrar libros, así que la nueva se añade como otro archivo.';
 
   @override
-  String get readAlongMadeByBookOrbit => 'Made by BookOrbit';
+  String get readAlongMadeByBookOrbit => 'Creada por BookOrbit';
 
   @override
-  String get readAlongImported => 'Imported';
+  String get readAlongImported => 'Importada';
 
   @override
-  String get readAlongLanguage => 'Narration language';
+  String get readAlongLanguage => 'Idioma de la narración';
 
   @override
-  String get readAlongPickLanguage => 'Choose a language';
+  String get readAlongPickLanguage => 'Elige un idioma';
 
   @override
   String readAlongLanguageUnsupported(String language) {
-    return 'The speech model doesn\'t know this book\'s language ($language).';
+    return 'El modelo de voz no conoce el idioma de este libro ($language).';
   }
 
   @override
-  String get readAlongLanguageFromBook => 'From this book\'s details.';
+  String get readAlongLanguageFromBook => 'Según los datos del libro.';
 
   @override
-  String get readAlongLanguageIsDefault => 'Your default language.';
+  String get readAlongLanguageIsDefault => 'Tu idioma predeterminado.';
 
   @override
-  String get readAlongLanguageSaved => 'Saved as your default language.';
+  String get readAlongLanguageSaved => 'Guardado como idioma predeterminado.';
 
   @override
-  String get readAlongSetDefault => 'Set as default';
+  String get readAlongSetDefault => 'Usar como predeterminado';
 
   @override
-  String get readAlongDefaultFailed => 'Couldn\'t save your default language.';
+  String get readAlongDefaultFailed =>
+      'No se ha podido guardar tu idioma predeterminado.';
 
   @override
-  String get readAlongHighlighting => 'Highlighting';
+  String get readAlongHighlighting => 'Resaltado';
 
   @override
-  String get readAlongSentence => 'Sentence';
+  String get readAlongSentence => 'Frase';
 
   @override
   String get readAlongSentenceHint =>
-      'Highlights one sentence at a time. Recommended.';
+      'Resalta una frase cada vez. Recomendado.';
 
   @override
-  String get readAlongWord => 'Word';
+  String get readAlongWord => 'Palabra';
 
   @override
   String get readAlongWordHint =>
-      'Highlights each word. Takes longer and makes a bigger file. Still experimental.';
+      'Resalta cada palabra. Tarda más y genera un archivo mayor. Aún experimental.';
 
   @override
   String readAlongEstimatedSize(String size) {
-    return 'Estimated size: $size';
+    return 'Tamaño estimado: $size';
   }
 
   @override
   String get readAlongBackgroundNote =>
-      'Runs on the server, so you can close this. Long audiobooks can take hours, and the first run for a language downloads its speech model.';
+      'Se ejecuta en el servidor, así que puedes cerrar esto. Los audiolibros largos pueden tardar horas y la primera vez con un idioma se descarga su modelo de voz.';
 
   @override
   String readAlongLowDisk(String needed, String free) {
-    return 'Low disk space: this needs about $needed of working space on the worker, which has $free free.';
+    return 'Poco espacio: hacen falta unos $needed de trabajo en el worker, que tiene $free libres.';
   }
 
   @override
-  String get readAlongStart => 'Start';
+  String get readAlongStart => 'Empezar';
 
   @override
   String get readAlongStartFailed =>
-      'The read along couldn\'t be started. Try again.';
+      'No se ha podido iniciar la versión para leer a la vez. Inténtalo de nuevo.';
 
   @override
   String get readAlongStartInvalid =>
-      'Some of the picked files are no longer on this book. Check them and try again.';
+      'Algunos archivos elegidos ya no están en este libro. Revísalos e inténtalo de nuevo.';
 
   @override
   String get readAlongStartOffline =>
-      'BookOrbit\'s read along worker is offline. Try again later.';
+      'El worker de Leer a la vez de BookOrbit está sin conexión. Inténtalo más tarde.';
 
   @override
-  String get readAlongNotAllowed => 'You don\'t have permission to do that.';
+  String get readAlongNotAllowed => 'No tienes permiso para hacer eso.';
 
   @override
-  String get readAlongGone => 'This read along job is gone.';
+  String get readAlongGone => 'Esta tarea de Leer a la vez ya no existe.';
 
   @override
   String get readAlongMovedOn =>
-      'This job had already moved on. It now shows where it is.';
+      'La tarea ya había avanzado. Ahora se muestra su estado.';
 
   @override
-  String get readAlongActionFailed => 'That didn\'t go through. Try again.';
+  String get readAlongActionFailed =>
+      'No se ha completado. Inténtalo de nuevo.';
 
   @override
   String readAlongStartedBy(String name) {
-    return 'Started by $name';
+    return 'Iniciada por $name';
   }
 
   @override
-  String get readAlongStartedByOther => 'Started by another user';
+  String get readAlongStartedByOther => 'Iniciada por otro usuario';
 
   @override
-  String get readAlongWaiting => 'Waiting to start';
+  String get readAlongWaiting => 'Esperando para empezar';
 
   @override
-  String get readAlongNextInLine => 'Next in line';
+  String get readAlongNextInLine => 'Siguiente en la cola';
 
   @override
   String readAlongJobsAhead(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count jobs ahead',
-      one: '1 job ahead',
+      other: '$count tareas por delante',
+      one: '1 tarea por delante',
     );
     return '$_temp0';
   }
 
   @override
-  String get readAlongStopping => 'Stopping';
+  String get readAlongStopping => 'Deteniendo';
 
   @override
   String get readAlongStoppingHint =>
-      'Finishing the current step, then it stops. Nothing will be added to this book.';
+      'Terminará el paso actual y se detendrá. No se añadirá nada a este libro.';
 
   @override
-  String get readAlongStagePreparingAudio => 'Preparing the audio';
+  String get readAlongStagePreparingAudio => 'Preparando el audio';
 
   @override
-  String get readAlongStageDownloadingModel => 'Downloading the speech model';
+  String get readAlongStageDownloadingModel => 'Descargando el modelo de voz';
 
   @override
-  String get readAlongStageListening => 'Listening to the narration';
+  String get readAlongStageListening => 'Escuchando la narración';
 
   @override
-  String get readAlongStageMarkingUp => 'Marking up the ebook text';
+  String get readAlongStageMarkingUp => 'Marcando el texto del ebook';
 
   @override
-  String get readAlongStageAligning => 'Matching the text to the narration';
+  String get readAlongStageAligning => 'Ajustando el texto a la narración';
 
   @override
-  String get readAlongStageChecking => 'Checking the result';
+  String get readAlongStageChecking => 'Comprobando el resultado';
 
   @override
-  String get readAlongStagePublishing => 'Adding the read along to this book';
+  String get readAlongStagePublishing =>
+      'Añadiendo la versión para leer a la vez al libro';
 
   @override
-  String get readAlongStageWorking => 'Working';
+  String get readAlongStageWorking => 'Procesando';
 
   @override
   String readAlongFileOf(int current, int total) {
-    return 'File $current of $total';
+    return 'Archivo $current de $total';
   }
 
   @override
   String readAlongTrackOf(int current, int total) {
-    return 'Track $current of $total';
+    return 'Pista $current de $total';
   }
 
   @override
   String readAlongChapterOf(int current, int total) {
-    return 'Chapter $current of $total';
+    return 'Capítulo $current de $total';
   }
 
   @override
   String readAlongStepOf(int current, int total) {
-    return 'Step $current of $total';
+    return 'Paso $current de $total';
   }
 
   @override
-  String get readAlongFirstRun => 'First run for this language';
+  String get readAlongFirstRun => 'Primera vez con este idioma';
 
   @override
-  String get readAlongJustStarted => 'Just started';
+  String get readAlongJustStarted => 'Recién iniciada';
 
   @override
   String readAlongRunningFor(String duration) {
-    return 'Running for $duration';
+    return 'En marcha desde hace $duration';
   }
 
   @override
   String get readAlongStepAudio => 'Audio';
 
   @override
-  String get readAlongStepSpeech => 'Speech';
+  String get readAlongStepSpeech => 'Voz';
 
   @override
-  String get readAlongStepText => 'Text';
+  String get readAlongStepText => 'Texto';
 
   @override
-  String get readAlongStepAlign => 'Align';
+  String get readAlongStepAlign => 'Ajuste';
 
   @override
-  String get readAlongStepCheck => 'Check';
+  String get readAlongStepCheck => 'Revisión';
 
   @override
-  String get readAlongStepAdd => 'Add';
+  String get readAlongStepAdd => 'Añadir';
 
   @override
-  String get readAlongReviewTitle => 'Ready for review';
+  String get readAlongReviewTitle => 'Lista para revisar';
 
   @override
   String readAlongReviewMatched(String percent) {
-    return '$percent of the text matched the narration. Check it before adding it to the book.';
+    return 'El $percent del texto coincide con la narración. Revísalo antes de añadirlo al libro.';
   }
 
   @override
-  String get readAlongReviewPlain => 'Check it before adding it to the book.';
+  String get readAlongReviewPlain => 'Revísala antes de añadirla al libro.';
 
   @override
   String get readAlongReviewWeb =>
-      'To leave chapters out and match again, open this book in BookOrbit on the web.';
+      'Para excluir capítulos y volver a ajustar, abre este libro en BookOrbit desde la web.';
 
   @override
   String readAlongReviewExpires(String date) {
-    return 'Thrown away on its own on $date unless you review it.';
+    return 'Se descartará automáticamente el $date si no la revisas.';
   }
 
   @override
-  String get readAlongAddAnyway => 'Add it anyway';
+  String get readAlongAddAnyway => 'Añadir igualmente';
 
   @override
-  String get readAlongDiscard => 'Discard';
+  String get readAlongDiscard => 'Descartar';
 
   @override
-  String get readAlongDiscardPrompt => 'Discard this read along?';
+  String get readAlongDiscardPrompt =>
+      '¿Descartar esta versión para leer a la vez?';
 
   @override
-  String get readAlongKeepIt => 'Keep it';
+  String get readAlongKeepIt => 'Conservar';
 
   @override
-  String get readAlongReady => 'Read along ready';
+  String get readAlongReady => 'Versión para leer a la vez lista';
 
   @override
-  String get readAlongReadyWarnings => 'Read along ready, with warnings';
+  String get readAlongReadyWarnings =>
+      'Versión para leer a la vez lista, con avisos';
 
   @override
-  String get readAlongAdded => 'Added to this book as a new EPUB.';
+  String get readAlongAdded => 'Añadida a este libro como un EPUB nuevo.';
 
   @override
   String get readAlongReplaced =>
-      'Replaced the old read along. Reading spots carry over.';
+      'Se ha sustituido la anterior. Se conservan las posiciones de lectura.';
 
   @override
   String readAlongMatchedSentences(String matched, String total) {
-    return '$matched of $total sentences matched the narration';
+    return '$matched de $total frases coinciden con la narración';
   }
 
   @override
   String readAlongAudioUsed(String percent) {
-    return '$percent of the audio used';
+    return '$percent del audio usado';
   }
 
   @override
   String readAlongOutside(String chapters) {
-    return 'Not in the narration, so left without audio: $chapters.';
+    return 'No están en la narración y quedan sin audio: $chapters.';
   }
 
   @override
@@ -14520,239 +14653,245 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count more chapters',
-      one: '1 more chapter',
+      other: '$count capítulos más',
+      one: '1 capítulo más',
     );
     return '$_temp0';
   }
 
   @override
   String get readAlongWarnUnaligned =>
-      'One or more audio tracks couldn\'t be matched.';
+      'No se ha podido ajustar una o varias pistas de audio.';
 
   @override
   String get readAlongWarnUnmatched =>
-      'A noticeable amount of the ebook text wasn\'t matched to the narration.';
+      'Una parte considerable del texto no coincide con la narración.';
 
   @override
   String get readAlongWarnInterpolated =>
-      'Some text timing was estimated between confident matches.';
+      'Parte de los tiempos se han estimado entre coincidencias fiables.';
 
   @override
   String get readAlongWarnDropped =>
-      'Some ebook text was left out of the highlighting.';
+      'Parte del texto del ebook ha quedado sin resaltado.';
 
   @override
-  String get readAlongFailed => 'Read along failed';
+  String get readAlongFailed => 'Ha fallado la versión para leer a la vez';
 
   @override
-  String get readAlongCancelled => 'Read along cancelled';
+  String get readAlongCancelled => 'Versión para leer a la vez cancelada';
 
   @override
-  String get readAlongDiscarded => 'Read along thrown away';
+  String get readAlongDiscarded => 'Versión para leer a la vez descartada';
 
   @override
-  String get readAlongNothingAdded => 'Nothing was added to this book.';
+  String get readAlongNothingAdded => 'No se ha añadido nada a este libro.';
 
   @override
   String get readAlongExpired =>
-      'It wasn\'t reviewed within 14 days, so nothing was added to this book.';
+      'No se revisó en 14 días, así que no se ha añadido nada a este libro.';
 
   @override
   String readAlongRetryUntil(String date) {
-    return 'Retry picks up from the last finished step until $date.';
+    return 'Hasta el $date, al reintentar se sigue desde el último paso completado.';
   }
 
   @override
-  String get readAlongStartOver => 'Start over';
+  String get readAlongStartOver => 'Empezar de cero';
 
   @override
-  String get readAlongCancel => 'Cancel read along';
+  String get readAlongCancel => 'Cancelar creación';
 
   @override
-  String get readAlongCancelPrompt => 'Cancel this read along?';
+  String get readAlongCancelPrompt =>
+      '¿Cancelar esta versión para leer a la vez?';
 
   @override
-  String get readAlongKeepRunning => 'Keep running';
+  String get readAlongKeepRunning => 'Seguir';
 
   @override
   String get readAlongErrorWorkerOffline =>
-      'BookOrbit couldn\'t reach its read along worker.';
+      'BookOrbit no ha podido contactar con su worker de Leer a la vez.';
 
   @override
   String get readAlongErrorWorkerCrashed =>
-      'The read along worker stopped unexpectedly.';
+      'El worker de Leer a la vez se ha detenido inesperadamente.';
 
   @override
-  String get readAlongErrorSourceMissing => 'A picked file is no longer there.';
+  String get readAlongErrorSourceMissing => 'Un archivo elegido ya no está.';
 
   @override
   String get readAlongErrorSourceChanged =>
-      'A picked file changed after the job started.';
+      'Un archivo elegido cambió tras iniciar la tarea.';
 
   @override
   String get readAlongErrorInvalidSource =>
-      'The EPUB or audiobook couldn\'t be read.';
+      'No se ha podido leer el EPUB o el audiolibro.';
 
   @override
   String get readAlongErrorLanguage =>
-      'The speech model doesn\'t know the picked language.';
+      'El modelo de voz no conoce el idioma elegido.';
 
   @override
   String get readAlongErrorStorage =>
-      'There isn\'t enough free disk space on the worker to finish.';
+      'No hay espacio libre suficiente en el worker para terminar.';
 
   @override
-  String get readAlongErrorAudio => 'The audiobook couldn\'t be prepared.';
+  String get readAlongErrorAudio => 'No se ha podido preparar el audiolibro.';
 
   @override
-  String get readAlongErrorModel => 'The speech model couldn\'t be downloaded.';
+  String get readAlongErrorModel =>
+      'No se ha podido descargar el modelo de voz.';
 
   @override
   String get readAlongErrorListening =>
-      'Speech recognition failed while listening to the narration.';
+      'El reconocimiento de voz ha fallado al escuchar la narración.';
 
   @override
   String get readAlongErrorMarkup =>
-      'The ebook text couldn\'t be prepared for matching.';
+      'No se ha podido preparar el texto del ebook.';
 
   @override
   String get readAlongErrorAlignment =>
-      'The text couldn\'t be matched to the narration.';
+      'No se ha podido ajustar el texto a la narración.';
 
   @override
-  String get readAlongErrorOutput => 'The new EPUB failed its checks.';
+  String get readAlongErrorOutput =>
+      'El nuevo EPUB no ha pasado las comprobaciones.';
 
   @override
   String get readAlongErrorPublish =>
-      'The new EPUB couldn\'t be added to this book.';
+      'No se ha podido añadir el nuevo EPUB a este libro.';
 
   @override
-  String get readAlongErrorDiscarded => 'It was thrown away at review.';
+  String get readAlongErrorDiscarded => 'Se descartó en la revisión.';
 
   @override
-  String get readAlongErrorCancelled => 'It was cancelled.';
+  String get readAlongErrorCancelled => 'Se canceló.';
 
   @override
   String get readAlongErrorUnknown =>
-      'Something went wrong while making the read along.';
+      'Algo ha fallado al crear la versión para leer a la vez.';
 
   @override
-  String get fileInfoNoAudiobook => 'No audiobook yet';
+  String get fileInfoNoAudiobook => 'Aún sin audiolibro';
 
   @override
-  String get fileInfoNoEbook => 'No e-book yet';
+  String get fileInfoNoEbook => 'Aún sin ebook';
 
   @override
-  String get fileInfoRequestedBySomeone => 'Requested by someone else';
+  String get fileInfoRequestedBySomeone => 'Pedido por otra persona';
 
   @override
-  String get fileInfoOwnedSeparately => 'In your library as a separate book';
+  String get fileInfoOwnedSeparately => 'En tu biblioteca como libro aparte';
 
   @override
-  String get fileInfoCopyPath => 'Copy path';
+  String get fileInfoCopyPath => 'Copiar ruta';
 
   @override
-  String get fileInfoSave => 'Save a copy';
+  String get fileInfoSave => 'Guardar una copia';
 
   @override
-  String get fileInfoSaveFailed => 'Couldn\'t save the file';
+  String get fileInfoSaveFailed => 'No se ha podido guardar el archivo';
 
   @override
-  String get fileInfoDeleteTitle => 'Delete file?';
+  String get fileInfoDeleteTitle => '¿Borrar archivo?';
 
   @override
   String fileInfoDeletePrompt(String name) {
-    return '\"$name\" will be deleted from the server. This can\'t be undone.';
+    return '«$name» se borrará del servidor. No se puede deshacer.';
   }
 
   @override
   String get fileInfoDeleteLast =>
-      'It\'s the book\'s last audio or e-book file, so the book will show as missing.';
+      'Es el último archivo de audio o ebook, así que el libro aparecerá como desaparecido.';
 
   @override
   String get fileInfoDeleteNotAllowed =>
-      'You don\'t have permission to delete files';
+      'No tienes permiso para borrar archivos';
 
   @override
-  String get chapterSourceEmbedded => 'Read from the audio files';
+  String get chapterSourceEmbedded => 'Leídos de los archivos de audio';
 
   @override
-  String get chapterSourceTracks => 'One chapter per audio file, not saved';
+  String get chapterSourceTracks =>
+      'Un capítulo por archivo de audio, sin guardar';
 
   @override
-  String get chapterSourceProvider => 'From fetched metadata';
+  String get chapterSourceProvider => 'De los metadatos obtenidos';
 
   @override
-  String get chapterSourceMigration => 'Imported from Audiobookshelf';
+  String get chapterSourceMigration => 'Importados de Audiobookshelf';
 
   @override
-  String get chapterSourceManual => 'Edited in BookOrbit';
+  String get chapterSourceManual => 'Editados en BookOrbit';
 
   @override
   String chapterSourceManualBy(String name) {
-    return 'Edited by $name';
+    return 'Editados por $name';
   }
 
   @override
-  String get chapterSourceNone => 'No chapters yet';
+  String get chapterSourceNone => 'Aún no hay capítulos';
 
   @override
-  String get chapterProtected => 'Protected from rescans';
+  String get chapterProtected => 'Protegidos de reescaneos';
 
   @override
-  String get chapterNotProtected => 'A rescan can replace these';
+  String get chapterNotProtected => 'Un reescaneo puede sustituirlos';
 
   @override
-  String get chapterProtectOnSave => 'Protect from rescans';
+  String get chapterProtectOnSave => 'Proteger de reescaneos';
 
   @override
-  String get chapterGetFrom => 'Get Chapters From';
+  String get chapterGetFrom => 'Obtener capítulos de';
 
   @override
-  String get chapterFromFiles => 'The audio files';
+  String get chapterFromFiles => 'Los archivos de audio';
 
   @override
-  String get chapterFromEbookToc => 'The e-book\'s contents';
+  String get chapterFromEbookToc => 'El índice del ebook';
 
   @override
-  String get chapterFromReadAlong => 'The read along';
+  String get chapterFromReadAlong => 'La versión para leer a la vez';
 
   @override
-  String get chapterFromHistory => 'Earlier versions';
+  String get chapterFromHistory => 'Versiones anteriores';
 
   @override
-  String get chapterHistoryTitle => 'Earlier versions';
+  String get chapterHistoryTitle => 'Versiones anteriores';
 
   @override
-  String get chapterHistoryEmpty => 'Saved versions show up here.';
+  String get chapterHistoryEmpty => 'Las versiones guardadas aparecen aquí.';
 
   @override
   String chapterHistoryBy(String source, String name) {
-    return '$source by $name';
+    return '$source por $name';
   }
 
   @override
-  String get chapterReadingFiles => 'Reading the audio files...';
+  String get chapterReadingFiles => 'Leyendo los archivos de audio...';
 
   @override
-  String get chapterRevertToFiles => 'Revert to Files';
+  String get chapterRevertToFiles => 'Volver a los archivos';
 
   @override
-  String get chapterRevertTitle => 'Go back to the chapters in the files?';
+  String get chapterRevertTitle => '¿Volver a los capítulos de los archivos?';
 
   @override
   String get chapterRevertMessage =>
-      'BookOrbit reads the chapters in the audio files again and stops protecting them from rescans. Unsaved edits are lost. The current list stays in the earlier versions.';
+      'BookOrbit vuelve a leer los capítulos de los archivos de audio y deja de protegerlos de reescaneos. Se pierden los cambios sin guardar. La lista actual queda en las versiones anteriores.';
 
   @override
-  String get chapterReverted => 'Chapters set back to the audio files';
+  String get chapterReverted =>
+      'Capítulos restaurados desde los archivos de audio';
 
   @override
-  String get chapterWriteFiles => 'Write to Files';
+  String get chapterWriteFiles => 'Escribir en archivos';
 
   @override
-  String get chapterWriteTitle => 'Write the chapters into the audio files?';
+  String get chapterWriteTitle =>
+      '¿Escribir los capítulos en los archivos de audio?';
 
   @override
   String chapterWriteMessage(int count) {
@@ -14760,152 +14899,153 @@ class AppLocalizationsEs extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          'This rewrites the book\'s $count audio files with these chapters.',
-      one: 'This rewrites the book\'s audio file with these chapters.',
+          'Se reescribirán los $count archivos de audio del libro con estos capítulos.',
+      one: 'Se reescribirá el archivo de audio del libro con estos capítulos.',
     );
-    return '$_temp0 The audio itself is copied unchanged. Phones that already downloaded the book keep their copy until it\'s downloaded again.';
+    return '$_temp0 El audio se copia sin cambios. Los teléfonos que ya descargaron el libro conservan su copia hasta que se vuelva a descargar.';
   }
 
   @override
-  String get chapterWriteConfirm => 'Write';
+  String get chapterWriteConfirm => 'Escribir';
 
   @override
-  String get chapterWriting => 'Writing the chapters into the audio files...';
+  String get chapterWriting =>
+      'Escribiendo los capítulos en los archivos de audio...';
 
   @override
   String chapterWritten(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Chapters written into all $count audio files',
-      one: 'Chapters written into the audio file',
+      other: 'Capítulos escritos en los $count archivos de audio',
+      one: 'Capítulos escritos en el archivo de audio',
     );
     return '$_temp0';
   }
 
   @override
   String chapterWrittenPartly(int written, int total) {
-    return 'Chapters written into $written of $total files. The rest were left as they were.';
+    return 'Capítulos escritos en $written de $total archivos. El resto no se ha modificado.';
   }
 
   @override
-  String get chapterStaleTitle => 'These chapters changed';
+  String get chapterStaleTitle => 'Estos capítulos han cambiado';
 
   @override
   String get chapterStaleMessage =>
-      'Someone else saved these chapters after you opened them. Reload to see their version. Your edits stay until you do.';
+      'Alguien ha guardado estos capítulos después de que los abrieras. Recarga para ver su versión. Tus cambios se mantienen hasta entonces.';
 
   @override
-  String get chapterReload => 'Reload';
+  String get chapterReload => 'Recargar';
 
   @override
-  String get chapterKeepEditing => 'Keep editing';
+  String get chapterKeepEditing => 'Seguir editando';
 
   @override
-  String get matchExplicitYes => 'Marked explicit';
+  String get matchExplicitYes => 'Marcado como explícito';
 
   @override
-  String get matchExplicitNo => 'Not explicit';
+  String get matchExplicitNo => 'No explícito';
 
   @override
-  String get matchAbridgedYes => 'Abridged';
+  String get matchAbridgedYes => 'Abreviado';
 
   @override
-  String get matchAbridgedNo => 'Unabridged';
+  String get matchAbridgedNo => 'Íntegro';
 
   @override
   String boQuickMatchBody(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'these $count books',
-      one: 'this book',
+      other: 'estos $count libros',
+      one: 'este libro',
     );
-    return 'BookOrbit looks up $_temp0 and fills in what it finds, following its metadata settings.';
+    return 'BookOrbit busca $_temp0 y rellena lo que encuentra, según sus ajustes de metadatos.';
   }
 
   @override
-  String get boQuickMatchIgnoreCache => 'Ask every source again';
+  String get boQuickMatchIgnoreCache => 'Volver a consultar todas las fuentes';
 
   @override
   String get boQuickMatchIgnoreCacheHint =>
-      'Skips saved answers. Slower, and uses more of each source\'s request limit.';
+      'Ignora las respuestas guardadas. Es más lento y gasta más del límite de peticiones de cada fuente.';
 
   @override
   String boAdminServerCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count mail servers',
-      one: '1 mail server',
-      zero: 'None yet',
+      other: '$count servidores de correo',
+      one: '1 servidor de correo',
+      zero: 'Ninguno aún',
     );
     return '$_temp0';
   }
 
   @override
-  String get boEmailTitle => 'Send by email';
+  String get boEmailTitle => 'Enviar por correo';
 
   @override
   String get boEmailSubtitle =>
-      'Devices, mail servers and templates for sending books';
+      'Dispositivos, servidores de correo y plantillas para enviar libros';
 
   @override
-  String get boEmailTabDevices => 'Devices';
+  String get boEmailTabDevices => 'Dispositivos';
 
   @override
-  String get boEmailTabServers => 'Mail servers';
+  String get boEmailTabServers => 'Servidores';
 
   @override
-  String get boEmailTabTemplates => 'Templates';
+  String get boEmailTabTemplates => 'Plantillas';
 
   @override
-  String get boEmailTabHistory => 'History';
+  String get boEmailTabHistory => 'Historial';
 
   @override
-  String get boEmailName => 'Name';
+  String get boEmailName => 'Nombre';
 
   @override
   String boEmailDeleteTitle(String name) {
-    return 'Delete $name?';
+    return '¿Borrar $name?';
   }
 
   @override
-  String get boEmailMakeDefault => 'Make default';
+  String get boEmailMakeDefault => 'Hacer predeterminado';
 
   @override
-  String get boEmailBadgeDefault => 'Default';
+  String get boEmailBadgeDefault => 'Predeterminado';
 
   @override
-  String get boEmailBadgeShared => 'Shared';
+  String get boEmailBadgeShared => 'Compartido';
 
   @override
-  String get boEmailBadgeSystem => 'Password resets';
+  String get boEmailBadgeSystem => 'Restablecer contraseñas';
 
   @override
-  String get boEmailBadgeBuiltIn => 'Built in';
+  String get boEmailBadgeBuiltIn => 'Integrada';
 
   @override
   String get boEmailDevicesEmpty =>
-      'No devices yet. Add your e-reader\'s email address to send it books.';
+      'Aún no hay dispositivos. Añade el correo de tu lector electrónico para enviarle libros.';
 
   @override
-  String get boEmailAddDevice => 'Add device';
+  String get boEmailAddDevice => 'Añadir dispositivo';
 
   @override
-  String get boEmailNewDevice => 'New device';
+  String get boEmailNewDevice => 'Nuevo dispositivo';
 
   @override
-  String get boEmailDeviceNameHint => 'My Kindle';
+  String get boEmailDeviceNameHint => 'Mi Kindle';
 
   @override
-  String get boEmailDeviceAddress => 'Email address';
+  String get boEmailDeviceAddress => 'Dirección de correo';
 
   @override
-  String get boEmailDeviceType => 'Device';
+  String get boEmailDeviceType => 'Dispositivo';
 
   @override
-  String get boEmailDeviceNone => 'Person or inbox';
+  String get boEmailDeviceNone => 'Persona o buzón';
 
   @override
   String get boEmailDeviceKindle => 'Kindle';
@@ -14914,605 +15054,611 @@ class AppLocalizationsEs extends AppLocalizations {
   String get boEmailDeviceKobo => 'Kobo';
 
   @override
-  String get boEmailDeviceOther => 'Other e-reader';
+  String get boEmailDeviceOther => 'Otro lector electrónico';
 
   @override
   String get boEmailKindleHint =>
-      'Kindle gets the subject \"convert\" and only takes EPUB and PDF by email.';
+      'A Kindle se le envía el asunto \"convert\" y solo admite EPUB y PDF por correo.';
 
   @override
   String boEmailKindleApprove(String address) {
-    return 'Kindle drops mail from addresses it doesn\'t know. In Amazon\'s Personal Document Settings, add $address to the approved list.';
+    return 'Kindle descarta el correo de direcciones desconocidas. En los ajustes de documentos personales de Amazon, añade $address a la lista aprobada.';
   }
 
   @override
   String get boEmailKindleApproveNoServer =>
-      'Add a mail server first to see the address Kindle needs to approve.';
+      'Añade primero un servidor de correo para ver la dirección que Kindle debe aprobar.';
 
   @override
-  String get boEmailFormat => 'Format';
+  String get boEmailFormat => 'Formato';
 
   @override
-  String get boEmailFormatPrimary => 'Book\'s main file';
+  String get boEmailFormatPrimary => 'Archivo principal del libro';
 
   @override
   String get boEmailFormatHint =>
-      'A book without this format gets its main file.';
+      'Si un libro no tiene este formato, se envía su archivo principal.';
 
   @override
-  String get boEmailReadAlong => 'Read along books';
+  String get boEmailReadAlong => 'Libros para leer a la vez';
 
   @override
-  String get boEmailReadAlongAuto => 'Automatic';
+  String get boEmailReadAlongAuto => 'Automático';
 
   @override
   String get boEmailReadAlongAutoHint =>
-      'Text only when a copy can be made, otherwise the original.';
+      'Solo texto si se puede crear esa copia; si no, el original.';
 
   @override
-  String get boEmailReadAlongText => 'Text only';
+  String get boEmailReadAlongText => 'Solo texto';
 
   @override
   String get boEmailReadAlongTextHint =>
-      'Narration removed. Small enough for email.';
+      'Sin narración. Ocupa poco para el correo.';
 
   @override
-  String get boEmailReadAlongOriginal => 'With narration';
+  String get boEmailReadAlongOriginal => 'Con narración';
 
   @override
   String get boEmailReadAlongOriginalHint =>
-      'Keeps the narration. Often 100 MB or more, over most mail servers\' limits.';
+      'Conserva la narración. Suele pesar 100 MB o más, por encima del límite de la mayoría de servidores.';
 
   @override
-  String get boEmailTemplate => 'Template';
+  String get boEmailTemplate => 'Plantilla';
 
   @override
-  String get boEmailTemplateYourDefault => 'Your default';
+  String get boEmailTemplateYourDefault => 'Tu predeterminada';
 
   @override
   String get boEmailTemplateKindleHint =>
-      'Kindle never shows the message, so it skips the template.';
+      'Kindle nunca muestra el mensaje, así que no usa plantilla.';
 
   @override
-  String get boEmailDefaultDevice => 'Default device';
+  String get boEmailDefaultDevice => 'Dispositivo predeterminado';
 
   @override
-  String get boEmailDefaultDeviceHint => 'Picked first when you send a book.';
+  String get boEmailDefaultDeviceHint => 'Aparece elegido al enviar un libro.';
 
   @override
-  String get boEmailSendTest => 'Send a test email';
+  String get boEmailSendTest => 'Enviar correo de prueba';
 
   @override
-  String get boEmailTestSubject => 'Test email from Absorb';
+  String get boEmailTestSubject => 'Correo de prueba de Karbook';
 
   @override
   String boEmailTestBody(String name) {
-    return 'This is a test from Absorb. If you can read it, books sent to $name will arrive here too.';
+    return 'Esto es una prueba de Karbook. Si puedes leerlo, los libros enviados a $name también llegarán aquí.';
   }
 
   @override
   String boEmailTestSent(String name) {
-    return 'Test email sent to $name';
+    return 'Correo de prueba enviado a $name';
   }
 
   @override
   String boEmailTestFailed(String error) {
-    return 'The test email didn\'t go out: $error';
+    return 'El correo de prueba no se ha enviado: $error';
   }
 
   @override
-  String get boEmailDeleteDevice => 'Delete device';
+  String get boEmailDeleteDevice => 'Borrar dispositivo';
 
   @override
-  String get boEmailDeleteDeviceBody => 'Its send history stays.';
+  String get boEmailDeleteDeviceBody => 'Su historial de envíos se conserva.';
 
   @override
-  String get boEmailDeviceRequired => 'Enter a name and an email address';
+  String get boEmailDeviceRequired => 'Introduce un nombre y un correo';
 
   @override
-  String get boEmailLastSendFailed => 'Last send failed';
+  String get boEmailLastSendFailed => 'El último envío falló';
 
   @override
-  String get boEmailGroups => 'Groups';
+  String get boEmailGroups => 'Grupos';
 
   @override
-  String get boEmailGroupsHint => 'Send to several devices at once.';
+  String get boEmailGroupsHint => 'Envía a varios dispositivos a la vez.';
 
   @override
-  String get boEmailNewGroup => 'New group';
+  String get boEmailNewGroup => 'Nuevo grupo';
 
   @override
-  String get boEmailGroupNameHint => 'Book club';
+  String get boEmailGroupNameHint => 'Club de lectura';
 
   @override
-  String get boEmailGroupMembers => 'Devices in this group';
+  String get boEmailGroupMembers => 'Dispositivos del grupo';
 
   @override
-  String get boEmailGroupMembersEmpty => 'Add a device first.';
+  String get boEmailGroupMembersEmpty => 'Añade antes un dispositivo.';
 
   @override
   String boEmailGroupMemberCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count devices',
-      one: '1 device',
-      zero: 'No devices',
+      other: '$count dispositivos',
+      one: '1 dispositivo',
+      zero: 'Sin dispositivos',
     );
     return '$_temp0';
   }
 
   @override
-  String get boEmailDeleteGroup => 'Delete group';
+  String get boEmailDeleteGroup => 'Borrar grupo';
 
   @override
-  String get boEmailDeleteGroupBody => 'The devices in it stay.';
+  String get boEmailDeleteGroupBody => 'Sus dispositivos se conservan.';
 
   @override
-  String get boEmailGroupRequired => 'Enter a group name';
+  String get boEmailGroupRequired => 'Introduce un nombre de grupo';
 
   @override
   String get boEmailServersEmptyManage =>
-      'No mail servers yet. Add one to start sending books.';
+      'Aún no hay servidores de correo. Añade uno para empezar a enviar libros.';
 
   @override
   String get boEmailServersEmpty =>
-      'No mail servers yet. Ask an admin to add one.';
+      'Aún no hay servidores de correo. Pide a un admin que añada uno.';
 
   @override
-  String get boEmailAddServer => 'Add mail server';
+  String get boEmailAddServer => 'Añadir servidor de correo';
 
   @override
-  String get boEmailNewServer => 'New mail server';
+  String get boEmailNewServer => 'Nuevo servidor de correo';
 
   @override
-  String get boEmailServerPresetOther => 'Other';
+  String get boEmailServerPresetOther => 'Otro';
 
   @override
   String get boEmailServerPresetHint =>
-      'A preset fills in the host, port and security. You can still change them.';
+      'Un ajuste predefinido rellena host, puerto y seguridad. Puedes cambiarlos.';
 
   @override
   String get boEmailServerHost => 'Host';
 
   @override
-  String get boEmailServerPort => 'Port';
+  String get boEmailServerPort => 'Puerto';
 
   @override
-  String get boEmailServerSecurity => 'Security';
+  String get boEmailServerSecurity => 'Seguridad';
 
   @override
-  String get boEmailServerSecurityNone => 'None';
+  String get boEmailServerSecurityNone => 'Ninguna';
 
   @override
   String get boEmailServerSecurityHint =>
-      'STARTTLS on port 587, SSL/TLS on 465.';
+      'STARTTLS en el puerto 587, SSL/TLS en el 465.';
 
   @override
-  String get boEmailServerNeedsPassword => 'Signs in with a password';
+  String get boEmailServerNeedsPassword => 'Inicia sesión con contraseña';
 
   @override
-  String get boEmailServerUsername => 'Username';
+  String get boEmailServerUsername => 'Nombre de usuario';
 
   @override
-  String get boEmailServerPassword => 'Password';
+  String get boEmailServerPassword => 'Contraseña';
 
   @override
-  String get boEmailServerAppPassword => 'App password';
+  String get boEmailServerAppPassword => 'Contraseña de aplicación';
 
   @override
-  String get boEmailServerPasswordKeep => 'Saved. Type to replace it';
+  String get boEmailServerPasswordKeep => 'Guardada. Escribe para cambiarla';
 
   @override
   String get boEmailServerAppPasswordHint =>
-      'Gmail and iCloud need an app password, not your account password.';
+      'Gmail e iCloud requieren una contraseña de aplicación, no la de tu cuenta.';
 
   @override
-  String get boEmailServerFromName => 'From name';
+  String get boEmailServerFromName => 'Nombre del remitente';
 
   @override
-  String get boEmailServerFromAddress => 'From address';
+  String get boEmailServerFromAddress => 'Dirección del remitente';
 
   @override
   String get boEmailServerFromAddressHint =>
-      'Kindle owners need to approve this address.';
+      'Quien tenga un Kindle debe aprobar esta dirección.';
 
   @override
-  String get boEmailServerShare => 'Share with everyone';
+  String get boEmailServerShare => 'Compartir con todos';
 
   @override
   String get boEmailServerShareHint =>
-      'Other people can send books through this server without seeing the password.';
+      'Otras personas pueden enviar libros con este servidor sin ver la contraseña.';
 
   @override
-  String get boEmailServerSystem => 'Send password resets and sign-in links';
+  String get boEmailServerSystem =>
+      'Enviar restablecimientos y enlaces de acceso';
 
   @override
   String get boEmailServerSystemHint =>
-      'The server BookOrbit uses for its own mail.';
+      'El servidor que BookOrbit usa para su propio correo.';
 
   @override
-  String get boEmailServerVerifyTls => 'Check the server\'s certificate';
+  String get boEmailServerVerifyTls => 'Verificar el certificado del servidor';
 
   @override
   String get boEmailServerVerifyTlsHint =>
-      'Turn this off only for a server on your own network with a self-signed certificate.';
+      'Desactívalo solo para un servidor de tu red con certificado autofirmado.';
 
   @override
-  String get boEmailServerTest => 'Test connection';
+  String get boEmailServerTest => 'Probar conexión';
 
   @override
-  String get boEmailServerTestSaveFirst => 'Save first, then test';
+  String get boEmailServerTestSaveFirst => 'Guarda antes de probar';
 
   @override
-  String get boEmailServerTestOk => 'Connected';
+  String get boEmailServerTestOk => 'Conectado';
 
   @override
   String boEmailServerTestFailed(String error) {
-    return 'Can\'t connect: $error';
+    return 'No se puede conectar: $error';
   }
 
   @override
-  String get boEmailServerDelete => 'Delete mail server';
+  String get boEmailServerDelete => 'Borrar servidor de correo';
 
   @override
-  String get boEmailServerDeleteBody => 'Everyone it\'s shared with loses it.';
+  String get boEmailServerDeleteBody =>
+      'Las personas con las que se comparte dejarán de tenerlo.';
 
   @override
   String get boEmailServerSystemFirst =>
-      'Turn off password resets on this server before deleting it.';
+      'Desactiva el restablecimiento de contraseñas en este servidor antes de borrarlo.';
 
   @override
-  String get boEmailServerRequired => 'Enter a name and a host';
+  String get boEmailServerRequired => 'Introduce un nombre y un host';
 
   @override
   String get boEmailServerNotYours =>
-      'Someone else added this server. Only they can change it.';
+      'Este servidor lo añadió otra persona. Solo ella puede cambiarlo.';
 
   @override
-  String get boEmailTemplatesEmpty => 'No templates yet.';
+  String get boEmailTemplatesEmpty => 'Aún no hay plantillas.';
 
   @override
-  String get boEmailNewTemplate => 'New template';
+  String get boEmailNewTemplate => 'Nueva plantilla';
 
   @override
-  String get boEmailTemplateSubject => 'Subject';
+  String get boEmailTemplateSubject => 'Asunto';
 
   @override
-  String get boEmailTemplateMessage => 'Message';
+  String get boEmailTemplateMessage => 'Mensaje';
 
   @override
-  String get boEmailTemplateInsert => 'Insert';
+  String get boEmailTemplateInsert => 'Insertar';
 
   @override
   String get boEmailTemplateInsertHint =>
-      'Goes in where the cursor is. Details a book doesn\'t have print nothing.';
+      'Se inserta donde está el cursor. Los datos que un libro no tenga quedan en blanco.';
 
   @override
-  String get boEmailVarBook => 'Book';
+  String get boEmailVarBook => 'Libro';
 
   @override
-  String get boEmailVarFile => 'File';
+  String get boEmailVarFile => 'Archivo';
 
   @override
-  String get boEmailVarOther => 'Other';
+  String get boEmailVarOther => 'Otros';
 
   @override
-  String get boEmailTemplatePreview => 'Preview';
+  String get boEmailTemplatePreview => 'Vista previa';
 
   @override
   String get boEmailTemplatePreviewNone =>
-      'Send a book once to preview a template with it.';
+      'Envía un libro una vez para previsualizar una plantilla con él.';
 
   @override
   String boEmailTemplateAttached(String name) {
-    return 'Attached: $name';
+    return 'Adjunto: $name';
   }
 
   @override
-  String get boEmailTemplateBuiltIn => 'Built in. Only an admin can change it.';
+  String get boEmailTemplateBuiltIn =>
+      'Integrada. Solo un admin puede cambiarla.';
 
   @override
   String get boEmailTemplateKindleNote =>
-      'Kindle never shows a template. It always gets the subject \"convert\".';
+      'Kindle nunca muestra plantillas. Siempre recibe el asunto \"convert\".';
 
   @override
-  String get boEmailTemplateDelete => 'Delete template';
+  String get boEmailTemplateDelete => 'Borrar plantilla';
 
   @override
   String get boEmailTemplateDeleteBody =>
-      'Devices that use it go back to your default template.';
+      'Los dispositivos que la usan vuelven a tu plantilla predeterminada.';
 
   @override
-  String get boEmailTemplateRequired => 'Enter a name and a subject';
+  String get boEmailTemplateRequired => 'Introduce un nombre y un asunto';
 
   @override
-  String get boEmailHistoryEmpty => 'Nothing sent yet.';
+  String get boEmailHistoryEmpty => 'Aún no se ha enviado nada.';
 
   @override
-  String get boEmailHistoryAll => 'All';
+  String get boEmailHistoryAll => 'Todo';
 
   @override
-  String get boEmailHistoryEveryone => 'Everyone';
+  String get boEmailHistoryEveryone => 'Todos';
 
   @override
-  String get boEmailStatusSent => 'Sent';
+  String get boEmailStatusSent => 'Enviado';
 
   @override
-  String get boEmailStatusSending => 'Sending';
+  String get boEmailStatusSending => 'Enviando';
 
   @override
   String boEmailStatusRetrying(int attempt) {
-    return 'Trying again ($attempt)';
+    return 'Reintentando ($attempt)';
   }
 
   @override
-  String get boEmailStatusFailed => 'Failed';
+  String get boEmailStatusFailed => 'Fallido';
 
   @override
   String boEmailTo(String name) {
-    return 'To $name';
+    return 'Para $name';
   }
 
   @override
-  String get boEmailResend => 'Send again';
+  String get boEmailResend => 'Reenviar';
 
   @override
-  String get boEmailResent => 'Sending again';
+  String get boEmailResent => 'Reenviando';
 
   @override
-  String get boEmailForget => 'Remove from history';
+  String get boEmailForget => 'Quitar del historial';
 
   @override
-  String get boEmailLoadMore => 'Load more';
+  String get boEmailLoadMore => 'Cargar más';
 
   @override
-  String get boEmailUnknownBook => 'Deleted book';
+  String get boEmailUnknownBook => 'Libro borrado';
 
   @override
   String get boEmailSendNoServer =>
-      'No mail server is set up on this server yet.';
+      'Este servidor aún no tiene servidor de correo.';
 
   @override
-  String get boEmailSendAskAdmin => 'Ask an admin to add one.';
+  String get boEmailSendAskAdmin => 'Pide a un admin que añada uno.';
 
   @override
-  String get boEmailSendNoDevices => 'Add a device to send this book to.';
+  String get boEmailSendNoDevices =>
+      'Añade un dispositivo al que enviar este libro.';
 
   @override
-  String get boEmailSendOptions => 'Options';
+  String get boEmailSendOptions => 'Opciones';
 
   @override
-  String get boEmailSendFormatEach => 'Each device\'s own';
+  String get boEmailSendFormatEach => 'El de cada dispositivo';
 
   @override
-  String get boEmailSendServer => 'Mail server';
+  String get boEmailSendServer => 'Servidor de correo';
 
   @override
-  String get boEmailSendButton => 'Send';
+  String get boEmailSendButton => 'Enviar';
 
   @override
   String boEmailSendGets(String format, String size) {
-    return 'Gets $format · $size';
+    return 'Recibe $format · $size';
   }
 
   @override
   String boEmailSendMissing(String format, String got) {
-    return 'No $format, gets the $got';
+    return 'Sin $format, recibe $got';
   }
 
   @override
   String boEmailSendKindleRejects(String format) {
-    return 'Kindle doesn\'t take $format by email';
+    return 'Kindle no admite $format por correo';
   }
 
   @override
   String boEmailSendOverKindle(String size) {
-    return '$size, over Kindle\'s 50 MB limit';
+    return '$size, supera el límite de 50 MB de Kindle';
   }
 
   @override
   String boEmailSendOverGmail(String size) {
-    return '$size, over Gmail\'s 25 MB limit';
+    return '$size, supera el límite de 25 MB de Gmail';
   }
 
   @override
-  String get boEmailSendTextOnly =>
-      'Gets the text only EPUB, narration left out';
+  String get boEmailSendTextOnly => 'Recibe el EPUB solo texto, sin narración';
 
   @override
   String boEmailSendNarrated(String size) {
-    return 'Gets the narrated copy · $size';
+    return 'Recibe la copia narrada · $size';
   }
 
   @override
   String boEmailSendHanding(String server) {
-    return 'Sending through $server';
+    return 'Enviando mediante $server';
   }
 
   @override
   String boEmailSendAccepted(String server) {
-    return 'Sent through $server';
+    return 'Enviado mediante $server';
   }
 
   @override
   String boEmailSendFailedLine(String error) {
-    return 'Didn\'t send: $error';
+    return 'No enviado: $error';
   }
 
   @override
   String get boEmailSendStillGoing =>
-      'Still sending. You\'ll get a notification when it\'s done.';
+      'Aún enviando. Recibirás una notificación al terminar.';
 
   @override
   String get boEmailKindleOriginal =>
-      'A Kindle can\'t take the narrated copy. Set it to text only.';
+      'Un Kindle no admite la copia narrada. Ponlo en solo texto.';
 
   @override
-  String get boEmailNoCopy => 'Couldn\'t make a copy without the narration.';
+  String get boEmailNoCopy => 'No se ha podido crear una copia sin narración.';
 
   @override
-  String get boForgotLink => 'Forgot password?';
+  String get boForgotLink => '¿Has olvidado la contraseña?';
 
   @override
-  String get boForgotTitle => 'Reset your password';
+  String get boForgotTitle => 'Restablece tu contraseña';
 
   @override
   String get boForgotBody =>
-      'Enter the email on your account and the server will send you a link to choose a new password.';
+      'Introduce el correo de tu cuenta y el servidor te enviará un enlace para elegir una nueva contraseña.';
 
   @override
-  String get boForgotSend => 'Send link';
+  String get boForgotSend => 'Enviar enlace';
 
   @override
   String get boForgotSent =>
-      'If that email is on an account, a link is on its way. Open it to choose a new password, then sign in here.';
+      'Si ese correo pertenece a una cuenta, el enlace va de camino. Ábrelo para elegir una contraseña y entra aquí.';
 
   @override
   String get boForgotNotSetUp =>
-      'This server isn\'t set up to send email. Ask whoever runs it for a password link.';
+      'Este servidor no está configurado para enviar correo. Pide un enlace de contraseña a quien lo administra.';
 
   @override
-  String get boForgotTooMany => 'Too many tries. Wait a while and try again.';
+  String get boForgotTooMany =>
+      'Demasiados intentos. Espera un rato y vuelve a probar.';
 
   @override
-  String get boActivityTitle => 'Reading activity';
+  String get boActivityTitle => 'Actividad de lectura';
 
   @override
-  String get boActivityPrivate => 'Keeps their reading activity private';
+  String get boActivityPrivate => 'Mantiene privada su actividad de lectura';
 
   @override
   String get boActivitySharesSummary =>
-      'Shares a summary. They can see when you view it.';
+      'Comparte un resumen. Puede ver cuándo lo consultas.';
 
   @override
   String get boActivitySharesDetails =>
-      'Shares details, including books. They can see when you view it.';
+      'Comparte detalles, incluidos los libros. Puede ver cuándo los consultas.';
 
   @override
-  String get boActivityNotice => 'This person can see that you viewed this.';
+  String get boActivityNotice =>
+      'Esta persona puede ver que has consultado esto.';
 
   @override
   String get boActivityNowPrivate =>
-      'This person isn\'t sharing their reading activity anymore.';
+      'Esta persona ya no comparte su actividad de lectura.';
 
   @override
-  String get boActivityLoadFailed => 'Couldn\'t load reading activity.';
+  String get boActivityLoadFailed =>
+      'No se ha podido cargar la actividad de lectura.';
 
   @override
-  String get boActivityEmpty => 'No reading in this period';
+  String get boActivityEmpty => 'Sin lectura en este periodo';
 
   @override
-  String get boActivityReadingTime => 'Reading time';
+  String get boActivityReadingTime => 'Tiempo de lectura';
 
   @override
-  String get boActivitySessions => 'Sessions';
+  String get boActivitySessions => 'Sesiones';
 
   @override
-  String get boActivityActiveDays => 'Active days';
+  String get boActivityActiveDays => 'Días activos';
 
   @override
-  String get boActivityStarted => 'Books started';
+  String get boActivityStarted => 'Libros empezados';
 
   @override
-  String get boActivityFinished => 'Books finished';
+  String get boActivityFinished => 'Libros terminados';
 
   @override
-  String get boActivityTrend => 'Daily reading';
+  String get boActivityTrend => 'Lectura diaria';
 
   @override
-  String get boActivitySources => 'Read on';
+  String get boActivitySources => 'Leído en';
 
   @override
-  String get boActivityFormats => 'Formats';
+  String get boActivityFormats => 'Formatos';
 
   @override
-  String get boActivityGenres => 'Genres';
+  String get boActivityGenres => 'Géneros';
 
   @override
-  String get boActivityTopBooks => 'Most read';
+  String get boActivityTopBooks => 'Más leídos';
 
   @override
-  String get boActivityRecentBooks => 'Recently read';
+  String get boActivityRecentBooks => 'Leídos recientemente';
 
   @override
-  String get boActivityTopAuthors => 'Top authors';
+  String get boActivityTopAuthors => 'Autores principales';
 
   @override
-  String get boActivityTopGenres => 'Top genres';
+  String get boActivityTopGenres => 'Géneros principales';
 
   @override
-  String get boActivityTopSeries => 'Top series';
+  String get boActivityTopSeries => 'Series principales';
 
   @override
-  String get boActivityTopNarrators => 'Top narrators';
+  String get boActivityTopNarrators => 'Narradores principales';
 
   @override
-  String get boActivityUntitled => 'Untitled book';
+  String get boActivityUntitled => 'Libro sin título';
 
   @override
-  String get boActivitySourceWeb => 'Web reader';
+  String get boActivitySourceWeb => 'Lector web';
 
   @override
-  String get boActivitySourceIos => 'iOS app';
+  String get boActivitySourceIos => 'App de iOS';
 
   @override
   String get boActivitySourceWatch => 'Apple Watch';
 
   @override
-  String get boActivitySourceAndroid => 'Android app';
+  String get boActivitySourceAndroid => 'App de Android';
 
   @override
   String get boActivitySourceManual => 'Manual';
 
   @override
-  String get boActivitySourceUnknown => 'Unknown';
+  String get boActivitySourceUnknown => 'Desconocido';
 
   @override
-  String get boActivityGenreSciFi => 'Science fiction';
+  String get boActivityGenreSciFi => 'Ciencia ficción';
 
   @override
-  String get boActivityGenreFantasy => 'Fantasy';
+  String get boActivityGenreFantasy => 'Fantasía';
 
   @override
-  String get boActivityGenreMystery => 'Mystery and thriller';
+  String get boActivityGenreMystery => 'Misterio y thriller';
 
   @override
-  String get boActivityGenreRomance => 'Romance';
+  String get boActivityGenreRomance => 'Romántica';
 
   @override
-  String get boActivityGenreHorror => 'Horror';
+  String get boActivityGenreHorror => 'Terror';
 
   @override
-  String get boActivityGenreHistory => 'History and biography';
+  String get boActivityGenreHistory => 'Historia y biografía';
 
   @override
-  String get boActivityGenreScience => 'Science and technology';
+  String get boActivityGenreScience => 'Ciencia y tecnología';
 
   @override
-  String get boActivityGenreBusiness => 'Business and economics';
+  String get boActivityGenreBusiness => 'Empresa y economía';
 
   @override
-  String get boActivityGenreSelf => 'Self-development';
+  String get boActivityGenreSelf => 'Desarrollo personal';
 
   @override
-  String get boActivityGenreSociety => 'Society and culture';
+  String get boActivityGenreSociety => 'Sociedad y cultura';
 
   @override
-  String get boActivityGenreChildren => 'Children and young adult';
+  String get boActivityGenreChildren => 'Infantil y juvenil';
 
   @override
-  String get boActivityGenreComics => 'Comics and graphic novels';
+  String get boActivityGenreComics => 'Cómics y novela gráfica';
 
   @override
-  String get boActivityGenrePoetry => 'Poetry';
+  String get boActivityGenrePoetry => 'Poesía';
 
   @override
-  String get boActivityGenreOther => 'Other';
+  String get boActivityGenreOther => 'Otros';
 
   @override
   String boActivityDays(int count) {
-    return '$count days';
+    return '$count días';
   }
 
   @override
@@ -15526,661 +15672,667 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get loginBoKeyOrLink => 'API key or magic link';
+  String get loginBoKeyOrLink => 'Clave API o enlace mágico';
 
   @override
   String get loginBoKeyOrLinkDescription =>
-      'Sign in with an API key from BookOrbit, a magic link, or paste a password link to set your password.';
+      'Entra con una clave API de BookOrbit o un enlace mágico, o pega un enlace de contraseña para establecerla.';
 
   @override
-  String get boPermLibraryMergeBooks => 'Merge and link books';
+  String get boPermLibraryMergeBooks => 'Combinar y vincular libros';
 
   @override
-  String get boPermLibraryGenerateReadAloud => 'Generate read-aloud books';
+  String get boPermLibraryGenerateReadAloud =>
+      'Generar libros con lectura en voz alta';
 
   @override
-  String get boPermApiKeys => 'Create API keys';
+  String get boPermApiKeys => 'Crear claves API';
 
   @override
   String get boAdminApiKeysSubtitle =>
-      'Allow keys on this server and cap how long they last';
+      'Permite claves en este servidor y limita su duración';
 
   @override
-  String get boAccountApiKeysSubtitle =>
-      'Keys that sign in without your password';
+  String get boAccountApiKeysSubtitle => 'Claves que entran sin tu contraseña';
 
   @override
-  String get boAccountKeySession => 'Signed in with an API key';
+  String get boAccountKeySession => 'Sesión iniciada con una clave API';
 
   @override
   String get boAccountKeySessionSubtitle =>
-      'Changing your password or keys asks for a password sign-in first';
+      'Para cambiar contraseña o claves hay que entrar antes con contraseña';
 
   @override
   String get boAccountKeyReadOnly =>
-      'This key is read only, so nothing you do is saved to the server';
+      'Esta clave es de solo lectura, así que nada de lo que hagas se guarda en el servidor';
 
   @override
   String get boUserApiKeysSubtitle =>
-      'Issue a key that signs this person in to Absorb, or revoke theirs';
+      'Emite una clave para que esta persona entre en Karbook, o revoca las suyas';
 
   @override
-  String get boApiKeysTitle => 'API keys';
+  String get boApiKeysTitle => 'Claves API';
 
   @override
   String boApiKeysForUser(String name) {
-    return 'API keys for $name';
+    return 'Claves API de $name';
   }
 
   @override
   String get boApiKeysIntro =>
-      'A key signs in without your password, for a script or another Absorb. It can do no more than you can, and you can narrow it further.';
+      'Una clave entra sin tu contraseña, para un script u otro Karbook. No puede hacer más que tú, y puedes limitarla más.';
 
   @override
   String boApiKeysIntroAdmin(String name) {
-    return 'A key signs $name in without their password. It can do no more than they can, and runs as them.';
+    return 'Una clave entra como $name sin su contraseña. No puede hacer más que esa persona y actúa en su nombre.';
   }
 
   @override
-  String get boApiKeysDisabled => 'API keys are turned off on this server';
+  String get boApiKeysDisabled =>
+      'Las claves API están desactivadas en este servidor';
 
   @override
   String get boApiKeysNoPermission =>
-      'Your account is not allowed to create API keys. An administrator can grant that, or issue one for you.';
+      'Tu cuenta no puede crear claves API. Un administrador puede permitírtelo o emitirte una.';
 
   @override
   String boApiKeysLimit(int count) {
-    return 'A person can have $count active keys at most. Revoke one to make room.';
+    return 'Cada persona puede tener como máximo $count claves activas. Revoca una para hacer sitio.';
   }
 
   @override
-  String get boApiKeysEmpty => 'No API keys yet';
+  String get boApiKeysEmpty => 'Aún no hay claves API';
 
   @override
-  String get boApiKeyCreate => 'New key';
+  String get boApiKeyCreate => 'Nueva clave';
 
   @override
-  String get boApiKeyIssue => 'Issue a key';
+  String get boApiKeyIssue => 'Emitir clave';
 
   @override
   String boApiKeyIssueFor(String name) {
-    return 'Issue a key for $name';
+    return 'Emitir clave para $name';
   }
 
   @override
   String get boApiKeyCreateHint =>
-      'The key is shown once, right after it is made.';
+      'La clave solo se muestra una vez, al crearla.';
 
   @override
-  String get boApiKeyName => 'Name';
+  String get boApiKeyName => 'Nombre';
 
   @override
-  String get boApiKeyNameHint => 'What is this key for?';
+  String get boApiKeyNameHint => '¿Para qué es esta clave?';
 
   @override
-  String get boApiKeyAccess => 'Access';
+  String get boApiKeyAccess => 'Acceso';
 
   @override
-  String get boApiKeyAccessRead => 'Read';
+  String get boApiKeyAccessRead => 'Lectura';
 
   @override
-  String get boApiKeyAccessWrite => 'Read and write';
+  String get boApiKeyAccessWrite => 'Lectura y escritura';
 
   @override
   String get boApiKeyAccessReadHint =>
-      'Can look things up but change nothing. Absorb cannot save progress with a read key.';
+      'Puede consultar pero no cambiar nada. Con una clave de lectura, Karbook no puede guardar el progreso.';
 
   @override
   String get boApiKeyAccessWriteHint =>
-      'What Absorb needs to save progress, bookmarks and settings.';
+      'Lo que necesita Karbook para guardar progreso, marcadores y ajustes.';
 
   @override
-  String get boApiKeyExpires => 'Expires';
+  String get boApiKeyExpires => 'Caducidad';
 
   @override
-  String get boApiKeyExpiryNever => 'Never';
+  String get boApiKeyExpiryNever => 'Nunca';
 
   @override
   String boApiKeyExpiryDays(int count) {
-    return '$count days';
+    return '$count días';
   }
 
   @override
   String boApiKeyExpiryCapped(int count) {
-    return 'This server caps keys at $count days.';
+    return 'Este servidor limita las claves a $count días.';
   }
 
   @override
-  String get boApiKeyAdmin => 'Administrator access';
+  String get boApiKeyAdmin => 'Acceso de administrador';
 
   @override
   String get boApiKeyAdminHint =>
-      'The key can do everything an administrator can. It cannot be limited to libraries.';
+      'La clave puede hacer todo lo que un administrador. No se puede limitar a bibliotecas.';
 
   @override
-  String get boApiKeyPermissions => 'Permissions';
+  String get boApiKeyPermissions => 'Permisos';
 
   @override
   String get boApiKeyPermissionsHint =>
-      'Pick what the key may use. With none, it can still read the libraries and personal data.';
+      'Elige qué puede usar la clave. Sin ninguno, aún puede leer las bibliotecas y los datos personales.';
 
   @override
   String get boApiKeyAdminHasAll =>
-      'An administrator key has every permission.';
+      'Una clave de administrador tiene todos los permisos.';
 
   @override
   String get boApiKeyNoGrantable =>
-      'The account has no permissions a key could carry.';
+      'La cuenta no tiene permisos que una clave pueda llevar.';
 
   @override
-  String get boApiKeyLibraries => 'Libraries';
+  String get boApiKeyLibraries => 'Bibliotecas';
 
   @override
-  String get boApiKeyAllLibraries => 'All libraries';
+  String get boApiKeyAllLibraries => 'Todas las bibliotecas';
 
   @override
-  String get boApiKeyRename => 'Rename';
+  String get boApiKeyRename => 'Cambiar nombre';
 
   @override
-  String get boApiKeyRegenerate => 'Regenerate';
+  String get boApiKeyRegenerate => 'Regenerar';
 
   @override
-  String get boApiKeyRegenerateTitle => 'Regenerate this key?';
+  String get boApiKeyRegenerateTitle => '¿Regenerar esta clave?';
 
   @override
   String boApiKeyRegenerateBody(String name) {
-    return '\"$name\" gets a new secret and the old one stops working at once. Anything using the old one has to be updated.';
+    return '«$name» recibe un secreto nuevo y el anterior deja de funcionar al momento. Habrá que actualizar lo que lo use.';
   }
 
   @override
-  String get boApiKeyRevoke => 'Revoke';
+  String get boApiKeyRevoke => 'Revocar';
 
   @override
-  String get boApiKeyRevokeTitle => 'Revoke this key?';
+  String get boApiKeyRevokeTitle => '¿Revocar esta clave?';
 
   @override
   String boApiKeyRevokeBody(String name) {
-    return '\"$name\" stops working at once. Anything signed in with it is signed out.';
+    return '«$name» deja de funcionar al momento. Se cierran las sesiones iniciadas con ella.';
   }
 
   @override
-  String get boApiKeyRevoked => 'Key revoked';
+  String get boApiKeyRevoked => 'Clave revocada';
 
   @override
-  String get boApiKeyRevokeAll => 'Revoke all';
+  String get boApiKeyRevokeAll => 'Revocar todas';
 
   @override
-  String get boApiKeyRevokeAllTitle => 'Revoke every key?';
+  String get boApiKeyRevokeAllTitle => '¿Revocar todas las claves?';
 
   @override
   String boApiKeyRevokeAllBody(int count) {
-    return '$count keys stop working at once. Anything signed in with them is signed out.';
+    return '$count claves dejan de funcionar al momento. Se cierran las sesiones iniciadas con ellas.';
   }
 
   @override
   String boApiKeyRevokedCount(int count) {
-    return '$count keys revoked';
+    return '$count claves revocadas';
   }
 
   @override
   String boApiKeyRevokedOn(String date) {
-    return 'Revoked $date';
+    return 'Revocada el $date';
   }
 
   @override
   String boApiKeyExpiredOn(String date) {
-    return 'Expired $date';
+    return 'Caducó el $date';
   }
 
   @override
   String boApiKeyExpiresSoon(String date) {
-    return 'Expires soon, on $date';
+    return 'Caduca pronto, el $date';
   }
 
   @override
   String boApiKeyExpiresOn(String date) {
-    return 'Expires $date';
+    return 'Caduca el $date';
   }
 
   @override
-  String get boApiKeyNeverExpires => 'Never expires';
+  String get boApiKeyNeverExpires => 'No caduca';
 
   @override
-  String get boApiKeyNeverUsed => 'Never used';
+  String get boApiKeyNeverUsed => 'Nunca usada';
 
   @override
   String boApiKeyLastUsed(String date) {
-    return 'Last used $date';
+    return 'Último uso: $date';
   }
 
   @override
   String boApiKeyLastUsedFrom(String date, String ip) {
-    return 'Last used $date from $ip';
+    return 'Último uso: $date desde $ip';
   }
 
   @override
   String boApiKeyLibrariesOnly(String names) {
-    return 'Only $names';
+    return 'Solo $names';
   }
 
   @override
   String boApiKeyIssuedBy(String name) {
-    return 'Issued by $name';
+    return 'Emitida por $name';
   }
 
   @override
   String get boApiKeyAdminBadge => 'Admin';
 
   @override
-  String get boApiKeyExpiringBadge => 'Expiring';
+  String get boApiKeyExpiringBadge => 'Por caducar';
 
   @override
-  String get boApiKeyExpiredBadge => 'Expired';
+  String get boApiKeyExpiredBadge => 'Caducada';
 
   @override
-  String get boApiKeyRevokedBadge => 'Revoked';
+  String get boApiKeyRevokedBadge => 'Revocada';
 
   @override
   String get boApiKeyRevealHint =>
-      'Copy it now or send it to the other device. It is not shown again.';
+      'Cópiala ahora o envíala al otro dispositivo. No se vuelve a mostrar.';
 
   @override
-  String get boApiKeyCopy => 'Copy key';
+  String get boApiKeyCopy => 'Copiar clave';
 
   @override
-  String get boApiKeyCopied => 'Key copied';
+  String get boApiKeyCopied => 'Clave copiada';
 
   @override
-  String get boApiKeySignInElsewhere => 'Sign in on another device';
+  String get boApiKeySignInElsewhere => 'Entrar en otro dispositivo';
 
   @override
   String get boApiKeyRevealWarning =>
-      'This is the only time the key is shown. If it is lost, regenerate it.';
+      'La clave solo se muestra esta vez. Si la pierdes, regénérala.';
 
   @override
   String boApiKeyShareDescription(String username) {
-    return 'Open this link or scan the QR code on the other device to sign in to Absorb as $username with this key.';
+    return 'Abre este enlace o escanea el código QR en el otro dispositivo para entrar en Karbook como $username con esta clave.';
   }
 
   @override
   String boApiKeyShareWarning(String name) {
-    return 'Anyone with this link can use the key \"$name\" until it is revoked.';
+    return 'Cualquiera con este enlace puede usar la clave «$name» hasta que se revoque.';
   }
 
   @override
   String get boApiKeyErrorExpiryCap =>
-      'That lifetime is longer than this server allows';
+      'Esa duración supera lo que permite este servidor';
 
   @override
   String get boApiKeyErrorOwner =>
-      'This account cannot hold keys right now: it is suspended or not allowed to create them';
+      'Esta cuenta no puede tener claves ahora: está suspendida o no puede crearlas';
 
   @override
   String get boApiKeyErrorAdminLibraries =>
-      'An administrator key cannot be limited to libraries';
+      'Una clave de administrador no se puede limitar a bibliotecas';
 
   @override
-  String get boApiKeyErrorScope => 'The key asked for more than its owner has';
+  String get boApiKeyErrorScope =>
+      'La clave pide más de lo que tiene su propietario';
 
   @override
   String get boApiKeyErrorKeySession =>
-      'Keys cannot be managed from a session that signed in with a key';
+      'No se pueden gestionar claves desde una sesión iniciada con una clave';
 
   @override
-  String get boPasswordSessionTitle => 'Sign in to continue';
+  String get boPasswordSessionTitle => 'Inicia sesión para continuar';
 
   @override
   String get boPasswordSessionBody =>
-      'BookOrbit doesn\'t let an API key do this. Sign in once and Absorb keeps it for next time.';
+      'BookOrbit no permite hacer esto con una clave API. Inicia sesión una vez y Karbook lo recordará.';
 
   @override
-  String get boPasswordSessionSignIn => 'Sign in';
+  String get boPasswordSessionSignIn => 'Iniciar sesión';
 
   @override
   String boPasswordSessionWith(String provider) {
-    return 'Sign in with $provider';
+    return 'Iniciar sesión con $provider';
   }
 
   @override
-  String get boPasswordSessionWrongPassword => 'That password didn\'t work';
+  String get boPasswordSessionWrongPassword => 'Esa contraseña no es válida';
 
   @override
-  String get boPasswordSessionOtherAccount => 'That\'s a different account';
+  String get boPasswordSessionOtherAccount => 'Esa es otra cuenta';
 
   @override
-  String get boPasswordSessionFailed => 'Couldn\'t sign in';
+  String get boPasswordSessionFailed => 'No se ha podido iniciar sesión';
 
   @override
   String get boPasswordSessionNoMethods =>
-      'This server has no password or single sign-on to sign in with';
+      'Este servidor no tiene contraseña ni inicio de sesión único para entrar';
 
   @override
-  String get boPasswordSessionUsed => 'Using your password sign-in';
+  String get boPasswordSessionUsed => 'Usando tu sesión con contraseña';
 
   @override
   String boPasswordSessionUsedWith(String provider) {
-    return 'Using your $provider sign-in';
+    return 'Usando tu sesión de $provider';
   }
 
   @override
-  String get boPasswordSessionNeeded => 'This needs a password sign-in';
+  String get boPasswordSessionNeeded =>
+      'Hace falta iniciar sesión con contraseña';
 
   @override
-  String get coverNotSavedYet => 'Tap Save to use this cover';
+  String get coverNotSavedYet => 'Toca Guardar para usar esta portada';
 
   @override
-  String get boApiKeySettingsSaved => 'API key settings saved';
+  String get boApiKeySettingsSaved => 'Ajustes de claves API guardados';
 
   @override
-  String get boApiKeySettingsIntro => 'These apply to every key on the server.';
+  String get boApiKeySettingsIntro =>
+      'Se aplican a todas las claves del servidor.';
 
   @override
-  String get boApiKeySettingsEnabled => 'Allow API keys';
+  String get boApiKeySettingsEnabled => 'Permitir claves API';
 
   @override
   String get boApiKeySettingsEnabledHint =>
-      'Off turns every key away without revoking any, and stops new ones being made';
+      'Desactivado, bloquea todas las claves sin revocarlas e impide crear otras';
 
   @override
-  String get boApiKeySettingsMaxLifetime => 'Longest lifetime';
+  String get boApiKeySettingsMaxLifetime => 'Duración máxima';
 
   @override
   String get boApiKeySettingsMaxLifetimeHint =>
-      'New and regenerated keys cannot last longer than this. Existing keys keep their expiry.';
+      'Las claves nuevas y regeneradas no pueden durar más. Las actuales conservan su caducidad.';
 
   @override
-  String get boApiKeySettingsNoLimit => 'No limit';
+  String get boApiKeySettingsNoLimit => 'Sin límite';
 
   @override
-  String get boApiKeySettingsCustom => 'Other';
+  String get boApiKeySettingsCustom => 'Otra';
 
   @override
-  String get boApiKeySettingsCustomDays => 'Days';
+  String get boApiKeySettingsCustomDays => 'Días';
 
   @override
   String boApiKeySettingsCustomRange(int max) {
-    return 'Between 1 and $max days';
+    return 'Entre 1 y $max días';
   }
 
   @override
-  String get boUserKeyLink => 'Sign-in link with an API key';
+  String get boUserKeyLink => 'Enlace de acceso con clave API';
 
   @override
   String get boUserKeyLinkSubtitle =>
-      'Makes a key with everything this person has and shows a QR code that signs them in to Absorb';
+      'Crea una clave con todo lo que tiene esta persona y muestra un QR para entrar en Karbook';
 
   @override
-  String get boApiKeyLinkName => 'Absorb sign-in';
+  String get boApiKeyLinkName => 'Acceso a Karbook';
 
   @override
   String boApiKeyLinkFor(String name) {
-    return 'Sign-in link for $name';
+    return 'Enlace de acceso para $name';
   }
 
   @override
-  String get tvSignInTitle => 'Sign in from your phone';
+  String get tvSignInTitle => 'Inicia sesión desde tu teléfono';
 
   @override
-  String get tvSignInStep1 => 'Point your phone\'s camera at this code';
+  String get tvSignInStep1 => 'Apunta la cámara del teléfono a este código';
 
   @override
-  String get tvSignInStep2 => 'Tap Open in Absorb, then Sign in TV';
+  String get tvSignInStep2 => 'Toca Abrir en Karbook y después Conectar TV';
 
   @override
   String get tvSignInNeedsPhone =>
-      'Absorb on your phone needs to be signed in, on the same Wi-Fi as this TV.';
+      'Karbook en tu teléfono debe tener la sesión iniciada y estar en la misma Wi-Fi que esta TV.';
 
   @override
-  String get tvSignInHere => 'Sign in on the TV instead';
+  String get tvSignInHere => 'Iniciar sesión en la TV';
 
   @override
   String get tvSignInNoNetwork =>
-      'This TV isn\'t on a network. Connect it to Wi-Fi to sign in from your phone.';
+      'Esta TV no está en ninguna red. Conéctala a la Wi-Fi para entrar desde el teléfono.';
 
   @override
-  String get tvSignInRetry => 'Try again';
+  String get tvSignInRetry => 'Reintentar';
 
   @override
   String get tvHomeEmpty =>
-      'Nothing to continue yet. Find something in Library or Search, and it shows up here.';
+      'Aún no hay nada que continuar. Busca algo en Biblioteca o Buscar y aparecerá aquí.';
 
   @override
-  String get signInTvTitle => 'Sign in your TV';
+  String get signInTvTitle => 'Iniciar sesión en tu TV';
 
   @override
   String get signInTvKeyNote =>
-      'The TV gets its own API key named Absorb TV. You can remove it later under API Keys.';
+      'La TV recibe su propia clave API llamada Karbook TV. Puedes quitarla luego en Claves API.';
 
   @override
   String get signInTvPasswordNote =>
-      'Type your password to sign the TV in. It goes straight to the TV and isn\'t kept on this phone.';
+      'Escribe tu contraseña para conectar la TV. Va directa a la TV y no se guarda en este teléfono.';
 
   @override
   String get signInTvSameKeyNote =>
-      'The TV signs in with the same key as this phone.';
+      'La TV entra con la misma clave que este teléfono.';
 
   @override
-  String get signInTvButton => 'Sign in TV';
+  String get signInTvButton => 'Conectar TV';
 
   @override
-  String get signInTvDone => 'Your TV is signed in';
+  String get signInTvDone => 'Tu TV ya tiene la sesión iniciada';
 
   @override
   String get signInTvNotSignedIn =>
-      'Sign in on this phone first, then scan the code on the TV again.';
+      'Inicia sesión primero en este teléfono y vuelve a escanear el código de la TV.';
 
   @override
   String get signInTvRefused =>
-      'The TV turned this down. Scan the code on the TV again.';
+      'La TV lo ha rechazado. Vuelve a escanear su código.';
 
   @override
-  String get signInTvBusy => 'The TV is already signing in';
+  String get signInTvBusy => 'La TV ya está iniciando sesión';
 
   @override
-  String get signInTvNoAnswer => 'The TV didn\'t answer';
+  String get signInTvNoAnswer => 'La TV no ha respondido';
 
   @override
   String get signInTvUnreachable =>
-      'Can\'t reach the TV. Check that this phone is on the same Wi-Fi.';
+      'No se puede conectar con la TV. Comprueba que el teléfono está en la misma Wi-Fi.';
 
   @override
-  String get signInTvFailed => 'The TV couldn\'t sign in';
+  String get signInTvFailed => 'La TV no ha podido iniciar sesión';
 
   @override
-  String get signInTvKeyFailed => 'Couldn\'t make a key for the TV';
+  String get signInTvKeyFailed => 'No se ha podido crear una clave para la TV';
 
   @override
-  String get signInTvKeyName => 'Absorb TV';
+  String get signInTvKeyName => 'Karbook TV';
 
   @override
   String signInTvAs(String server, String username) {
-    return '$server as $username';
+    return '$server como $username';
   }
 
   @override
-  String get tvHome => 'Home';
+  String get tvHome => 'Inicio';
 
   @override
-  String get tvLibrary => 'Library';
+  String get tvLibrary => 'Biblioteca';
 
   @override
-  String get tvSearch => 'Search';
+  String get tvSearch => 'Buscar';
 
   @override
-  String get tvLibraries => 'Libraries';
+  String get tvLibraries => 'Bibliotecas';
 
   @override
-  String get tvSortAdded => 'Recently added';
+  String get tvSortAdded => 'Añadidos recientemente';
 
   @override
-  String get tvSortTitle => 'Title';
+  String get tvSortTitle => 'Título';
 
   @override
-  String get tvSortAuthor => 'Author';
+  String get tvSortAuthor => 'Autor';
 
   @override
-  String get tvSortListened => 'Recently listened';
+  String get tvSortListened => 'Escuchados recientemente';
 
   @override
-  String get tvNothingHere => 'Nothing here';
+  String get tvNothingHere => 'No hay nada';
 
   @override
-  String get tvSearchHint => 'Search this library';
+  String get tvSearchHint => 'Buscar en esta biblioteca';
 
   @override
-  String get tvPlay => 'Play';
+  String get tvPlay => 'Reproducir';
 
   @override
-  String get tvContinue => 'Continue';
+  String get tvContinue => 'Continuar';
 
   @override
-  String get tvNoAudio => 'No audio';
+  String get tvNoAudio => 'Sin audio';
 
   @override
-  String get tvSignedInAs => 'Signed in';
+  String get tvSignedInAs => 'Sesión iniciada';
 
   @override
-  String get tvSignOut => 'Sign out';
+  String get tvSignOut => 'Cerrar sesión';
 
   @override
   String tvBookCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count books',
-      one: '1 book',
+      other: '$count libros',
+      one: '1 libro',
     );
     return '$_temp0';
   }
 
   @override
-  String get tvNowPlayingHint => 'Hold OK to open';
+  String get tvNowPlayingHint => 'Mantén pulsado OK para abrir';
 
   @override
-  String get tvStartOver => 'Start over';
+  String get tvStartOver => 'Empezar de cero';
 
   @override
-  String get tvFinished => 'Finished';
+  String get tvFinished => 'Terminado';
 
   @override
   String tvNarratedBy(String name) {
-    return 'Narrated by $name';
+    return 'Narrado por $name';
   }
 
   @override
   String tvTimeLeft(String time) {
-    return '$time left';
+    return 'Quedan $time';
   }
 
   @override
-  String get tvNightMode => 'Night mode';
+  String get tvNightMode => 'Modo noche';
 
   @override
-  String get tvAccounts => 'Accounts';
+  String get tvAccounts => 'Cuentas';
 
   @override
   String get tvLayoutHint =>
-      'Hold OK to pick a button up, move it with up and down, then press OK to put it down';
+      'Mantén pulsado OK para coger un botón, muévelo con arriba y abajo y pulsa OK para soltarlo';
 
   @override
-  String get tvRead => 'Read';
+  String get tvRead => 'Leer';
 
   @override
-  String get tvOpenInReader => 'Open in reader';
+  String get tvOpenInReader => 'Abrir en el lector';
 
   @override
-  String get tvRefreshed => 'Up to date with the server';
+  String get tvRefreshed => 'Al día con el servidor';
 
   @override
-  String get tvStop => 'Stop';
+  String get tvStop => 'Detener';
 
   @override
   String tvSignOutQuestion(String name) {
-    return 'Sign $name out on this TV?';
+    return '¿Cerrar la sesión de $name en esta TV?';
   }
 
   @override
-  String get tvBooks => 'Books';
+  String get tvBooks => 'Libros';
 
   @override
-  String get tvLists => 'Lists';
+  String get tvLists => 'Listas';
 
   @override
-  String get tvMoreInSeries => 'More in series';
+  String get tvMoreInSeries => 'Más de la serie';
 
   @override
-  String get tvPlayback => 'Playback';
+  String get tvPlayback => 'Reproducción';
 
   @override
   String tvSkipBack(int seconds) {
-    return 'Back ${seconds}s';
+    return 'Atrás $seconds s';
   }
 
   @override
   String tvSkipForward(int seconds) {
-    return 'Forward ${seconds}s';
+    return 'Adelante $seconds s';
   }
 
   @override
-  String get tvSleep => 'Sleep';
+  String get tvSleep => 'Apagado';
 
   @override
-  String get tvRewindOff => 'No rewind on resume';
+  String get tvRewindOff => 'No retroceder al reanudar';
 
   @override
-  String get tvAutoSleepOn => 'Auto sleep timer on';
+  String get tvAutoSleepOn => 'Temporizador de apagado automático activado';
 
   @override
-  String get tvAutoSleepOff => 'Auto sleep timer off';
+  String get tvAutoSleepOff => 'Temporizador de apagado automático desactivado';
 
   @override
-  String get tvAutoNightOff => 'No night mode with sleep timer';
+  String get tvAutoNightOff => 'Sin modo noche con temporizador';
 
   @override
   String get tvAutoNightHint =>
-      'With a sleep timer running, night mode comes on once the remote has been still this long.';
+      'Con el temporizador activo, el modo noche se activa cuando el mando lleva este tiempo sin usarse.';
 
   @override
   String tvDefaultSpeed(String speed) {
-    return 'Speed ${speed}x for new books';
+    return 'Velocidad ${speed}x en libros nuevos';
   }
 
   @override
   String tvRewindOnResume(int seconds) {
-    return 'Rewind ${seconds}s on resume';
+    return 'Retroceder $seconds s al reanudar';
   }
 
   @override
   String tvSleepDefault(int minutes) {
-    return 'Sleep timer $minutes min';
+    return 'Temporizador $minutes min';
   }
 
   @override
   String tvAutoSleepFrom(String time) {
-    return 'From $time';
+    return 'Desde $time';
   }
 
   @override
   String tvAutoSleepUntil(String time) {
-    return 'Until $time';
+    return 'Hasta $time';
   }
 
   @override
   String tvAutoNightAfter(int minutes) {
-    return 'Night mode after $minutes min';
+    return 'Modo noche tras $minutes min';
   }
 
   @override
-  String get tvLoginTitle => 'Sign in on this TV';
+  String get tvLoginTitle => 'Inicia sesión en esta TV';
 
   @override
-  String get tvLoginServerHint => 'Server address, like 192.168.1.10:13378';
+  String get tvLoginServerHint =>
+      'Dirección del servidor, p. ej. 192.168.1.10:13378';
 
   @override
-  String get tvLoginUsername => 'Username';
+  String get tvLoginUsername => 'Nombre de usuario';
 
   @override
-  String get tvLoginFillIn => 'Enter the server address and your username';
+  String get tvLoginFillIn =>
+      'Introduce la dirección del servidor y tu usuario';
 
   @override
   String tvPodcastCount(int count) {
@@ -16194,320 +16346,322 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get tvPodcastDetails => 'Podcast Details';
+  String get tvPodcastDetails => 'Detalles del podcast';
 
   @override
-  String get settingsGroupSpeed => 'Speed';
+  String get settingsGroupSpeed => 'Velocidad';
 
   @override
-  String get settingsGroupSkipping => 'Skipping';
+  String get settingsGroupSkipping => 'Saltos';
 
   @override
-  String get settingsGroupRewind => 'Rewind on resume';
+  String get settingsGroupRewind => 'Retroceso al reanudar';
 
   @override
   String playbackSummary(String speed, int back, int forward) {
-    return '${speed}x, skip back ${back}s, forward ${forward}s';
+    return '${speed}x, atrás $back s, adelante $forward s';
   }
 
   @override
   String get settingsGroupApp => 'App';
 
   @override
-  String get settingsGroupLook => 'Look';
+  String get settingsGroupLook => 'Aspecto';
 
   @override
   String get settingsGroupColor => 'Color';
 
   @override
-  String get settingsGroupCoversAndText => 'Covers and text';
+  String get settingsGroupCoversAndText => 'Portadas y texto';
 
   @override
-  String get settingsGroupGoals => 'Goals';
+  String get settingsGroupGoals => 'Objetivos';
 
   @override
-  String get settingsGroupCharts => 'Charts';
+  String get settingsGroupCharts => 'Gráficos';
 
   @override
-  String get settingsGroupPlayer => 'Player';
+  String get settingsGroupPlayer => 'Reproductor';
 
   @override
-  String get settingsGroupQueue => 'Queue';
+  String get settingsGroupQueue => 'Cola';
 
   @override
-  String get settingsGroupLockScreen => 'Notification and lock screen';
+  String get settingsGroupLockScreen => 'Notificación y pantalla de bloqueo';
 
   @override
-  String get settingsGroupSorting => 'Sorting';
+  String get settingsGroupSorting => 'Ordenación';
 
   @override
-  String get settingsGroupSleepTriggers => 'Shake and buttons';
+  String get settingsGroupSleepTriggers => 'Agitar y botones';
 
   @override
-  String get settingsGroupSleepEnd => 'When the timer ends';
+  String get settingsGroupSleepEnd => 'Al acabar el temporizador';
 
   @override
-  String get settingsGroupSleepSchedule => 'Schedule';
+  String get settingsGroupSleepSchedule => 'Horario';
 
   @override
-  String get settingsGroupDownloading => 'Downloading';
+  String get settingsGroupDownloading => 'Descarga';
 
   @override
-  String get settingsGroupAutoDownloads => 'Automatic downloads';
+  String get settingsGroupAutoDownloads => 'Descargas automáticas';
 
   @override
-  String get settingsGroupStorage => 'Storage';
+  String get settingsGroupStorage => 'Almacenamiento';
 
   @override
-  String get settingsGroupBrowsing => 'Browsing';
+  String get settingsGroupBrowsing => 'Navegación';
 
   @override
-  String get settingsGroupBadges => 'Badges and buttons';
+  String get settingsGroupBadges => 'Insignias y botones';
 
   @override
-  String get settingsGroupLibraries => 'Libraries';
+  String get settingsGroupLibraries => 'Bibliotecas';
 
   @override
-  String get settingsGroupHelp => 'Help';
+  String get settingsGroupHelp => 'Ayuda';
 
   @override
-  String get settingsGroupContact => 'Get in touch';
+  String get settingsGroupContact => 'Contacto';
 
   @override
-  String get settingsGroupLogs => 'Logs';
+  String get settingsGroupLogs => 'Registros';
 
   @override
-  String get settingsGroupConnection => 'Connection';
+  String get settingsGroupConnection => 'Conexión';
 
   @override
-  String get settingsGroupTools => 'Tools';
+  String get settingsGroupTools => 'Herramientas';
 
   @override
-  String get trueCoverColorsLabel => 'True cover colors';
+  String get trueCoverColorsLabel => 'Colores fieles a la portada';
 
   @override
   String get trueCoverColorsSubtitle =>
-      'Keep each book\'s color close to its cover instead of softening it';
+      'Mantiene el color de cada libro cercano al de su portada en vez de suavizarlo';
 
   @override
   String get sectionGeneral => 'General';
 
   @override
-  String get settingsGroupGlow => 'Glow';
+  String get settingsGroupGlow => 'Resplandor';
 
   @override
-  String get settingsGroupStyle => 'Backgrounds';
+  String get settingsGroupStyle => 'Fondos';
 
   @override
-  String get settingsGroupPlayerCard => 'Player card';
+  String get settingsGroupPlayerCard => 'Tarjeta del reproductor';
 
   @override
-  String get settingsClassicWording => 'Classic wording';
+  String get settingsClassicWording => 'Textos clásicos';
 
   @override
   String get settingsClassicWordingOnSubtitle =>
-      'Using \"Play\", \"Now Playing\", \"Finished\"';
+      'Usando \"Reproducir\", \"Reproduciendo\", \"Terminado\"';
 
   @override
   String get settingsClassicWordingOffSubtitle =>
-      'Using \"Absorb\", \"Absorbing\", \"Fully Absorbed\"';
+      'Usando \"Reproducir\", \"En curso\", \"Terminado\"';
 
   @override
-  String get settingsLockRotation => 'Lock rotation';
+  String get settingsLockRotation => 'Bloquear rotación';
 
   @override
-  String get settingsLockRotationOnSubtitle => 'Screen stays in portrait';
+  String get settingsLockRotationOnSubtitle =>
+      'La pantalla se queda en vertical';
 
   @override
   String get settingsLockRotationOffSubtitle =>
-      'Screen can rotate with the device';
+      'La pantalla puede girar con el dispositivo';
 
   @override
-  String get settingsDuckInterruptions => 'Duck brief interruptions';
+  String get settingsDuckInterruptions => 'Atenuar en interrupciones breves';
 
   @override
   String get settingsDuckInterruptionsOnSubtitle =>
-      'Notifications and prompts lower the volume instead of pausing';
+      'Las notificaciones y avisos bajan el volumen en vez de pausar';
 
   @override
   String get settingsDuckInterruptionsOffSubtitle =>
-      'Notifications and prompts pause playback';
+      'Las notificaciones y avisos pausan la reproducción';
 
   @override
-  String get settingsAutoDownloadSeries => 'Auto-download series';
+  String get settingsAutoDownloadSeries => 'Descargar series automáticamente';
 
   @override
   String get settingsAutoDownloadSeriesOnSubtitle =>
-      'Starting a book in a series keeps the next books downloaded';
+      'Al empezar un libro de una serie, se mantienen descargados los siguientes';
 
   @override
   String get settingsAutoDownloadSeriesOffSubtitle =>
-      'Turn on series downloads yourself from the series menu';
+      'Activa tú las descargas desde el menú de la serie';
 
   @override
-  String get settingsAutoDownloadShows => 'Auto-download podcasts';
+  String get settingsAutoDownloadShows => 'Descargar podcasts automáticamente';
 
   @override
   String get settingsAutoDownloadShowsOnSubtitle =>
-      'Starting an episode keeps that podcast\'s next episodes downloaded';
+      'Al empezar un episodio, se mantienen descargados los siguientes de ese podcast';
 
   @override
   String get settingsAutoDownloadShowsOffSubtitle =>
-      'Turn on downloads yourself from each podcast\'s episode list';
+      'Activa tú las descargas desde la lista de episodios de cada podcast';
 
   @override
-  String get backgroundLabel => 'Background';
+  String get backgroundLabel => 'Fondo';
 
   @override
-  String get expressiveShapesLabel => 'Expressive shapes';
+  String get expressiveShapesLabel => 'Formas expresivas';
 
   @override
   String get expressiveShapesOnSubtitle =>
-      'Rounder shapes that squish when pressed';
+      'Formas más redondeadas que se aplastan al pulsarlas';
 
   @override
-  String get expressiveShapesOffSubtitle => 'Standard buttons and shapes';
+  String get expressiveShapesOffSubtitle => 'Botones y formas estándar';
 
   @override
-  String get backgroundPlain => 'Plain';
+  String get backgroundPlain => 'Liso';
 
   @override
-  String get glowStrengthLabel => 'Glow strength';
+  String get glowStrengthLabel => 'Intensidad del resplandor';
 
   @override
-  String get appColorLabel => 'App color';
+  String get appColorLabel => 'Color de la app';
 
   @override
-  String get appColorSoftCover => 'Soft cover';
+  String get appColorSoftCover => 'Portada suave';
 
   @override
-  String get appColorTrueCover => 'True cover';
+  String get appColorTrueCover => 'Portada fiel';
 
   @override
-  String get appColorMine => 'My color';
+  String get appColorMine => 'Mi color';
 
   @override
   String get appColorSoftCoverDescription =>
-      'Follows the cover of the playing book, toned down';
+      'Sigue la portada del libro en reproducción, atenuada';
 
   @override
   String get appColorTrueCoverDescription =>
-      'Follows the cover of the playing book, close to its real color';
+      'Sigue la portada del libro en reproducción, cercana a su color real';
 
   @override
   String get appColorMineDescription =>
-      'One color you pick, whatever is playing';
+      'Un color que eliges, suene lo que suene';
 
   @override
-  String get appColorCover => 'Cover';
+  String get appColorCover => 'Portada';
 
   @override
   String get appColorCoverDescription =>
-      'Follows the cover of the playing book. Tonal strength sets how much of its color shows';
+      'Sigue la portada del libro en reproducción. La intensidad tonal fija cuánto se nota su color';
 
   @override
-  String get bookDockJoinTitle => 'New book or one you have?';
+  String get bookDockJoinTitle => '¿Libro nuevo o uno que ya tienes?';
 
   @override
   String get bookDockJoinHint =>
-      'Adding to a book you have puts this file in that book\'s folder as another format.';
+      'Si lo añades a un libro que ya tienes, el archivo va a su carpeta como otro formato.';
 
   @override
-  String get bookDockJoinNewBook => 'Add as a new book';
+  String get bookDockJoinNewBook => 'Añadir como libro nuevo';
 
   @override
-  String get bookDockJoinSameIsbn => 'Same ISBN';
+  String get bookDockJoinSameIsbn => 'Mismo ISBN';
 
   @override
-  String get bookDockJoinSameTitle => 'Same title and author';
+  String get bookDockJoinSameTitle => 'Mismo título y autor';
 
   @override
-  String get bookDockJoinLooksSame => 'Looks like the same book';
+  String get bookDockJoinLooksSame => 'Parece el mismo libro';
 
   @override
   String bookDockJoinSearch(String library) {
-    return 'Search $library';
+    return 'Buscar en $library';
   }
 
   @override
-  String get bookDockJoinSearchFailed => 'Couldn\'t search this library';
+  String get bookDockJoinSearchFailed =>
+      'No se ha podido buscar en esta biblioteca';
 
   @override
-  String get bookDockJoinNoMatch => 'No books match';
+  String get bookDockJoinNoMatch => 'Ningún libro coincide';
 
   @override
   String bookDockJoined(String title) {
-    return 'Added to $title as another format';
+    return 'Añadido a $title como otro formato';
   }
 
   @override
-  String get breqHoldForReview => 'Hold for review';
+  String get breqHoldForReview => 'Retener para revisión';
 
   @override
   String get breqHoldForReviewHint =>
-      'Wait for you to check it instead of going straight to the library';
+      'Esperar a que lo revises en vez de ir directo a la biblioteca';
 
   @override
-  String get breqGrabbedHeld => 'Download started. It will wait for your check';
+  String get breqGrabbedHeld => 'Descarga iniciada. Esperará tu revisión';
 
   @override
-  String get boSettingsSaved => 'Settings saved';
+  String get boSettingsSaved => 'Ajustes guardados';
 
   @override
-  String get boDestinationNone => 'None';
+  String get boDestinationNone => 'Ninguna';
 
   @override
-  String get boDestinationPick => 'Pick a library';
+  String get boDestinationPick => 'Elige una biblioteca';
 
   @override
-  String get boReqSettingsTitle => 'Request settings';
+  String get boReqSettingsTitle => 'Ajustes de peticiones';
 
   @override
   String get boReqSettingsSubtitle =>
-      'Downloading, checking and where requests go';
+      'Descarga, comprobación y destino de las peticiones';
 
   @override
-  String get boReqAutoSection => 'Downloading without asking';
+  String get boReqAutoSection => 'Descarga sin preguntar';
 
   @override
-  String get boReqAutoGrab => 'Download without asking';
+  String get boReqAutoGrab => 'Descargar sin preguntar';
 
   @override
   String get boReqAutoGrabHint =>
-      'An approved request goes to the best release BookOrbit finds, with nobody picking it';
+      'Una petición aprobada va a la mejor release que encuentre BookOrbit, sin que nadie la elija';
 
   @override
   String boReqAutoGrabScore(int score) {
-    return 'Lowest score to download: $score';
+    return 'Puntuación mínima para descargar: $score';
   }
 
   @override
-  String get boReqAutoRetry => 'Try the next release when one fails';
+  String get boReqAutoRetry => 'Probar la siguiente release si una falla';
 
   @override
   String boReqAttempts(int count) {
-    return 'Tries for each request: $count';
+    return 'Intentos por petición: $count';
   }
 
   @override
-  String get boReqSearchSection => 'Looking again';
+  String get boReqSearchSection => 'Nuevas búsquedas';
 
   @override
-  String get boReqAutoSearch => 'Keep looking when nothing is found';
+  String get boReqAutoSearch => 'Seguir buscando si no hay resultados';
 
   @override
   String get boReqAutoSearchHint =>
-      'Only does anything with Download without asking turned on';
+      'Solo actúa con «Descargar sin preguntar» activado';
 
   @override
   String boReqSearchInterval(int hours) {
     String _temp0 = intl.Intl.pluralLogic(
       hours,
       locale: localeName,
-      other: '$hours hours',
-      one: 'hour',
+      other: '$hours horas',
+      one: 'hora',
     );
-    return 'Look again every $_temp0';
+    return 'Volver a buscar cada $_temp0';
   }
 
   @override
@@ -16515,178 +16669,569 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       days,
       locale: localeName,
-      other: '$days days',
-      one: '1 day',
+      other: '$days días',
+      one: '1 día',
     );
-    return 'Stop looking after $_temp0';
+    return 'Dejar de buscar tras $_temp0';
   }
 
   @override
-  String get boReqVerifySection => 'Checking a download';
+  String get boReqVerifySection => 'Comprobación de descargas';
 
   @override
-  String get boReqVerify => 'Check downloads against the request';
+  String get boReqVerify => 'Comparar las descargas con la petición';
 
   @override
   String get boReqVerifyHint =>
-      'A poor match waits in Book Dock instead of going to the library';
+      'Si coincide poco, espera en Book Dock en vez de ir a la biblioteca';
 
   @override
   String boReqVerifyThreshold(int percent) {
-    return 'Match needed to add it: $percent%';
+    return 'Coincidencia necesaria para añadirlo: $percent%';
   }
 
   @override
-  String get boReqFormatsSection => 'A download with several formats';
+  String get boReqFormatsSection => 'Descarga con varios formatos';
 
   @override
-  String get boReqFormatsAll => 'Keep every format';
+  String get boReqFormatsAll => 'Conservar todos los formatos';
 
   @override
-  String get boReqFormatsPreferred => 'Keep only the preferred format';
+  String get boReqFormatsPreferred => 'Conservar solo el formato preferido';
 
   @override
-  String get boReqDestSection => 'Where requests go';
+  String get boReqDestSection => 'Destino de las peticiones';
 
   @override
-  String get boReqDestHint => 'Used when nobody picks a library for a request';
+  String get boReqDestHint =>
+      'Se usa cuando nadie elige biblioteca para una petición';
 
   @override
-  String get boReqDestEbooks => 'E-books';
+  String get boReqDestEbooks => 'Ebooks';
 
   @override
-  String get boReqDestAudiobooks => 'Audiobooks';
+  String get boReqDestAudiobooks => 'Audiolibros';
 
   @override
   String get boReqProfilesNote =>
-      'Release profiles are set on the BookOrbit web page.';
+      'Los perfiles de release se configuran en la web de BookOrbit.';
 
   @override
-  String get boDockSettingsTitle => 'Book Dock settings';
+  String get boDockSettingsTitle => 'Ajustes de Book Dock';
 
   @override
   String get boDockSettingsSubtitle =>
-      'What happens to a file when it lands in Book Dock';
+      'Qué pasa cuando un archivo llega a Book Dock';
 
   @override
-  String get boDockPaused => 'Pause Book Dock';
+  String get boDockPaused => 'Pausar Book Dock';
 
   @override
   String get boDockPausedHint =>
-      'Stops taking in and adding files until you turn this off';
+      'No recibe ni añade archivos hasta que lo desactives';
 
   @override
-  String get boDockFolder => 'Folder on the server';
+  String get boDockFolder => 'Carpeta en el servidor';
 
   @override
-  String get boDockLookUp => 'Look up details online';
+  String get boDockLookUp => 'Buscar datos en internet';
 
   @override
-  String get boDockLookUpHint =>
-      'Searches for a file\'s details when it arrives';
+  String get boDockLookUpHint => 'Busca los datos de un archivo cuando llega';
 
   @override
-  String get boDockAutoSection => 'Adding to a library without asking';
+  String get boDockAutoSection => 'Añadir a una biblioteca sin preguntar';
 
   @override
-  String get boDockAutoFile => 'Add good matches without asking';
+  String get boDockAutoFile => 'Añadir buenas coincidencias sin preguntar';
 
   @override
   String get boDockAutoFileHint =>
-      'Off, every file waits in Book Dock until you add it';
+      'Desactivado, cada archivo espera en Book Dock hasta que lo añadas';
 
   @override
   String boDockAutoThreshold(int percent) {
-    return 'Match needed: $percent%';
+    return 'Coincidencia necesaria: $percent%';
   }
 
   @override
-  String get boDockAutoLibrary => 'Library for files with no destination';
+  String get boDockAutoLibrary => 'Biblioteca para archivos sin destino';
 
   @override
-  String get boDockAutoLibraryNone => 'None, they wait for you';
+  String get boDockAutoLibraryNone => 'Ninguna, te esperan';
 
   @override
-  String get boDockModeSection => 'Details to use';
+  String get boDockModeSection => 'Datos que usar';
 
   @override
-  String get boDockModeSafe =>
-      'Found details first, the file\'s own for the rest';
+  String get boDockModeSafe => 'Primero los encontrados; el resto, del archivo';
 
   @override
-  String get boDockModeFound => 'Only details found online';
+  String get boDockModeFound => 'Solo los datos encontrados en internet';
 
   @override
-  String get boDockModeFile => 'Only the file\'s own details';
+  String get boDockModeFile => 'Solo los datos del archivo';
 
   @override
-  String get boDockModeFileHint => 'Adds every ready file, whatever its match';
+  String get boDockModeFileHint =>
+      'Añade todos los archivos listos, coincidan o no';
 
   @override
-  String get boDockUnsortedSection => 'Files with no library';
+  String get boDockUnsortedSection => 'Archivos sin biblioteca';
 
   @override
-  String get boDockAutoJoin => 'Add to a matching book';
+  String get boDockAutoJoin => 'Añadir a un libro coincidente';
 
   @override
   String get boDockAutoJoinHint =>
-      'Only when they share an ISBN, ASIN or provider id. Title and author alone never count.';
+      'Solo si comparten ISBN, ASIN o ID de proveedor. Título y autor por sí solos no cuentan.';
 
   @override
-  String get boDockKeepOriginal => 'Keep the original file';
+  String get boDockKeepOriginal => 'Conservar el archivo original';
 
   @override
   String get boDockKeepOriginalHint =>
-      'Leaves the file in Book Dock\'s folder, for a download client that is still sharing it';
+      'Deja el archivo en la carpeta de Book Dock, para un cliente de descargas que aún lo comparta';
 
   @override
-  String get upcomingReleasesBulkRescanDates => 'Rescan dates';
+  String get upcomingReleasesBulkRescanDates => 'Volver a comprobar fechas';
 
   @override
   String upcomingReleasesBulkDatesChecked(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count dates checked',
-      one: '1 date checked',
+      other: '$count fechas comprobadas',
+      one: '1 fecha comprobada',
     );
     return '$_temp0';
   }
 
   @override
   String upcomingReleasesBulkDatesFailed(int count) {
-    return '$count failed';
+    return '$count con error';
   }
 
   @override
-  String get audibleSeriesBulkAddUpcoming => 'Add to upcoming';
+  String get audibleSeriesBulkAddUpcoming => 'Añadir a próximos';
 
   @override
   String audibleSeriesBulkAdded(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count added to upcoming releases',
-      one: '1 added to upcoming releases',
+      other: '$count añadidos a próximos lanzamientos',
+      one: '1 añadido a próximos lanzamientos',
     );
     return '$_temp0';
   }
 
   @override
-  String get deleteFinishedElsewhere => 'Also when finished elsewhere';
+  String get deleteFinishedElsewhere => 'También si se termina en otro sitio';
 
   @override
   String get deleteFinishedElsewhereSubtitle =>
-      'Delete a download when it was finished on the web or another device';
+      'Borra una descarga cuando se termina en la web o en otro dispositivo';
 
   @override
   String lpDeletedFinishedElsewhere(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Deleted $count downloads finished elsewhere',
-      one: 'Deleted 1 download finished elsewhere',
+      other: 'Borradas $count descargas terminadas en otro sitio',
+      one: 'Borrada 1 descarga terminada en otro sitio',
     );
     return '$_temp0';
   }
+
+  @override
+  String get comicViewSettings => 'Vista';
+
+  @override
+  String get comicViewSettingsTitle => 'Cómo leer';
+
+  @override
+  String get comicModeTitle => 'Modo';
+
+  @override
+  String get comicModePaged => 'Por páginas';
+
+  @override
+  String get comicModeWebtoon => 'Continuo (webtoon)';
+
+  @override
+  String get comicFitTitle => 'Ajuste';
+
+  @override
+  String get comicFitPage => 'Pantalla';
+
+  @override
+  String get comicFitWidth => 'Ancho';
+
+  @override
+  String get comicFitHeight => 'Alto';
+
+  @override
+  String get comicFitOriginal => 'Original';
+
+  @override
+  String get comicDoublePage => 'Doble página';
+
+  @override
+  String get comicDoublePageHint =>
+      'Con la pantalla en horizontal. La portada va sola.';
+
+  @override
+  String get comicShiftPages => 'Desplazar el emparejado';
+
+  @override
+  String get comicShiftPagesHint =>
+      'Úsalo si las dos mitades de una página doble no coinciden.';
+
+  @override
+  String get comicSaveAsDefault => 'Usar en todos los cómics';
+
+  @override
+  String get comicSavedAsDefault => 'Guardado como predeterminado';
+
+  @override
+  String get comicResetBook => 'Restablecer este libro';
+
+  @override
+  String get comicNextInSeries => 'Siguiente de la serie';
+
+  @override
+  String get comicReadNext => 'Leer el siguiente';
+
+  @override
+  String get comicNextFailed =>
+      'No se ha podido abrir el siguiente. Comprueba la conexión e inténtalo de nuevo.';
+
+  @override
+  String get comicNextDismiss => 'Cerrar';
+
+  @override
+  String get comicOpenFailed =>
+      'No se ha podido abrir este cómic. Comprueba la conexión o vuelve a descargarlo.';
+
+  @override
+  String pdfxPage(int page) {
+    return 'Página $page';
+  }
+
+  @override
+  String get pdfxSearch => 'Buscar';
+
+  @override
+  String get pdfxSearchHint => 'Busca en el documento';
+
+  @override
+  String get pdfxPrevResult => 'Resultado anterior';
+
+  @override
+  String get pdfxNextResult => 'Resultado siguiente';
+
+  @override
+  String get pdfxNoResults => 'Sin resultados';
+
+  @override
+  String get pdfxGoToPage => 'Ir a página';
+
+  @override
+  String pdfxPageRange(int count) {
+    return 'Número de página (de 1 a $count)';
+  }
+
+  @override
+  String get pdfxInvalidPage => 'Esa página no existe';
+
+  @override
+  String get pdfxView => 'Vista';
+
+  @override
+  String get pdfxScrolling => 'Desplazamiento';
+
+  @override
+  String get pdfxContinuous => 'Continuo';
+
+  @override
+  String get pdfxPaged => 'Por páginas';
+
+  @override
+  String get pdfxFit => 'Ajuste';
+
+  @override
+  String get pdfxFitWidth => 'Ancho';
+
+  @override
+  String get pdfxFitPage => 'Página';
+
+  @override
+  String get pdfxColors => 'Colores';
+
+  @override
+  String get pdfxNormal => 'Normal';
+
+  @override
+  String get pdfxNight => 'Noche';
+
+  @override
+  String get pdfxSepia => 'Sepia';
+
+  @override
+  String get pdfxSpread => 'Dos páginas en horizontal';
+
+  @override
+  String get pdfxPasswordTitle => 'PDF protegido';
+
+  @override
+  String get pdfxPasswordPrompt => 'Escribe la contraseña para abrirlo';
+
+  @override
+  String get pdfxPasswordWrong => 'Contraseña incorrecta. Inténtalo de nuevo';
+
+  @override
+  String get pdfxPasswordLabel => 'Contraseña';
+
+  @override
+  String get pdfxPasswordRequired =>
+      'Este PDF necesita una contraseña para abrirse';
+
+  @override
+  String get pdfxOpenFailed => 'No se ha podido abrir este PDF';
+
+  @override
+  String get pdfxRetry => 'Reintentar';
+
+  @override
+  String get pdfxBookmarkRemoveFailed =>
+      'No se ha podido quitar el marcador. Revisa la conexión';
+
+  @override
+  String get libxMyRating => 'Tu valoración';
+
+  @override
+  String get libxNotRated => 'Sin valorar';
+
+  @override
+  String libxStars(String stars) {
+    return '$stars estrellas';
+  }
+
+  @override
+  String get libxRatingClear => 'Quitar tu valoración';
+
+  @override
+  String get libxRatingFailed => 'No se ha podido guardar tu valoración';
+
+  @override
+  String get libxRatingLocked => 'La valoración está bloqueada en este libro';
+
+  @override
+  String get libxAddBooks => 'Añadir libros';
+
+  @override
+  String get libxScanTitle => 'Escanear ISBN';
+
+  @override
+  String get libxIsbnLabel => 'O escribe el ISBN';
+
+  @override
+  String get libxIsbnSearch => 'Buscar en la biblioteca';
+
+  @override
+  String get libxIsbnInvalid => 'Ese ISBN no es válido. Revisa el número.';
+
+  @override
+  String libxIsbnNotFound(String isbn) {
+    return 'No hay ningún libro con ISBN $isbn en tu biblioteca';
+  }
+
+  @override
+  String get libxIsbnLookupFailed =>
+      'No se ha podido buscar en la biblioteca. Revisa la conexión y vuelve a intentarlo.';
+
+  @override
+  String libxIsbnChip(String isbn) {
+    return 'ISBN $isbn';
+  }
+
+  @override
+  String get libxCameraDenied =>
+      'No hay permiso para usar la cámara. Puedes escribir el ISBN.';
+
+  @override
+  String get libxCameraUnavailable =>
+      'No hay cámara disponible. Escribe el ISBN.';
+
+  @override
+  String get libxCameraSettings => 'Abrir ajustes';
+
+  @override
+  String get libxUploadTitle => 'Subir un libro';
+
+  @override
+  String get libxUploadLibrary => 'Biblioteca';
+
+  @override
+  String get libxUploadFolder => 'Carpeta';
+
+  @override
+  String get libxUploadChoose => 'Elegir archivo';
+
+  @override
+  String libxUploadFormats(String formats) {
+    return 'Formatos admitidos: $formats';
+  }
+
+  @override
+  String get libxUploadSend => 'Subir';
+
+  @override
+  String libxUploadProgress(int percent) {
+    return 'Subiendo… $percent %';
+  }
+
+  @override
+  String get libxUploadProcessing => 'Añadiendo a la biblioteca…';
+
+  @override
+  String get libxUploadDone => 'Libro subido';
+
+  @override
+  String get libxUploadOpenBook => 'Abrir el libro';
+
+  @override
+  String get libxUploadNoPermission =>
+      'Tu cuenta no puede subir libros a esta biblioteca.';
+
+  @override
+  String get libxUploadReadOnlyKey => 'Esta clave de API es de solo lectura.';
+
+  @override
+  String get libxUploadTooLarge =>
+      'El archivo supera el tamaño que admite el servidor.';
+
+  @override
+  String get libxUploadEmpty => 'El archivo está vacío.';
+
+  @override
+  String get libxUploadFormat => 'Esta biblioteca no admite ese formato.';
+
+  @override
+  String get libxUploadContent =>
+      'El archivo parece dañado o no es lo que indica su extensión.';
+
+  @override
+  String get libxUploadDuplicate =>
+      'Ya hay un archivo con ese nombre o contenido.';
+
+  @override
+  String get libxUploadStorageFull => 'El servidor no tiene espacio.';
+
+  @override
+  String get libxUploadTarget => 'Esa biblioteca o carpeta no admite archivos.';
+
+  @override
+  String get libxUploadUnreadable =>
+      'No se ha podido leer el archivo. Vuelve a elegirlo.';
+
+  @override
+  String get libxUploadNetwork =>
+      'Se ha cortado la conexión. Vuelve a intentarlo.';
+
+  @override
+  String get libxUploadServer => 'El servidor no ha podido añadir el archivo.';
+
+  @override
+  String get rdxScreenTitle => 'Pantalla';
+
+  @override
+  String get rdxOrientation => 'Orientación';
+
+  @override
+  String get rdxOrientationAuto => 'Auto';
+
+  @override
+  String get rdxOrientationPortrait => 'Vertical';
+
+  @override
+  String get rdxOrientationLandscape => 'Horizontal';
+
+  @override
+  String get rdxBrightness => 'Brillo';
+
+  @override
+  String get rdxBrightnessSystem => 'Usar el brillo del sistema';
+
+  @override
+  String get rdxTtsTitle => 'Lectura en voz alta';
+
+  @override
+  String get rdxTtsShort => 'Voz alta';
+
+  @override
+  String get rdxTtsPlay => 'Seguir leyendo en voz alta';
+
+  @override
+  String get rdxTtsPause => 'Pausar la lectura';
+
+  @override
+  String get rdxTtsStop => 'Cerrar la lectura en voz alta';
+
+  @override
+  String get rdxTtsPrevious => 'Frase anterior';
+
+  @override
+  String get rdxTtsNext => 'Frase siguiente';
+
+  @override
+  String get rdxTtsSettings => 'Voz y velocidad';
+
+  @override
+  String get rdxTtsSpeed => 'Velocidad';
+
+  @override
+  String get rdxTtsLanguage => 'Idioma';
+
+  @override
+  String rdxTtsBookLanguage(String language) {
+    return '$language (el del libro)';
+  }
+
+  @override
+  String get rdxTtsVoice => 'Voz';
+
+  @override
+  String get rdxTtsVoiceDefault => 'Voz predeterminada';
+
+  @override
+  String rdxTtsNoLanguage(String language) {
+    return 'Tu dispositivo no tiene ninguna voz para $language. Instala una o elige otro idioma.';
+  }
+
+  @override
+  String get rdxTtsBookEnd => 'Fin del libro';
+
+  @override
+  String get rdxTtsNoText => 'Aquí no hay texto que leer';
+
+  @override
+  String get rdxTtsFailed =>
+      'No se ha podido leer en voz alta. Revisa los ajustes de síntesis de voz de tu dispositivo.';
+
+  @override
+  String get readerBarAutoScroll => 'Avance';
+
+  @override
+  String bookDetailOtherFormat(String format) {
+    return 'Abrir en $format';
+  }
+
+  @override
+  String get updateNotesTitle => 'Novedades';
+
+  @override
+  String get updateCheckFailed =>
+      'No se ha podido buscar actualizaciones. Inténtalo más tarde.';
 }

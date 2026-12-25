@@ -348,6 +348,29 @@ class MainActivity : AudioServiceActivity() {
                 }
             }
 
+        // The readers' own brightness, on this window only: -1 hands it back
+        // to the system.
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.absorb.reader_brightness")
+            .setMethodCallHandler { call, result ->
+                when (call.method) {
+                    "set" -> {
+                        val value = call.argument<Double>("value")
+                        val attributes = window.attributes
+                        attributes.screenBrightness = value?.toFloat()?.coerceIn(0.05f, 1f)
+                            ?: WindowManager.LayoutParams.BRIGHTNESS_OVERRIDE_NONE
+                        window.attributes = attributes
+                        result.success(true)
+                    }
+                    "get" -> {
+                        val own = window.attributes.screenBrightness
+                        val system = android.provider.Settings.System.getInt(
+                            contentResolver, android.provider.Settings.System.SCREEN_BRIGHTNESS, 128)
+                        result.success(if (own >= 0) own.toDouble() else (system / 255.0).coerceIn(0.0, 1.0))
+                    }
+                    else -> result.notImplemented()
+                }
+            }
+
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "com.absorb.update")
             .setMethodCallHandler { call, result ->
                 when (call.method) {

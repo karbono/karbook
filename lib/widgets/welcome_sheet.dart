@@ -37,7 +37,7 @@ class _WelcomeDialog extends StatelessWidget {
       titlePadding: const EdgeInsets.fromLTRB(24, 20, 24, 8),
       contentPadding: const EdgeInsets.fromLTRB(24, 0, 24, 8),
       title: Row(children: [
-        Icon(Icons.waves_rounded, color: cs.primary, size: 26),
+        Icon(Icons.auto_stories_rounded, color: cs.primary, size: 26),
         const SizedBox(width: 10),
         Expanded(
           child: Text(l.welcomeToAbsorb,

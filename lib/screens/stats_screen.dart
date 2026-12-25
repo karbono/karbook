@@ -358,9 +358,8 @@ class _StatsScreenState extends State<StatsScreen>
     final parts = _selectedDayKey!.split('-');
     final date = DateTime(
         int.parse(parts[0]), int.parse(parts[1]), int.parse(parts[2]));
-    const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
     final l = AppLocalizations.of(context)!;
-    final dateLabel = '${_dayLabel(date, l)}, ${months[date.month - 1]} ${date.day}';
+    final dateLabel = '${_dayLabel(date, l)}, ${l.backupDateFormat(date.month, date.day, date.year)}';
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),

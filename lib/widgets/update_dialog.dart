@@ -5,6 +5,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../build_info.dart';
 import '../l10n/app_localizations.dart';
+import '../services/release_notes.dart';
 import '../services/update_checker_service.dart';
 import 'overlay_toast.dart';
 import 'wavy_progress_indicator.dart';
@@ -14,7 +15,20 @@ class UpdateDialog {
   /// download with a progress dialog, then launches the system installer on
   /// Android, or installs and reopens the app on Windows.
   /// On any failure, falls back to launching the URL in the browser.
+  /// Puede pedirlo a la vez el arranque y el toque en la notificación.
+  static bool _open = false;
+
   static Future<void> show(BuildContext context, UpdateInfo info) async {
+    if (_open) return;
+    _open = true;
+    try {
+      await _show(context, info);
+    } finally {
+      _open = false;
+    }
+  }
+
+  static Future<void> _show(BuildContext context, UpdateInfo info) async {
     final l = AppLocalizations.of(context)!;
     // "v1.9.3-240 (Beta 6)" / "1.9.3+237 (Beta 5)" during a beta cycle; the
     // remote number comes from the release notes, ours from this build.
@@ -23,6 +37,8 @@ class UpdateDialog {
     final latest = withBeta(info.latestVersion, info.latestBetaNumber);
     final current =
         withBeta(info.currentVersion, betaNumberFor(info.currentVersion));
+    final notes = localizedNotes(info.releaseNotes, await UpdateCheckerService.appLanguageCode());
+    if (!context.mounted) return;
     final go = await showDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
@@ -39,6 +55,12 @@ class UpdateDialog {
             if (info.packageLabel != null) ...[
               const SizedBox(height: 12),
               _UpdatePackageLabel(info.packageLabel!),
+            ],
+            if (notes.isNotEmpty) ...[
+              const SizedBox(height: 16),
+              Text(l.updateNotesTitle, style: Theme.of(ctx).textTheme.titleSmall),
+              const SizedBox(height: 6),
+              Flexible(child: SingleChildScrollView(child: Text(notes))),
             ],
           ],
         ),

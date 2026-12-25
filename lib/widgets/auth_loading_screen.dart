@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
 import 'expressive.dart';
 
-import 'absorb_wave_icon.dart';
-
 class AuthLoadingScreen extends StatelessWidget {
   static const screenKey = Key('authLoadingScreen');
 
@@ -17,10 +15,13 @@ class AuthLoadingScreen extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            AbsorbWaveIcon(size: 48, color: primary),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(20),
+              child: Image.asset('assets/icon/absorb_k.png', width: 72, height: 72),
+            ),
             const SizedBox(height: 20),
             Text(
-              'A B S O R B',
+              'K A R B O O K',
               style: Theme.of(context).textTheme.headlineSmall?.copyWith(
                 color: primary,
                 letterSpacing: 6,

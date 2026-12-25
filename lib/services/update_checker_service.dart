@@ -1,3 +1,5 @@
+import 'dart:ui';
+import 'player_settings.dart';
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
@@ -64,7 +66,22 @@ int? betaNumberFromReleaseNotes(String notes) {
 }
 
 class UpdateCheckerService {
-  static const _repo = 'pounat/absorb'; // Update this to your repo
+  static const _repo = 'karbono/karbook';
+  static const _notifiedKey = 'update_notified_version';
+
+  /// La última comprobación no pudo consultarse (sin red, GitHub caído).
+  static bool lastCheckFailed = false;
+
+  /// El idioma elegido en la app; si no hay, el del teléfono.
+  static Future<String> appLanguageCode() async {
+    final chosen = await PlayerSettings.getLanguage();
+    return chosen.isNotEmpty ? chosen : PlatformDispatcher.instance.locale.languageCode;
+  }
+
+  /// Own update feed (`--dart-define=UPDATE_FEED=https://…/version.json`), a
+  /// JSON object shaped like a GitHub release. When set, it replaces GitHub,
+  /// so a private fork can update itself without shipping any token.
+  static const feed = String.fromEnvironment('UPDATE_FEED');
   static const _checkInterval = Duration(hours: 12);
   static const _dismissedKey = 'update_dismissed_version';
   static const _lastCheckKey = 'update_last_check';
@@ -81,6 +98,7 @@ class UpdateCheckerService {
     if (kIsWeb) return false;
     // A dev build holds work that no release has yet.
     if (const bool.fromEnvironment('DEV_BUILD')) return false;
+    if (AppPlatform.isAndroid && feed.isNotEmpty) return true;
     if (AppPlatform.isAndroid) return const bool.fromEnvironment('GITHUB_BUILD');
     if (!AppPlatform.isWindows) return false;
     try {
@@ -112,7 +130,8 @@ class UpdateCheckerService {
   /// Check for updates. Returns UpdateInfo if a newer version exists, null otherwise.
   /// Respects a 12-hour cooldown between checks and skips dismissed versions.
   /// When [includePreReleases] is true, pre-release/alpha builds are also considered.
-  static Future<UpdateInfo?> check({bool force = false, bool includePreReleases = false}) async {
+  static Future<UpdateInfo?> check({bool force = false, bool includePreReleases = false, bool background = false}) async {
+    lastCheckFailed = false;
     try {
       final prefs = await SharedPreferences.getInstance();
 
@@ -126,18 +145,40 @@ class UpdateCheckerService {
         if (elapsed < _checkInterval.inMilliseconds) return null;
       }
 
-      await prefs.setInt(_lastCheckKey, DateTime.now().millisecondsSinceEpoch);
-      await prefs.setString(_lastCheckVersionKey, currentVersion);
-
       Map<String, dynamic>? data;
 
-      if (includePreReleases) {
+      if (feed.isNotEmpty) {
+        // Version and hash are only trustworthy over TLS.
+        if (Uri.parse(feed).scheme != 'https') return null;
+        // No redirects: one could send the request off TLS.
+        final client = http.Client();
+        final http.Response response;
+        try {
+          final request = http.Request('GET', Uri.parse(feed))
+            ..followRedirects = false
+            ..headers['Cache-Control'] = 'no-cache';
+          response = await client
+              .send(request)
+              .then(http.Response.fromStream)
+              .timeout(const Duration(seconds: 10));
+        } finally {
+          client.close();
+        }
+        if (response.statusCode != 200) {
+          lastCheckFailed = true;
+          return null;
+        }
+        data = jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
+      } else if (includePreReleases) {
         // Fetch all releases and pick the first (newest) one, which may be a pre-release
         final response = await http.get(
           Uri.parse('https://api.github.com/repos/$_repo/releases?per_page=5'),
           headers: {'Accept': 'application/vnd.github.v3+json'},
         ).timeout(const Duration(seconds: 10));
-        if (response.statusCode != 200) return null;
+        if (response.statusCode != 200) {
+          lastCheckFailed = true;
+          return null;
+        }
         final releases = jsonDecode(response.body) as List<dynamic>;
         if (releases.isEmpty) return null;
         data = releases.first as Map<String, dynamic>;
@@ -146,8 +187,20 @@ class UpdateCheckerService {
           Uri.parse('https://api.github.com/repos/$_repo/releases/latest'),
           headers: {'Accept': 'application/vnd.github.v3+json'},
         ).timeout(const Duration(seconds: 10));
-        if (response.statusCode != 200) return null;
+        if (response.statusCode != 200) {
+          // 404: todavía no hay ninguna release; no es un fallo.
+          lastCheckFailed = response.statusCode != 404;
+          return null;
+        }
         data = jsonDecode(response.body) as Map<String, dynamic>;
+      }
+
+      // Solo cuenta para la espera si hubo respuesta: sin red se vuelve a
+      // mirar la próxima vez. La comprobación en segundo plano no cuenta, o al
+      // abrir la app no saldría el diálogo hasta doce horas después.
+      if (!background) {
+        await prefs.setInt(_lastCheckKey, DateTime.now().millisecondsSinceEpoch);
+        await prefs.setString(_lastCheckVersionKey, currentVersion);
       }
 
       final tagName = data['tag_name'] as String? ?? '';
@@ -192,6 +245,25 @@ class UpdateCheckerService {
           !isReleaseDownloadUrl(selectedAsset.downloadUrl, _repo)) {
         selectedAsset = null;
       }
+      // En Android solo se instala solo un APK de nuestras releases y con hash.
+      // Si falta (GitHub tarda en publicarlo), se ofrece la página.
+      if (!onWindows &&
+          feed.isEmpty &&
+          selectedAsset != null &&
+          (selectedAsset.sha256 == null || !isReleaseDownloadUrl(selectedAsset.downloadUrl, _repo))) {
+        selectedAsset = null;
+      }
+      final page = data['html_url'] as String? ?? '';
+      if (!onWindows && feed.isEmpty && selectedAsset == null && !page.startsWith('https://github.com/$_repo/')) {
+        return null;
+      }
+      // Our feed only ever offers a file from its own server, with a hash.
+      if (feed.isNotEmpty &&
+          (selectedAsset == null ||
+              selectedAsset.sha256 == null ||
+              !isFeedDownloadUrl(selectedAsset.downloadUrl, feed))) {
+        return null;
+      }
       final downloadUrl = selectedAsset?.downloadUrl ??
           data['html_url'] as String? ??
           '';
@@ -220,7 +292,7 @@ class UpdateCheckerService {
       if (!info.hasUpdate) return null;
 
       // Check if user dismissed this version
-      if (!force) {
+      if (!force || background) {
         final dismissed = prefs.getString(_dismissedKey);
         if (dismissed == tagName) return null;
       }
@@ -228,6 +300,7 @@ class UpdateCheckerService {
       return info;
     } catch (e) {
       debugPrint('[UpdateChecker] Error: $e');
+      lastCheckFailed = true;
       return null;
     }
   }
@@ -240,6 +313,25 @@ class UpdateCheckerService {
     if (fresh == null || compareUpdateVersions(fresh.latestVersion, info.latestVersion) <= 0) return info;
     debugPrint('[UpdateChecker] ${fresh.latestVersion} came out since ${info.latestVersion} was offered - installing it');
     return fresh;
+  }
+
+  /// La versión nueva de la que aún no se ha avisado con una notificación.
+  static Future<UpdateInfo?> pendingNotification() async {
+    if (!updatesFromGitHub) return null;
+    final info = await check(
+        force: true, background: true, includePreReleases: await PlayerSettings.getIncludePreReleases());
+    if (info == null) return null;
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.reload();
+    if (prefs.getString(_notifiedKey) == info.latestVersion) return null;
+    return info;
+  }
+
+  /// Apunta que ya se avisó y deja que al abrir la app salga el diálogo.
+  static Future<void> markNotified(String version) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(_notifiedKey, version);
+    await prefs.remove(_lastCheckKey);
   }
 
   /// Dismiss the update prompt for a specific version.
@@ -293,6 +385,13 @@ class UpdateInstaller {
     final File file;
     try {
       file = await _download(info, onProgress);
+      {
+        final problem = await _mismatch(file, info);
+        if (problem != null) {
+          await file.delete();
+          return UpdateInstallResult(UpdateInstallStatus.downloadFailed, problem);
+        }
+      }
     } on _CancelledException {
       return const UpdateInstallResult(UpdateInstallStatus.cancelled);
     } catch (e) {
@@ -420,7 +519,8 @@ class UpdateInstaller {
     final client = http.Client();
     _activeClient = client;
     try {
-      final request = http.Request('GET', Uri.parse(info.downloadUrl));
+      final request = http.Request('GET', Uri.parse(info.downloadUrl))
+        ..followRedirects = UpdateCheckerService.feed.isEmpty;
       final response = await client.send(request);
       if (response.statusCode != 200) {
         throw HttpException('HTTP ${response.statusCode}');

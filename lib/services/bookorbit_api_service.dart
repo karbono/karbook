@@ -1,5 +1,35 @@
 part of 'api_service.dart';
 
+class _BoUploadTransport implements UploadTransport {
+  final BookOrbitApiService api;
+  _BoUploadTransport(this.api);
+
+  @override
+  Future<UploadSession> create(
+          {required String fileName, required int size, required String key, required int libraryId, int? folderId}) =>
+      api._uploadRequest('POST', '/uploads', json: {
+        'filename': fileName,
+        'sizeBytes': size,
+        'idempotencyKey': key,
+        'target': {'kind': 'library', 'libraryId': libraryId, 'folderId': ?folderId},
+      });
+
+  @override
+  Future<UploadSession> chunk(String id, int offset, Uint8List bytes) =>
+      api._uploadRequest('POST', '/uploads/$id/chunks', chunk: bytes, offset: offset);
+
+  @override
+  Future<UploadSession> get(String id) => api._uploadRequest('GET', '/uploads/$id');
+
+  @override
+  Future<UploadSession> complete(String id) => api._uploadRequest('POST', '/uploads/$id/complete');
+
+  @override
+  Future<void> cancel(String id) async {
+    await api._uploadRequest('DELETE', '/uploads/$id');
+  }
+}
+
 class _BoHttpError implements Exception {
   final int status;
   final String message;
@@ -456,7 +486,7 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
     final model = [ApiService.deviceManufacturer, ApiService.deviceModel]
         .where((s) => s.isNotEmpty)
         .join(' ');
-    final label = model.isEmpty ? 'Absorb' : 'Absorb on $model';
+    final label = model.isEmpty ? 'Karbook' : 'Karbook on $model';
     return label.length > 100 ? label.substring(0, 100) : label;
   }
 
@@ -1612,6 +1642,13 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
     final detail = await _detail(bookId, fresh: true);
     final manifest = _detailHasAudio(detail) ? await _manifest(bookId) : null;
     final item = BookOrbitMapper.item(detail: detail, manifest: manifest);
+    item['linkedFormats'] = [
+      for (final b in (detail['linkedBooks'] as List<dynamic>? ?? const []).whereType<Map>())
+        {
+          'id': '${b['bookId']}',
+          'format': (b['formats'] as List<dynamic>? ?? const []).map((f) => '$f'.toUpperCase()).join(', '),
+        },
+    ];
     if (manifest == null) await _addNarrationChapters(bookId, detail, item);
     if (withProgress) {
       final p = await _itemProgress(bookId, detail: detail, manifest: manifest);
@@ -1815,7 +1852,10 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
     final filter = q['filter'];
     final t = await _translateFilter(filter);
 
+    // Formatos repetidos quitados de esta página: quien pagina los necesita.
+    var hiddenFormats = 0;
     Map<String, dynamic> envelope(List<Map<String, dynamic>> results, int total) => {
+          'hiddenFormats': hiddenFormats,
           'results': results,
           'total': total,
           'limit': limit,
@@ -1884,19 +1924,25 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
       if (limit <= 0) limit = cards.length;
     }
 
-    var results = cards.map((c) => _cardItem(c, libraryId: libId)).toList();
+    // Filtrando por formato se enseña lo que pide el filtro.
+    final byFormat = rules.any((r) => (r as Object) is Map && (r as Map)['field'] == 'format');
+    var results = (byFormat ? cards : primaryFormats(cards, libId, _isDownloadedCard, rules.isNotEmpty || t.q != null)).map((c) => _cardItem(c, libraryId: libId)).toList();
+    hiddenFormats = cards.length - results.length;
     if (narrator != null) {
       results = results.where((item) {
         final names = ((item['media'] as Map)['metadata'] as Map)['narrators'] as List;
         return names.any((n) => '$n'.toLowerCase() == narrator);
       }).toList();
       total = results.length;
+      hiddenFormats = 0;
       page = wantPage;
       limit = wantLimit;
       if (limit > 0) results = results.skip(page * limit).take(limit).toList();
     }
     return envelope(results, total);
   }
+
+  bool _isDownloadedCard(Map<String, dynamic> card) => DownloadService().isDownloaded('${card['id']}');
 
   Future<List<Map<String, dynamic>>> _seriesBooks(
     String seriesId,
@@ -1923,15 +1969,17 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
       final total = (res['total'] as num?)?.toInt() ?? cards.length;
       if (items.length < 100 || cards.length >= total) break;
     }
-    final out = await _pool([for (final c in cards) () => _cardItemWithLength(c, libraryId: libId)]);
+    // En una serie solo se esconde si el formato bueno también está en ella.
+    final shown = primaryFormats(cards, libId, _isDownloadedCard, true);
+    final out = await _pool([for (final c in shown) () => _cardItemWithLength(c, libraryId: libId)]);
     for (var i = 0; i < out.length; i++) {
       // A series listing names this series' number in the single-map form
       // the series sheets read.
       final meta = (out[i]['media'] as Map<String, dynamic>)['metadata'] as Map<String, dynamic>;
       meta['series'] = {
         'id': seriesId,
-        'name': cards[i]['seriesName'],
-        'sequence': cards[i]['seriesIndex'],
+        'name': shown[i]['seriesName'],
+        'sequence': shown[i]['seriesIndex'],
       };
     }
     return out;
@@ -2013,7 +2061,9 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
         };
 
     Map<String, dynamic> shelf(String id, String label, List<Map<String, dynamic>> cards, {bool seriesEntity = false}) {
-      final entities = cards.where((c) => !hidden(id, c)).map((c) {
+      // En «Continuar» se ve el formato que se empezó, sea cual sea.
+      final shown = id.startsWith('continue-') ? cards : primaryFormats(cards, libId, _isDownloadedCard, true);
+      final entities = shown.where((c) => !hidden(id, c)).map((c) {
         final item = _cardItem(c, libraryId: libId);
         if (seriesEntity && c['seriesName'] != null) {
           ((item['media'] as Map<String, dynamic>)['metadata'] as Map<String, dynamic>)['series'] = {
@@ -2370,9 +2420,9 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
           if (libId != null) 'libraryId': libId,
         }) as Map<String, dynamic>;
         final cards = (res['items'] as List<dynamic>? ?? const []).whereType<Map<String, dynamic>>().toList();
-        items.addAll(cards.map((c) => _cardItem(c, libraryId: libId)));
+        items.addAll(primaryFormats(cards, libId, _isDownloadedCard).map((c) => _cardItem(c, libraryId: libId)));
         final total = (res['total'] as num?)?.toInt() ?? items.length;
-        if (cards.length < 100 || items.length >= total) break;
+        if (cards.length < 100 || (page + 1) * 100 >= total) break;
       }
       author['libraryItems'] = items;
       final bySeries = <String, Map<String, dynamic>>{};
@@ -2416,8 +2466,8 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
     final books = await booksFuture as Map<String, dynamic>;
     final global = await globalFuture as Map<String, dynamic>?;
 
-    final bookHits = (books['items'] as List<dynamic>? ?? const [])
-        .whereType<Map<String, dynamic>>()
+    final bookHits = primaryFormats((books['items'] as List<dynamic>? ?? const [])
+            .whereType<Map<String, dynamic>>(), libId, _isDownloadedCard, true)
         .map((c) => {'libraryItem': _cardItem(c, libraryId: libId), 'matchKey': 'title', 'matchText': c['title']})
         .toList();
     final series = ((global?['series'] as Map?)?['items'] as List<dynamic>? ?? const [])
@@ -2875,6 +2925,37 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
   }
 
   @override
+  Future<List<Map<String, dynamic>>?> pdfBookmarks(String itemId, String fileId) async {
+    final file = int.tryParse(fileId);
+    if (file == null) return null;
+    try {
+      final list = await _boGet('/books/$itemId/bookmarks', {'kind': 'page', 'readerFileId': '$file'}) as List<dynamic>;
+      // The server counts pages from 0.
+      return [
+        for (final b in list.whereType<Map<String, dynamic>>())
+          if (b['pageIndex'] is int) {'id': '${b['id']}', 'page': (b['pageIndex'] as int) + 1},
+      ];
+    } catch (e) {
+      debugPrint('[BookOrbit] pdf bookmarks for $itemId: $e');
+      return null;
+    }
+  }
+
+  @override
+  Future<String?> addPdfBookmark(String itemId, String fileId, {required int page, required String title}) async {
+    final file = int.tryParse(fileId);
+    if (file == null) return null;
+    try {
+      final created = await _boPost('/books/$itemId/bookmarks',
+          {'bookFileId': file, 'page': page - 1, 'title': title}) as Map<String, dynamic>;
+      return created['id'] == null ? null : '${created['id']}';
+    } catch (e) {
+      debugPrint('[BookOrbit] add pdf bookmark for $itemId: $e');
+      return null;
+    }
+  }
+
+  @override
   bool get keepsEbookHighlights => true;
 
   @override
@@ -2977,6 +3058,86 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
   @override
   String? comicPageUrl(String fileId, int index) =>
       BookOrbitMediaProxy.instance.urlFor('/api/v1/cbz/files/$fileId/pages/$index');
+
+  @override
+  Future<Map<String, String>?> nextComicInSeries(String itemId) async {
+    try {
+      final memberships = ((await _detail(itemId))['seriesMemberships'] as List<dynamic>? ?? const [])
+          .whereType<Map>()
+          .where((m) => m['seriesId'] is num)
+          .toList()
+        ..sort((a, b) => ((a['displayOrder'] as num?) ?? 0).compareTo((b['displayOrder'] as num?) ?? 0));
+      final seriesId = memberships.firstOrNull?['seriesId'] ?? (await _detail(itemId))['seriesId'];
+      if (seriesId is! num) return null;
+      final r = await _boGet('/series/${seriesId.toInt()}/books/$itemId/next', {'formatGroup': 'cbx'}) as Map;
+      final next = r['next'];
+      if (next is! Map || next['bookId'] == null || next['fileId'] == null) return null;
+      return {
+        'id': '${next['bookId']}',
+        'fileId': '${next['fileId']}',
+        'format': '${next['format'] ?? 'cbz'}',
+        'title': '${next['title'] ?? ''}',
+      };
+    } catch (e) {
+      debugPrint('[BookOrbit] next comic after $itemId: $e');
+      return null;
+    }
+  }
+
+  @override
+  Future<Map<String, dynamic>?> comicReaderSettings(String fileId) async {
+    try {
+      final r = await _boGet('/reader/preferences/$fileId') as Map<String, dynamic>;
+      return (r['settings'] as Map<String, dynamic>?) ?? {};
+    } catch (e) {
+      debugPrint('[BookOrbit] reader preferences for file $fileId: $e');
+      return null;
+    }
+  }
+
+  @override
+  Future<Map<String, dynamic>?> comicReaderDefaults() async {
+    try {
+      final r = await _boGet('/reader/defaults') as Map<String, dynamic>;
+      return (r['cbx'] as Map<String, dynamic>?) ?? {};
+    } catch (e) {
+      debugPrint('[BookOrbit] reader defaults: $e');
+      return null;
+    }
+  }
+
+  @override
+  Future<bool> saveComicReaderSettings(String fileId, Map<String, String> changes) async {
+    try {
+      await _boPatch('/reader/preferences/$fileId', {'set': changes});
+      return true;
+    } catch (e) {
+      debugPrint('[BookOrbit] save reader preferences for file $fileId: $e');
+      return false;
+    }
+  }
+
+  @override
+  Future<bool> saveComicReaderDefaults(Map<String, String> changes) async {
+    try {
+      await _boPatch('/reader/defaults/cbx', {'set': changes});
+      return true;
+    } catch (e) {
+      debugPrint('[BookOrbit] save reader defaults: $e');
+      return false;
+    }
+  }
+
+  @override
+  Future<bool> resetComicReaderSettings(String fileId) async {
+    try {
+      await _boDelete('/reader/preferences/$fileId');
+      return true;
+    } catch (e) {
+      debugPrint('[BookOrbit] reset reader preferences for file $fileId: $e');
+      return false;
+    }
+  }
 
   @override
   Future<List<String>> coverSlots(String itemId) async {
@@ -3912,6 +4073,141 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
     } catch (e) {
       debugPrint('[BookOrbit] setPersonalNote error: $e');
       return false;
+    }
+  }
+
+  @override
+  Future<bool> setPersonalRating(String itemId, double? rating) async {
+    try {
+      final d = await _boPatch('/books/$itemId/personal-rating', {'rating': rating}) as Map<String, dynamic>;
+      _details[_key(itemId)] = d;
+      _detailAt[_key(itemId)] = DateTime.now();
+      _recent.removeWhere((key, _) => key.startsWith('personalized:'));
+      return true;
+    } catch (e) {
+      debugPrint('[BookOrbit] setPersonalRating error: $e');
+      return false;
+    }
+  }
+
+  @override
+  Future<String?> findBookByIsbn(List<String> isbns) async {
+    if (isbns.isEmpty) return null;
+    final res = await _boPost('/books/query', {
+      'filter': {
+        'type': 'group',
+        'join': 'OR',
+        'rules': [for (final isbn in isbns) _rule('isbn', 'eq', isbn)],
+      },
+      'sort': const [],
+      'pagination': {'page': 0, 'size': 1},
+    }) as Map<String, dynamic>;
+    final items = res['items'] as List<dynamic>? ?? const [];
+    final id = items.isEmpty ? null : (items.first as Map)['id'];
+    return id == null ? null : '$id';
+  }
+
+  @override
+  Future<UploadInfo?> bookUploadInfo() async {
+    if (!await _can('library_upload') || _demoRestricted) return null;
+    int? maxBytes;
+    Object? raw;
+    if (!_uploadCapsLocked) {
+      try {
+        final caps = await _boGet('/uploads/capabilities') as Map<String, dynamic>;
+        if (caps['canUploadToLibrary'] != true) return null;
+        maxBytes = (caps['maxFileSizeBytes'] as num?)?.toInt();
+        raw = caps['libraries'];
+      } on _BoHttpError catch (e) {
+        if (e.status == 403) _uploadCapsLocked = true;
+        debugPrint('[BookOrbit] upload capabilities: $e');
+      } catch (e) {
+        debugPrint('[BookOrbit] upload capabilities: $e');
+      }
+    }
+    try {
+      raw ??= await _boGet('/libraries');
+    } catch (e) {
+      debugPrint('[BookOrbit] upload libraries: $e');
+      rethrow;
+    }
+    final destinations = _dockDestinations(raw, named: maxBytes != null);
+    final libraries = <UploadLibrary>[];
+    for (final lib in (raw as List<dynamic>? ?? const []).whereType<Map>()) {
+      final id = (lib['id'] as num?)?.toInt();
+      final folders = [
+        for (final d in destinations)
+          if (d.libraryId == '$id' && int.tryParse(d.folderId) != null)
+            (id: int.parse(d.folderId), name: d.folderName),
+      ];
+      if (id == null || folders.isEmpty) continue;
+      libraries.add(UploadLibrary(
+        id: id,
+        name: '${lib['name'] ?? ''}',
+        allowedFormats: [for (final f in (lib['allowedFormats'] as List<dynamic>? ?? const [])) '$f'.toLowerCase()],
+        folders: folders,
+      ));
+    }
+    return UploadInfo(libraries: libraries, maxBytes: maxBytes);
+  }
+
+  @override
+  UploadTransport get bookUploadTransport => _BoUploadTransport(this);
+
+  /// One upload session request. Every failure comes out as an
+  /// [UploadException], marked retryable when sending it again may work.
+  Future<UploadSession> _uploadRequest(String method, String path,
+      {Object? json, Uint8List? chunk, int? offset}) async {
+    try {
+      await _ensureFreshAccessToken();
+      final boundary = 'absorb${DateTime.now().microsecondsSinceEpoch}';
+      Future<http.Response> send() async {
+        final req = http.Request(method, _boUri(path))..headers.addAll(_headers);
+        if (chunk != null) {
+          req.headers['Content-Type'] = 'multipart/form-data; boundary=$boundary';
+          req.headers['Upload-Offset'] = '$offset';
+          req.bodyBytes = (BytesBuilder(copy: false)
+                ..add(utf8.encode('--$boundary\r\n'
+                    'Content-Disposition: form-data; name="chunk"; filename="chunk"\r\n'
+                    'Content-Type: application/octet-stream\r\n\r\n'))
+                ..add(chunk)
+                ..add(utf8.encode('\r\n--$boundary--\r\n')))
+              .takeBytes();
+        } else if (json != null) {
+          req.body = jsonEncode(json);
+        } else {
+          req.headers.remove('Content-Type');
+        }
+        // A full chunk over a slow mobile link takes minutes.
+        final limit = chunk != null ? const Duration(minutes: 10) : const Duration(minutes: 2);
+        final client = _httpClient ?? http.Client();
+        try {
+          final streamed = await client.send(req).timeout(limit);
+          return await http.Response.fromStream(streamed).timeout(limit);
+        } finally {
+          if (_httpClient == null) client.close();
+        }
+      }
+
+      var r = await send();
+      if (r.statusCode == 401 && _isLegacyToken) {
+        _checkRevokedApiKey();
+      } else if (r.statusCode == 401) {
+        final outcome = await _refreshAccessToken();
+        if (outcome == _RefreshOutcome.refreshed) r = await send();
+        if (outcome == _RefreshOutcome.rejected) onAuthExpired?.call();
+      }
+      return UploadSession.fromJson(_decode(r));
+    } on UploadException {
+      rethrow;
+    } on _BoHttpError catch (e) {
+      debugPrint('[BookOrbit] upload $method $path: $e');
+      final code = e.serverCode;
+      throw UploadException(uploadProblemOf(e.status, code),
+          retryable: code == 'UPLOAD_OFFSET_MISMATCH' || e.status == 408 || e.status == 429 || e.status >= 500 && code == null);
+    } catch (e) {
+      debugPrint('[BookOrbit] upload $method $path: $e');
+      throw const UploadException(UploadProblem.network, retryable: true);
     }
   }
 
@@ -6264,7 +6560,7 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
     final name = [ApiService.deviceManufacturer, ApiService.deviceModel]
         .where((s) => s.isNotEmpty)
         .join(' ');
-    return name.isEmpty ? 'Absorb' : name;
+    return name.isEmpty ? 'Karbook' : name;
   }
 
   Future<void> _rememberSessionDevice(String bookId, String startedAtIso) async {

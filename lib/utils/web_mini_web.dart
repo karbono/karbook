@@ -95,7 +95,7 @@ Future<bool> webMiniShow({
         .toDart;
     final mini = opened as web.Window;
     final doc = mini.document;
-    doc.title = 'Absorb';
+    doc.title = 'Karbook';
     doc.head?.append(doc.createElement('style')..textContent = _css);
     doc.body?.innerHTML = _body.toJS;
     for (final id in const ['back', 'prev', 'rew', 'play', 'fwd', 'next']) {

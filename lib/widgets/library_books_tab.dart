@@ -293,7 +293,7 @@ class LibraryBooksTab extends StatelessWidget {
                     )
                   : libraryGridDelegate(
                       context,
-                      childAspectRatio: rectangleCovers ? 0.48 : 0.68,
+                      childAspectRatio: rectangleCovers ? 0.45 : 0.62,
                       desktopMaxCrossAxisExtent: desktopMaxCrossAxisExtent,
                       crossAxisCount: cols,
                       // Subtitles add a line under every title, and how much
@@ -302,7 +302,7 @@ class LibraryBooksTab extends StatelessWidget {
                       // second fixed ratio.
                       mainAxisExtent: showSubtitles
                           ? coverGridTileWidth(context) /
-                                  (rectangleCovers ? 0.48 : 0.68) +
+                                  (rectangleCovers ? 0.45 : 0.62) +
                               coverGridSubtitleHeight(context)
                           : null,
                     ),

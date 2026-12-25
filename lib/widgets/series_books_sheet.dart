@@ -707,7 +707,7 @@ class _SeriesBooksSheetState extends State<SeriesBooksSheet> {
     return SliverPadding(
       padding: EdgeInsets.fromLTRB(16, 0, 16, 24 + MediaQuery.of(context).viewPadding.bottom),
       sliver: SliverGrid.builder(
-        gridDelegate: sheetBookGridDelegate(context, childAspectRatio: 0.65),
+        gridDelegate: sheetBookGridDelegate(context, childAspectRatio: 0.59),
         itemCount: parsed.subSeries.length + parsed.standalone.length,
         itemBuilder: (context, index) {
           if (index < parsed.subSeries.length) {
@@ -1650,7 +1650,7 @@ class _SeriesBooksSheetState extends State<SeriesBooksSheet> {
               SliverArrival(key: const ValueKey('grid'), sliver: SliverPadding(
                 padding: listPad,
                 sliver: SliverGrid.builder(
-                  gridDelegate: sheetBookGridDelegate(context, childAspectRatio: 0.65),
+                  gridDelegate: sheetBookGridDelegate(context, childAspectRatio: 0.59),
                   itemCount: _books.length,
                   itemBuilder: (context, index) => _asJumpTarget(
                     _books[index]['id'] == _jumpTargetId,

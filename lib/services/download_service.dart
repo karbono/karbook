@@ -15,6 +15,7 @@ import '../main.dart' show rootNavigatorKey;
 import '../widgets/overlay_toast.dart';
 import 'api_service.dart';
 import 'audio_player_service.dart';
+import 'comic_offline.dart';
 import 'ebook_cache.dart';
 import 'metadata_override_service.dart';
 import 'narrated_books.dart';
@@ -894,7 +895,7 @@ class DownloadService extends ChangeNotifier {
       final entry = await cachedEbookFileFor(itemId);
       if (entry != null) {
         final f = await ebookCacheFileFor(itemId, entry);
-        if (f.existsSync()) ebookBytes = f.lengthSync();
+        if (f.existsSync()) ebookBytes = f.lengthSync() + comicPagesBytes(await comicPagesDir(itemId));
       }
     } catch (_) {}
     return (audio: audio, audioBytes: audioBytes, ebookBytes: ebookBytes, fromEbook: fromEbook);
@@ -2143,6 +2144,7 @@ class DownloadService extends ChangeNotifier {
           .readerFile(api, itemId, ebookFile, title, wholeFallback: size < 50 * 1024 * 1024);
       await _excludeFromBackup(f.path);
       debugPrint('[Download] cached ebook for offline: $itemId');
+      await keepComicPagesOffline(api, itemId, ebookFile);
     } catch (e) {
       debugPrint('[Download] ebook offline cache failed for $itemId: $e');
     }
@@ -2204,7 +2206,10 @@ class DownloadService extends ChangeNotifier {
           debugPrint('[Download] ebook appeared on the server after the '
               'download: $apiItemId (${ebookFile['ebookFormat'] ?? ebookFile['metadata']?['ext']})');
         }
-        if (await isEbookCached(apiItemId, ebookFile)) continue;
+        if (await isEbookCached(apiItemId, ebookFile)) {
+          await keepComicPagesOffline(api, apiItemId, ebookFile);
+          continue;
+        }
         await _cacheEbookForOffline(
             api, apiItemId, ebookFile, info.title ?? apiItemId);
       } catch (e) {

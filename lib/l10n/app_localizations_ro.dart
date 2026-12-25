@@ -9,7 +9,7 @@ class AppLocalizationsRo extends AppLocalizations {
   AppLocalizationsRo([String locale = 'ro']) : super(locale);
 
   @override
-  String get appTitle => 'A B S O R B';
+  String get appTitle => 'K A R B O O K';
 
   @override
   String get online => 'Online';
@@ -35,7 +35,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get listsLoadFailedHint =>
-      'Absorb couldn\'t reach your server for collections and playlists.';
+      'Karbook couldn\'t reach your server for collections and playlists.';
 
   @override
   String get listsNoneBookOrbit => 'No collections or Smart Scopes';
@@ -46,7 +46,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get listsLoadFailedHintBookOrbit =>
-      'Absorb couldn\'t reach your server for collections and Smart Scopes.';
+      'Karbook couldn\'t reach your server for collections and Smart Scopes.';
 
   @override
   String get cancel => 'Cancel';
@@ -88,7 +88,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get later => 'Later';
 
   @override
-  String get whatsNewTitle => 'Absorb was updated';
+  String get whatsNewTitle => 'Karbook was updated';
 
   @override
   String whatsNewContent(String version) {
@@ -109,7 +109,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get settingsWhatsNewSubtitle =>
-      'After Absorb updates, a popup links to the release notes';
+      'After Karbook updates, a popup links to the release notes';
 
   @override
   String get gotIt => 'Got it';
@@ -119,7 +119,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get betaLoggingContent =>
-      'Since this is a beta, Absorb now keeps logs to help track down problems. They stay on this device unless you share them.\n\nYou can send them or turn them off in Settings, under Issues & Support. If you turn them off, later betas leave them off.';
+      'Since this is a beta, Karbook now keeps logs to help track down problems. They stay on this device unless you share them.\n\nYou can send them or turn them off in Settings, under Issues & Support. If you turn them off, later betas leave them off.';
 
   @override
   String get preview => 'Preview';
@@ -278,7 +278,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String adminSetupFileDescription(String username) {
-    return 'Creates a private sign-in link for $username that only works in the Absorb app.';
+    return 'Creates a private sign-in link for $username that only works in the Karbook app.';
   }
 
   @override
@@ -343,7 +343,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String setupLinkShareSubject(String username) {
-    return 'Absorb sign-in for $username';
+    return 'Karbook sign-in for $username';
   }
 
   @override
@@ -732,7 +732,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get fullScreenLeave => 'Leave full screen';
 
   @override
-  String get miniPlayerBack => 'Back to Absorb';
+  String get miniPlayerBack => 'Back to Karbook';
 
   @override
   String get desktopAbsorbingQueueHint =>
@@ -1190,12 +1190,12 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String statsRemoveFromYearWithDate(String date, String title) {
-    return 'The finished date will still be $date on the server. This only removes \"$title\" from your Absorb books-this-year list.';
+    return 'The finished date will still be $date on the server. This only removes \"$title\" from your Karbook books-this-year list.';
   }
 
   @override
   String statsRemoveFromYearNoDate(String title) {
-    return 'The finished date stays on the server. This only removes \"$title\" from your Absorb books-this-year list.';
+    return 'The finished date stays on the server. This only removes \"$title\" from your Karbook books-this-year list.';
   }
 
   @override
@@ -1206,7 +1206,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String statsAddBackToYearBody(String title) {
-    return 'Add \"$title\" back to your Absorb books-this-year list?';
+    return 'Add \"$title\" back to your Karbook books-this-year list?';
   }
 
   @override
@@ -1527,7 +1527,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get appIconAndroidNote =>
-      'Your launcher can take a moment to show the new icon, and an Absorb shortcut on the home screen may need adding back.';
+      'Your launcher can take a moment to show the new icon, and a Karbook shortcut on the home screen may need adding back.';
 
   @override
   String get languageLabel => 'Language';
@@ -1537,7 +1537,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get languageHelpTranslateInvite =>
-      'Want to help translate Absorb into your language?';
+      'Want to help translate Karbook into your language?';
 
   @override
   String get themeLabel => 'Theme';
@@ -1674,7 +1674,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get startScreenLibrary => 'Library';
 
   @override
-  String get startScreenAbsorb => 'Absorb';
+  String get startScreenAbsorb => 'Reading';
 
   @override
   String get startScreenStats => 'Stats';
@@ -2932,7 +2932,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get yirShowSplit => 'Listening and reading split';
 
   @override
-  String get yirShowMark => 'Absorb name';
+  String get yirShowMark => 'Karbook name';
 
   @override
   String get yirCount => 'Count';
@@ -3862,7 +3862,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get deleteAbsorbedDownloadsInfoContent =>
-      'When enabled, downloaded books or episodes are automatically deleted from this device after you finish them in Absorb. Finishing an item on the web or another device won’t delete its download here, unless Also when finished elsewhere is turned on.';
+      'When enabled, downloaded books or episodes are automatically deleted from this device after you finish them in Karbook. Finishing an item on the web or another device won’t delete its download here, unless Also when finished elsewhere is turned on.';
 
   @override
   String get deleteAbsorbedOnSubtitle =>
@@ -4058,7 +4058,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get localServerInfoContent =>
-      'If you run your Audiobookshelf server at home, you can set a local/LAN URL here. Absorb will automatically switch to the faster local connection when it detects you\'re on your home network, and fall back to your remote URL when you\'re away.';
+      'If you run your Audiobookshelf server at home, you can set a local/LAN URL here. Karbook will automatically switch to the faster local connection when it detects you\'re on your home network, and fall back to your remote URL when you\'re away.';
 
   @override
   String get localServerOnConnectedSubtitle => 'Connected via local server';
@@ -4088,7 +4088,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get disableAudioFocusInfoContent =>
-      'By default, Android gives audio \"focus\" to one app at a time - when Absorb plays, other audio (music, videos) will pause. Disabling audio focus lets Absorb play alongside other apps. Phone calls will still pause playback regardless of this setting.';
+      'By default, Android gives audio \"focus\" to one app at a time - when Karbook plays, other audio (music, videos) will pause. Disabling audio focus lets Karbook play alongside other apps. Phone calls will still pause playback regardless of this setting.';
 
   @override
   String get disableAudioFocusOnSubtitle =>
@@ -4096,7 +4096,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get disableAudioFocusOffSubtitle =>
-      'Off - other audio pauses when Absorb plays';
+      'Off - other audio pauses when Karbook plays';
 
   @override
   String get restartRequired => 'Restart Required';
@@ -4133,7 +4133,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get trustAllCertificatesInfoContent =>
-      'Enable this if your Audiobookshelf server uses a self-signed certificate or a custom root CA. When enabled, Absorb will skip TLS certificate verification for all connections. Only enable this if you trust your network.';
+      'Enable this if your Audiobookshelf server uses a self-signed certificate or a custom root CA. When enabled, Karbook will skip TLS certificate verification for all connections. Only enable this if you trust your network.';
 
   @override
   String get trustAllCertificatesOnSubtitle =>
@@ -4151,7 +4151,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String appVersionFormat(String version) {
-    return 'Absorb v$version';
+    return 'Karbook v$version';
   }
 
   @override
@@ -4161,7 +4161,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String appVersionWithServerFormat(String version, String serverVersion) {
-    return 'Absorb v$version  -  Server $serverVersion';
+    return 'Karbook v$version  -  Server $serverVersion';
   }
 
   @override
@@ -4225,7 +4225,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String fromAbsorbVersion(String version) {
-    return 'From Absorb v$version';
+    return 'From Karbook v$version';
   }
 
   @override
@@ -4297,7 +4297,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get passwordChangeUnsupported =>
-      'This server version does not support safe password changes in Absorb';
+      'This server version does not support safe password changes in Karbook';
 
   @override
   String get passwordChangeFailed => 'Could not change your password';
@@ -4339,7 +4339,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get sessionsLegacyNotice =>
-      'This login does not have a refresh session, so Absorb cannot identify this device in the list.';
+      'This login does not have a refresh session, so Karbook cannot identify this device in the list.';
 
   @override
   String get sessionsRemove => 'Sign out device';
@@ -4513,7 +4513,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get tipsAndHiddenFeatures => 'Tips & Hidden Features';
 
   @override
-  String get tipsSubtitle => 'Get the most out of Absorb';
+  String get tipsSubtitle => 'Get the most out of Karbook';
 
   @override
   String get adminTitle => 'Server Admin';
@@ -4663,11 +4663,11 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get rmabConfigExplainerAdmin =>
-      'ReadMeABook is a self-hosted service for requesting audiobooks. Generate an API token in RMAB under Admin Dashboard > Settings > API, then paste the server URL and token below. Absorb doesn\'t host or download any content, it just sends requests to your server.';
+      'ReadMeABook is a self-hosted service for requesting audiobooks. Generate an API token in RMAB under Admin Dashboard > Settings > API, then paste the server URL and token below. Karbook doesn\'t host or download any content, it just sends requests to your server.';
 
   @override
   String get rmabConfigExplainerUser =>
-      'ReadMeABook is a self-hosted service for requesting audiobooks. Ask your server admin for the RMAB URL and an API token. Absorb doesn\'t host or download any content, it just sends requests to your server.';
+      'ReadMeABook is a self-hosted service for requesting audiobooks. Ask your server admin for the RMAB URL and an API token. Karbook doesn\'t host or download any content, it just sends requests to your server.';
 
   @override
   String get rmabConfigLearnMore => 'Learn more about ReadMeABook';
@@ -4876,10 +4876,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get absorbing => 'Absorbing...';
 
   @override
-  String get absorbAgain => 'Absorb Again';
+  String get absorbAgain => 'Play again';
 
   @override
-  String get absorb => 'Absorb';
+  String get absorb => 'Play';
 
   @override
   String get ebookOnlyNoAudio => 'eBook Only - No Audio';
@@ -4895,10 +4895,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get fullyAbsorbed => 'Fully Absorbed';
 
   @override
-  String get fullyAbsorbAction => 'Fully Absorb';
+  String get fullyAbsorbAction => 'Mark finished';
 
   @override
-  String get fullyAbsorbAllAction => 'Fully Absorb All';
+  String get fullyAbsorbAllAction => 'Mark all finished';
 
   @override
   String get removeFromAbsorbing => 'Remove from Absorbing';
@@ -4907,13 +4907,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get addToAbsorbing => 'Add to Absorbing';
 
   @override
-  String get absorbNext => 'Absorb Next';
+  String get absorbNext => 'Play next';
 
   @override
   String get absorbNextAdded => 'Up next in Absorbing';
 
   @override
-  String get absorbLast => 'Absorb Last';
+  String get absorbLast => 'Play last';
 
   @override
   String get absorbNextHint => 'Right after what\'s playing now';
@@ -5276,7 +5276,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get markAllNotFinishedQuestion => 'Mark All Not Finished?';
 
   @override
-  String get fullyAbsorbSeries => 'Fully Absorb Series?';
+  String get fullyAbsorbSeries => 'Mark series finished?';
 
   @override
   String get turnAutoDownloadOff => 'Turn Auto-Download Off';
@@ -5662,10 +5662,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get noOutputDevicesFound => 'No output devices found';
 
   @override
-  String get welcomeToAbsorb => 'Welcome to Absorb';
+  String get welcomeToAbsorb => 'Welcome to Karbook';
 
   @override
-  String get welcomeTagline => 'An Audiobookshelf client.';
+  String get welcomeTagline => 'A client for BookOrbit and Audiobookshelf.';
 
   @override
   String get welcomeAbsorbingTitle => 'Absorbing';
@@ -5679,10 +5679,10 @@ class AppLocalizationsRo extends AppLocalizations {
       'Absorbing tab - what you\'re currently listening to';
 
   @override
-  String get welcomeAbsorbButtonBullet => 'Absorb button - start playback';
+  String get welcomeAbsorbButtonBullet => 'Play button - start playback';
 
   @override
-  String get welcomeFullyAbsorbBullet => 'Fully Absorb - mark as finished';
+  String get welcomeFullyAbsorbBullet => 'Mark finished - completes a book';
 
   @override
   String get welcomeGettingAroundTitle => 'Getting around';
@@ -5696,7 +5696,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get welcomeMakeItYoursBody =>
-      'Mess around in Settings to tune Absorb to your taste. The Tips & Hidden Features section in there is worth a look.';
+      'Mess around in Settings to tune Karbook to your taste. The Tips & Hidden Features section in there is worth a look.';
 
   @override
   String get getStarted => 'Get Started';
@@ -5899,11 +5899,11 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get watchVersionOlderBody =>
-      'Absorb on your watch is older than on this phone. Turn on Auto update in the watch app\'s settings, or install the new watch app.';
+      'Karbook on your watch is older than on this phone. Turn on Auto update in the watch app\'s settings, or install the new watch app.';
 
   @override
   String get watchVersionNewerBody =>
-      'Absorb on your watch is newer than on this phone. Update Absorb on this phone so the two match.';
+      'Karbook on your watch is newer than on this phone. Update Karbook on this phone so the two match.';
 
   @override
   String get cardBackgroundHydroDip => 'Hydro dip';
@@ -6122,7 +6122,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get setTooltip => 'Set';
 
   @override
-  String get saveAbsorbBackup => 'Save Absorb backup';
+  String get saveAbsorbBackup => 'Save Karbook backup';
 
   @override
   String get checkForUpdate => 'Check for update';
@@ -6138,7 +6138,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String updateDialogContent(String kind, String latest, String current) {
-    return 'A new $kind of Absorb is available: $latest\n\nYou are on $current.';
+    return 'A new $kind of Karbook is available: $latest\n\nYou are on $current.';
   }
 
   @override
@@ -6155,7 +6155,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get updateInstallPermissionDenied =>
-      'Install permission denied. Enable \"Install unknown apps\" for Absorb in system settings.';
+      'Install permission denied. Enable \"Install unknown apps\" for Karbook in system settings.';
 
   @override
   String get updateOpeningInBrowser => 'In-app update failed, opening browser';
@@ -9056,14 +9056,14 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get tipsSheetAutoRewindDesc =>
-      'When you resume after a pause, Absorb automatically rewinds a few seconds so you don\'t lose your place. The rewind amount scales with how long you were away. Configure it in Settings.';
+      'When you resume after a pause, Karbook automatically rewinds a few seconds so you don\'t lose your place. The rewind amount scales with how long you were away. Configure it in Settings.';
 
   @override
   String get tipsSheetSeriesQueueModeTitle => 'Series Queue Mode';
 
   @override
   String get tipsSheetSeriesQueueModeDesc =>
-      'When you finish a book that\'s part of a series, Absorb can automatically play the next book. Set queue mode to \"Series\" in Settings.';
+      'When you finish a book that\'s part of a series, Karbook can automatically play the next book. Set queue mode to \"Series\" in Settings.';
 
   @override
   String get tipsSheetOfflineModeTitle => 'Offline Mode';
@@ -9667,7 +9667,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get siriStatusOff =>
-      'Siri is turned off for Absorb. Turn it on in iOS Settings.';
+      'Siri is turned off for Karbook. Turn it on in iOS Settings.';
 
   @override
   String get siriAllow => 'Allow';
@@ -9680,7 +9680,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get siriExamples =>
-      '\"Play [book title] on Absorb\"\n\"Play [series name] on Absorb\"\n\"Play something by [author] on Absorb\"\n\"Play the latest episode of [podcast] on Absorb\"\n\"Resume Absorb\"\n\"Skip back in Absorb\"\n\"Next chapter in Absorb\"\n\"Set a sleep timer in Absorb\"\n\"Add a bookmark in Absorb\"\n\"What am I listening to in Absorb\"';
+      '\"Play [book title] on Karbook\"\n\"Play [series name] on Karbook\"\n\"Play something by [author] on Karbook\"\n\"Play the latest episode of [podcast] on Karbook\"\n\"Resume Karbook\"\n\"Skip back in Karbook\"\n\"Next chapter in Karbook\"\n\"Set a sleep timer in Karbook\"\n\"Add a bookmark in Karbook\"\n\"What am I listening to in Karbook\"';
 
   @override
   String get siriShortcutsNote =>
@@ -10779,7 +10779,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get authSetRedirectUrisInfo =>
-      'Apps can only return to these addresses after sign-in. Absorb uses absorb://oauth. An asterisk (*) as the only entry allows any address.';
+      'Apps can only return to these addresses after sign-in. Karbook uses absorb://oauth. An asterisk (*) as the only entry allows any address.';
 
   @override
   String get authSetAddRedirectUri => 'Add URI';
@@ -12509,7 +12509,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get narrationDownloadStarted =>
-      'Downloading the narration. Tap Absorb when it finishes.';
+      'Downloading the narration. Tap Karbook when it finishes.';
 
   @override
   String get narrationTextBody =>
@@ -12519,7 +12519,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get narrationTextLoading => 'Getting the words from the book';
 
   @override
-  String get downloadToAbsorb => 'Download to Absorb';
+  String get downloadToAbsorb => 'Download to play';
 
   @override
   String get narrationUpNextTitle => 'Download what\'s up next';
@@ -13121,12 +13121,12 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String boPasswordShareDescription(String username) {
-    return 'Send this link or have $username scan the QR code to choose a password and sign in to Absorb. It works for 15 minutes.';
+    return 'Send this link or have $username scan the QR code to choose a password and sign in to Karbook. It works for 15 minutes.';
   }
 
   @override
   String boPasswordShareDescriptionUntil(String username, String time) {
-    return 'Send this link or have $username scan the QR code to choose a password and sign in to Absorb. It works until $time.';
+    return 'Send this link or have $username scan the QR code to choose a password and sign in to Karbook. It works until $time.';
   }
 
   @override
@@ -14976,11 +14976,11 @@ class AppLocalizationsRo extends AppLocalizations {
   String get boEmailSendTest => 'Send a test email';
 
   @override
-  String get boEmailTestSubject => 'Test email from Absorb';
+  String get boEmailTestSubject => 'Test email from Karbook';
 
   @override
   String boEmailTestBody(String name) {
-    return 'This is a test from Absorb. If you can read it, books sent to $name will arrive here too.';
+    return 'This is a test from Karbook. If you can read it, books sent to $name will arrive here too.';
   }
 
   @override
@@ -15555,7 +15555,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get boUserApiKeysSubtitle =>
-      'Issue a key that signs this person in to Absorb, or revoke theirs';
+      'Issue a key that signs this person in to Karbook, or revoke theirs';
 
   @override
   String get boApiKeysTitle => 'API keys';
@@ -15567,7 +15567,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get boApiKeysIntro =>
-      'A key signs in without your password, for a script or another Absorb. It can do no more than you can, and you can narrow it further.';
+      'A key signs in without your password, for a script or another Karbook. It can do no more than you can, and you can narrow it further.';
 
   @override
   String boApiKeysIntroAdmin(String name) {
@@ -15621,11 +15621,11 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get boApiKeyAccessReadHint =>
-      'Can look things up but change nothing. Absorb cannot save progress with a read key.';
+      'Can look things up but change nothing. Karbook cannot save progress with a read key.';
 
   @override
   String get boApiKeyAccessWriteHint =>
-      'What Absorb needs to save progress, bookmarks and settings.';
+      'What Karbook needs to save progress, bookmarks and settings.';
 
   @override
   String get boApiKeyExpires => 'Expires';
@@ -15792,7 +15792,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String boApiKeyShareDescription(String username) {
-    return 'Open this link or scan the QR code on the other device to sign in to Absorb as $username with this key.';
+    return 'Open this link or scan the QR code on the other device to sign in to Karbook as $username with this key.';
   }
 
   @override
@@ -15824,7 +15824,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get boPasswordSessionBody =>
-      'BookOrbit doesn\'t let an API key do this. Sign in once and Absorb keeps it for next time.';
+      'BookOrbit doesn\'t let an API key do this. Sign in once and Karbook keeps it for next time.';
 
   @override
   String get boPasswordSessionSignIn => 'Sign in';
@@ -15900,10 +15900,10 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get boUserKeyLinkSubtitle =>
-      'Makes a key with everything this person has and shows a QR code that signs them in to Absorb';
+      'Makes a key with everything this person has and shows a QR code that signs them in to Karbook';
 
   @override
-  String get boApiKeyLinkName => 'Absorb sign-in';
+  String get boApiKeyLinkName => 'Karbook sign-in';
 
   @override
   String boApiKeyLinkFor(String name) {
@@ -15917,11 +15917,11 @@ class AppLocalizationsRo extends AppLocalizations {
   String get tvSignInStep1 => 'Point your phone\'s camera at this code';
 
   @override
-  String get tvSignInStep2 => 'Tap Open in Absorb, then Sign in TV';
+  String get tvSignInStep2 => 'Tap Open in Karbook, then Sign in TV';
 
   @override
   String get tvSignInNeedsPhone =>
-      'Absorb on your phone needs to be signed in, on the same Wi-Fi as this TV.';
+      'Karbook on your phone needs to be signed in, on the same Wi-Fi as this TV.';
 
   @override
   String get tvSignInHere => 'Sign in on the TV instead';
@@ -16303,7 +16303,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get settingsClassicWordingOffSubtitle =>
-      'Using \"Absorb\", \"Absorbing\", \"Fully Absorbed\"';
+      'Using \"Karbook\", \"Absorbing\", \"Fully Absorbed\"';
 
   @override
   String get settingsLockRotation => 'Lock rotation';
@@ -16682,4 +16682,392 @@ class AppLocalizationsRo extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get comicViewSettings => 'View';
+
+  @override
+  String get comicViewSettingsTitle => 'How to read';
+
+  @override
+  String get comicModeTitle => 'Mode';
+
+  @override
+  String get comicModePaged => 'Page by page';
+
+  @override
+  String get comicModeWebtoon => 'Continuous (webtoon)';
+
+  @override
+  String get comicFitTitle => 'Page fit';
+
+  @override
+  String get comicFitPage => 'Screen';
+
+  @override
+  String get comicFitWidth => 'Width';
+
+  @override
+  String get comicFitHeight => 'Height';
+
+  @override
+  String get comicFitOriginal => 'Original';
+
+  @override
+  String get comicDoublePage => 'Two pages';
+
+  @override
+  String get comicDoublePageHint =>
+      'When the screen is sideways. The cover stays alone.';
+
+  @override
+  String get comicShiftPages => 'Shift the pairs';
+
+  @override
+  String get comicShiftPagesHint =>
+      'Use it if the two halves of a spread don\'t match.';
+
+  @override
+  String get comicSaveAsDefault => 'Use for all comics';
+
+  @override
+  String get comicSavedAsDefault => 'Saved as your default';
+
+  @override
+  String get comicResetBook => 'Reset this book';
+
+  @override
+  String get comicNextInSeries => 'Next in the series';
+
+  @override
+  String get comicReadNext => 'Read next';
+
+  @override
+  String get comicNextFailed =>
+      'Couldn\'t open the next book. Check your connection and try again.';
+
+  @override
+  String get comicNextDismiss => 'Close';
+
+  @override
+  String get comicOpenFailed =>
+      'Couldn\'t open this comic. Check your connection, or download it again.';
+
+  @override
+  String pdfxPage(int page) {
+    return 'Page $page';
+  }
+
+  @override
+  String get pdfxSearch => 'Search';
+
+  @override
+  String get pdfxSearchHint => 'Search in the document';
+
+  @override
+  String get pdfxPrevResult => 'Previous result';
+
+  @override
+  String get pdfxNextResult => 'Next result';
+
+  @override
+  String get pdfxNoResults => 'No results';
+
+  @override
+  String get pdfxGoToPage => 'Go to page';
+
+  @override
+  String pdfxPageRange(int count) {
+    return 'Page number (1 to $count)';
+  }
+
+  @override
+  String get pdfxInvalidPage => 'That page does not exist';
+
+  @override
+  String get pdfxView => 'View';
+
+  @override
+  String get pdfxScrolling => 'Scrolling';
+
+  @override
+  String get pdfxContinuous => 'Continuous';
+
+  @override
+  String get pdfxPaged => 'Page by page';
+
+  @override
+  String get pdfxFit => 'Fit';
+
+  @override
+  String get pdfxFitWidth => 'Width';
+
+  @override
+  String get pdfxFitPage => 'Page';
+
+  @override
+  String get pdfxColors => 'Colors';
+
+  @override
+  String get pdfxNormal => 'Normal';
+
+  @override
+  String get pdfxNight => 'Night';
+
+  @override
+  String get pdfxSepia => 'Sepia';
+
+  @override
+  String get pdfxSpread => 'Two pages in landscape';
+
+  @override
+  String get pdfxPasswordTitle => 'Protected PDF';
+
+  @override
+  String get pdfxPasswordPrompt => 'Enter the password to open it';
+
+  @override
+  String get pdfxPasswordWrong => 'Wrong password. Try again';
+
+  @override
+  String get pdfxPasswordLabel => 'Password';
+
+  @override
+  String get pdfxPasswordRequired => 'This PDF needs a password to open';
+
+  @override
+  String get pdfxOpenFailed => 'Could not open this PDF';
+
+  @override
+  String get pdfxRetry => 'Try again';
+
+  @override
+  String get pdfxBookmarkRemoveFailed =>
+      'Couldn\'t remove the bookmark. Check your connection';
+
+  @override
+  String get libxMyRating => 'My rating';
+
+  @override
+  String get libxNotRated => 'Not rated';
+
+  @override
+  String libxStars(String stars) {
+    return '$stars stars';
+  }
+
+  @override
+  String get libxRatingClear => 'Remove my rating';
+
+  @override
+  String get libxRatingFailed => 'Couldn\'t save your rating';
+
+  @override
+  String get libxRatingLocked => 'The rating is locked on this book';
+
+  @override
+  String get libxAddBooks => 'Add books';
+
+  @override
+  String get libxScanTitle => 'Scan ISBN';
+
+  @override
+  String get libxIsbnLabel => 'Or type the ISBN';
+
+  @override
+  String get libxIsbnSearch => 'Search the library';
+
+  @override
+  String get libxIsbnInvalid => 'That isn\'t a valid ISBN. Check the number.';
+
+  @override
+  String libxIsbnNotFound(String isbn) {
+    return 'No book with ISBN $isbn in your library';
+  }
+
+  @override
+  String get libxIsbnLookupFailed =>
+      'Couldn\'t search the library. Check your connection and try again.';
+
+  @override
+  String libxIsbnChip(String isbn) {
+    return 'ISBN $isbn';
+  }
+
+  @override
+  String get libxCameraDenied =>
+      'Camera access is off. You can type the ISBN instead.';
+
+  @override
+  String get libxCameraUnavailable =>
+      'No camera available. Type the ISBN instead.';
+
+  @override
+  String get libxCameraSettings => 'Open settings';
+
+  @override
+  String get libxUploadTitle => 'Upload a book';
+
+  @override
+  String get libxUploadLibrary => 'Library';
+
+  @override
+  String get libxUploadFolder => 'Folder';
+
+  @override
+  String get libxUploadChoose => 'Choose file';
+
+  @override
+  String libxUploadFormats(String formats) {
+    return 'Accepted formats: $formats';
+  }
+
+  @override
+  String get libxUploadSend => 'Upload';
+
+  @override
+  String libxUploadProgress(int percent) {
+    return 'Uploading… $percent%';
+  }
+
+  @override
+  String get libxUploadProcessing => 'Adding to the library…';
+
+  @override
+  String get libxUploadDone => 'Book uploaded';
+
+  @override
+  String get libxUploadOpenBook => 'Open the book';
+
+  @override
+  String get libxUploadNoPermission =>
+      'Your account can\'t upload to this library.';
+
+  @override
+  String get libxUploadReadOnlyKey => 'This API key is read only.';
+
+  @override
+  String get libxUploadTooLarge => 'The file is larger than the server allows.';
+
+  @override
+  String get libxUploadEmpty => 'The file is empty.';
+
+  @override
+  String get libxUploadFormat => 'This library doesn\'t accept that format.';
+
+  @override
+  String get libxUploadContent =>
+      'The file looks damaged or isn\'t what its extension says.';
+
+  @override
+  String get libxUploadDuplicate =>
+      'A file with that name or content is already there.';
+
+  @override
+  String get libxUploadStorageFull => 'The server is out of space.';
+
+  @override
+  String get libxUploadTarget => 'That library or folder can\'t receive files.';
+
+  @override
+  String get libxUploadUnreadable =>
+      'Couldn\'t read the file. Choose it again.';
+
+  @override
+  String get libxUploadNetwork => 'Connection lost. Try again.';
+
+  @override
+  String get libxUploadServer => 'The server couldn\'t add the file.';
+
+  @override
+  String get rdxScreenTitle => 'Screen';
+
+  @override
+  String get rdxOrientation => 'Orientation';
+
+  @override
+  String get rdxOrientationAuto => 'Auto';
+
+  @override
+  String get rdxOrientationPortrait => 'Portrait';
+
+  @override
+  String get rdxOrientationLandscape => 'Landscape';
+
+  @override
+  String get rdxBrightness => 'Brightness';
+
+  @override
+  String get rdxBrightnessSystem => 'Use system brightness';
+
+  @override
+  String get rdxTtsTitle => 'Read aloud';
+
+  @override
+  String get rdxTtsShort => 'Aloud';
+
+  @override
+  String get rdxTtsPlay => 'Resume reading aloud';
+
+  @override
+  String get rdxTtsPause => 'Pause reading aloud';
+
+  @override
+  String get rdxTtsStop => 'Stop reading aloud';
+
+  @override
+  String get rdxTtsPrevious => 'Previous sentence';
+
+  @override
+  String get rdxTtsNext => 'Next sentence';
+
+  @override
+  String get rdxTtsSettings => 'Voice and speed';
+
+  @override
+  String get rdxTtsSpeed => 'Speed';
+
+  @override
+  String get rdxTtsLanguage => 'Language';
+
+  @override
+  String rdxTtsBookLanguage(String language) {
+    return '$language (book)';
+  }
+
+  @override
+  String get rdxTtsVoice => 'Voice';
+
+  @override
+  String get rdxTtsVoiceDefault => 'Default voice';
+
+  @override
+  String rdxTtsNoLanguage(String language) {
+    return 'Your device has no voice for $language. Install one or pick another language.';
+  }
+
+  @override
+  String get rdxTtsBookEnd => 'End of the book';
+
+  @override
+  String get rdxTtsNoText => 'There is no text to read here';
+
+  @override
+  String get rdxTtsFailed =>
+      'Couldn\'t read aloud. Check your device\'s text-to-speech settings.';
+
+  @override
+  String get readerBarAutoScroll => 'Auto-scroll';
+
+  @override
+  String bookDetailOtherFormat(String format) {
+    return 'Open as $format';
+  }
+
+  @override
+  String get updateNotesTitle => 'What\'s new';
+
+  @override
+  String get updateCheckFailed =>
+      'Couldn\'t check for updates. Try again later.';
 }

@@ -84,6 +84,12 @@ import 'remote_text_field.dart';
 import '../utils/haptics.dart';
 import '../services/transcript_chunker.dart';
 import 'reduce_motion.dart';
+import 'package:audio_session/audio_session.dart';
+import '../services/reader_display.dart';
+import '../services/tts_reader.dart';
+import 'tts_bar.dart';
+
+part 'ebook_reader_tts.dart';
 
 typedef _ReaderAction = ({
   IconData icon,
@@ -285,6 +291,19 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
   bool _finding = false;
   // Shows the Find-in-audiobook action on the selection toolbar.
   bool _transcriptionOn = false;
+  // Read aloud with the device's voice (see ebook_reader_tts.dart).
+  TtsReader? _tts;
+  DeviceTtsEngine? _ttsEngine;
+  bool _ttsStarting = false;
+  SharedPreferences? _ttsPrefs;
+  TtsChoice _ttsChoice = (language: ttsDefaultLanguage, voice: null, speed: 1.0);
+  String _ttsBookLanguage = ttsDefaultLanguage;
+  String? _ttsPainted;
+  final List<StreamSubscription<dynamic>> _ttsSubs = [];
+
+  /// setState for the parts of this state kept in other files.
+  void _update(VoidCallback fn) => setState(fn);
+
   // Read along: follow the audiobook by coloring the words being spoken.
   bool _readAlongOn = false;
   bool _didAutoReadAlong = false;
@@ -423,8 +442,8 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
   Future<void>? _audioMetaLookup;
 
   // Reader settings
-  int _fontSize = 16;
-  double _lineHeight = 1.4;
+  int _fontSize = 18;
+  double _lineHeight = 1.5;
   // Justified evens out the book's paragraphs; on a narrow screen that opens
   // wide gaps between words, so the reader can force a ragged right edge.
   bool _alignLeft = false;
@@ -628,7 +647,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
       _userMoved('volume key');
       _turnPage(true);
     },
-    pagesHeld: () => _inkHoldsPage,
+    pagesHeld: () => _inkHoldsPage || (_tts?.playing ?? false),
   );
 
   /// Arrow and page keys on desktop: the same path as a volume key, so read
@@ -675,6 +694,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
 
   Future<void> _updateSentenceMode(bool on) async {
     if (on == _sentenceMode) return;
+    if (on) _stopTts();
     if (on && _autoScroll) await _toggleAutoScroll();
     if (!mounted) return;
     setState(() {
@@ -1146,6 +1166,8 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
         if (_logReading) unawaited(_sendReadingTime());
       }
       _readerActive = false;
+      // The page can't follow the voice while nobody sees it.
+      _tts?.pause();
       // Following along costs transcription and a WebView call several times
       // a second, and nobody is reading a page they can't see.
       if (_readAlongOn) {
@@ -1224,8 +1246,8 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
   }
 
   Future<void> _loadSettings() async {
-    _fontSize = await ScopedPrefs.getInt(_kFontSize) ?? (AppPlatform.isTv ? 26 : 16);
-    _lineHeight = await ScopedPrefs.getDouble(_kLineHeight) ?? 1.4;
+    _fontSize = await ScopedPrefs.getInt(_kFontSize) ?? (AppPlatform.isTv ? 26 : 18);
+    _lineHeight = await ScopedPrefs.getDouble(_kLineHeight) ?? 1.5;
     _alignLeft = await ScopedPrefs.getBool(_kAlignLeft) ?? false;
     final legacyMargin = await ScopedPrefs.getInt(_kMargin) ?? 16;
     _marginH = await ScopedPrefs.getInt(_kMarginH) ?? legacyMargin;
@@ -1480,6 +1502,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
   bool _barButtonShown(String id) => switch (id) {
         'readalong' => _transcriptionOn || _useNarration,
         'chapters' => _chapters.isNotEmpty,
+        'tts' => DeviceTtsEngine.available,
         _ => true,
       };
 
@@ -1487,6 +1510,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
         'bookmark' => _hasBookmarkAtCurrent,
         'readalong' => _readAlongOn,
         'autoscroll' => _autoScroll,
+        'tts' => _ttsActive,
         _ => false,
       };
 
@@ -1496,6 +1520,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
         'notes' => Icons.sticky_note_2_outlined,
         'autoscroll' => Icons.swap_vert_rounded,
         'chapters' => Icons.toc_rounded,
+        'tts' => Icons.record_voice_over_rounded,
         _ => Icons.text_fields_rounded,
       };
 
@@ -1503,8 +1528,9 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
         'bookmark' => l.bookmark,
         'readalong' => l.readAlong,
         'notes' => l.readerBarNotes,
-        'autoscroll' => l.readerAutoScroll,
+        'autoscroll' => l.readerBarAutoScroll,
         'chapters' => l.chapters,
+        'tts' => l.rdxTtsTitle,
         _ => l.readerSettings,
       };
 
@@ -1520,6 +1546,8 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
         _showAnnotationsSheet();
       case 'autoscroll':
         _toggleAutoScroll();
+      case 'tts':
+        unawaited(_toggleTts());
       default:
         _showSettingsSheet();
     }
@@ -1603,7 +1631,13 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
         // Calibre conversions often set their paragraphs in <div>s.
         if (_paragraphSpacing >= 0)
           'p, div.absorb-p': {'margin-top': '0 !important', 'margin-bottom': '${_paragraphSpacing}em !important'},
-        if (!_alignLeft) '.absorb-p': {'text-align': 'justify !important'},
+        // Justificado sin partir palabras deja huecos enormes en pantallas estrechas.
+        if (!_alignLeft)
+          '.absorb-p': {
+            'text-align': 'justify !important',
+            'hyphens': 'auto',
+            '-webkit-hyphens': 'auto',
+          },
       },
     );
   }
@@ -1646,7 +1680,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
       ScreenWake.hold('reader', false);
       return;
     }
-    ScreenWake.hold('reader', _keepAwake || _autoScroll || _readAlongOn);
+    ScreenWake.hold('reader', _keepAwake || _autoScroll || _readAlongOn || (_tts?.playing ?? false));
   }
 
   /// The sleep timer paused the book, most likely on someone asleep: the
@@ -1715,6 +1749,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
     _readingTimer?.cancel();
     if (_logReading) unawaited(_sendReadingTime(closing: true));
     _stopReadAlong();
+    _disposeTts();
     _speedToast?.dismiss();
     _autoScrollSleepTimer?.cancel();
     if (_autoScroll) unawaited(_autoScrollStopJs());
@@ -1742,7 +1777,9 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
               (!_pillDown || isDesktopWorkspace(context)) &&
               (_readAlongOn || _readAlongResume || _readAlongReturning)
           ? ReaderDock.pillRoom
-          : 0;
+          : _ttsActive && !AppPlatform.isTv
+              ? ReaderDock.pillRoom
+              : 0;
 
   ReaderDockMode get _dockMode {
     if (_showControls) return ReaderDockMode.full;
@@ -2729,8 +2766,9 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
 
   void _syncProgress(String cfi, double progress) {
     _readingActiveAt = DateTime.now();
-    // Read along and auto scroll move the page on their own; those count.
-    if (_readAlongOn || _autoScroll) _holdOpenSpot = false;
+    // Read along, read aloud and auto scroll move the page on their own;
+    // those count.
+    if (_readAlongOn || _autoScroll || (_tts?.playing ?? false)) _holdOpenSpot = false;
     if (_holdOpenSpot) return;
     if (_useNarration && !_readAlongOn) _noteNarrationSpot();
     if (_otherAccount) {
@@ -2747,7 +2785,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
     // bursts while a page settles. One server write every 15s is plenty for
     // that; the latest position wins and whatever is pending goes out when
     // read along stops.
-    if (_readAlongOn) {
+    if (_readAlongOn || (_tts?.playing ?? false)) {
       _ebookPushPending = (cfi, progress);
       final since = DateTime.now().difference(_ebookPushAt);
       if (since < const Duration(seconds: 15)) {
@@ -3991,6 +4029,10 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
                 ],
 
                 if (_settingsTab == 3) ...[
+                if (ReaderDisplay.supported) ...[
+                  const SizedBox(height: 12),
+                  const ReaderDisplayControls(),
+                ],
                 section(l.readerSectionTopBar),
                 SwitchListTile(
                   contentPadding: EdgeInsets.zero,
@@ -4505,6 +4547,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
       return;
     }
     // Read along and the blind both move the page; only one runs at a time.
+    _stopTts();
     if (_readAlongOn) _stopReadAlong();
     // The blind can't start before the book is displayed. Flagging auto
     // scroll on regardless left the reader with its taps swallowed and no
@@ -6555,6 +6598,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
       _stopReadAlong();
       return;
     }
+    _stopTts();
     // Following the book's own narration or transcribing depends on what the
     // book is, so a tap in the first moments waits for that answer.
     final lookups = [
@@ -7374,6 +7418,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
       debugPrint('[EbookReader] moved ($how) - saving the place from here item=${widget.itemId}');
     }
     _readAlongUserMoved(how);
+    _tts?.userMoved(() => mounted ? _currentCfi : null);
   }
 
   void _readAlongUserMoved(String how) {
@@ -9367,7 +9412,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
   Widget _dockLine(Color fg, Color accent) {
     final still = PlayerSettings.einkMode || MediaQuery.disableAnimationsOf(context);
     final tools = [
-      for (final id in const ['readalong', 'chapters', 'notes', 'autoscroll', 'settings'])
+      for (final id in const ['readalong', 'tts', 'chapters', 'notes', 'autoscroll', 'settings'])
         if (_barButtonShown(id)) id,
     ];
     return Padding(
@@ -9449,7 +9494,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
           ),
         _buildMediaBar(fg, accent),
         Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          for (final id in const ['readalong', 'chapters', 'notes', 'autoscroll', 'settings'])
+          for (final id in const ['readalong', 'tts', 'chapters', 'notes', 'autoscroll', 'settings'])
             if (_barButtonShown(id)) Expanded(child: _dockTool(id, fg, accent)),
         ]),
       ]),
@@ -9462,6 +9507,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
     final label = switch (id) {
       'notes' => l.notes,
       'settings' => l.readerSectionText,
+      'tts' => l.rdxTtsShort,
       _ => _barButtonLabel(l, id),
     };
     return Semantics(
@@ -9987,7 +10033,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
                           // the buttons' 48dp instead of overflowing the row.
                           Row(
                             children: [
-                              for (final id in const ['bookmark', 'readalong', 'notes', 'autoscroll', 'settings', 'chapters'])
+                              for (final id in const ['bookmark', 'readalong', 'tts', 'notes', 'autoscroll', 'settings', 'chapters'])
                                 if (_barButtonShown(id)) Expanded(child: _barButton(id, fg, accent)),
                             ],
                           ),
@@ -10017,6 +10063,22 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
               ),
             ),
           ),
+
+          if (_ttsActive && !_showControls && _selectionRect == null && !_editingTapZones)
+            Positioned(
+              left: 12,
+              right: 12,
+              bottom: MediaQuery.of(context).padding.bottom + ReaderDock.gap,
+              child: TtsBar(
+                reader: _tts!,
+                bg: bg,
+                fg: fg,
+                accent: accent,
+                onPlayPause: () => unawaited(_ttsPlayPause()),
+                onSettings: _showTtsSettings,
+                onClose: _stopTts,
+              ),
+            ),
 
           // Selection toolbar - grows up from the bottom edge when text is
           // selected. It spans the screen so ten colors get room to be a

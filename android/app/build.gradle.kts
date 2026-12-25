@@ -73,8 +73,8 @@ android {
         // application id, name and icon tint, otherwise the github build.
         create("dev") {
             dimension = "distribution"
-            applicationIdSuffix = ".dev"
-            resValue("string", "app_name", "Absorb Dev")
+            applicationIdSuffix = ".karbono"
+            resValue("string", "app_name", "Karbook")
             proguardFiles("proguard-flutter-keep.pro")
         }
         // GMS-free build for F-Droid: no Chromecast, Wear bridge, or in-app updater.

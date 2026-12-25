@@ -16,6 +16,7 @@ import '../services/read_listen_sync.dart';
 import '../services/book_dock.dart';
 import '../services/whole_books.dart';
 import 'provider_logo.dart';
+import 'personal_rating_stars.dart';
 import '../services/bookorbit_email.dart';
 import '../services/bookorbit_mapper.dart';
 import 'absorb_placement.dart';
@@ -1481,6 +1482,16 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
       ),
     ];
     final read = <Widget>[
+      // Otros formatos del mismo libro (entradas enlazadas en BookOrbit).
+      for (final other in (_item?['linkedFormats'] as List<dynamic>? ?? const []).whereType<Map>())
+        Padding(
+          padding: const EdgeInsets.only(top: 8),
+          child: OutlinedButton.icon(
+            onPressed: () => showBookDetailSheet(context, '${other['id']}'),
+            icon: const Icon(Icons.library_books_rounded, size: 20),
+            label: Text(l.bookDetailOtherFormat('${other['format']}')),
+          ),
+        ),
       // A companion ebook gets its own, smaller button under Absorb with the
       // reading progress filled in the same way. Ebook-only books already
       // have Read as the big button above.
@@ -1631,7 +1642,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
             onTap: _savingStatus ? null : () => _pickReadStatus(auth, lib, readStatus),
           ),
         if (year.isNotEmpty) _chip(Icons.calendar_today_rounded, year),
-        _chip(Icons.schedule_rounded, formatHm(duration)),
+        if (duration > 0) _chip(Icons.schedule_rounded, formatHm(duration)),
         if (chapters.isNotEmpty) _chip(Icons.list_rounded, l.chaptersChip(chapters.length)),
         ...audioFacts,
         if (publisher.isNotEmpty) _chip(Icons.business_rounded, publisher),
@@ -1689,6 +1700,11 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
         )],
       if (bookOrbitOnline) ...[
         const SizedBox(height: 16),
+        if ((_item?['bookOrbit'] as Map?)?.containsKey('personalRating') == true &&
+            !ApiService.isBookDockItem(widget.itemId)) ...[
+          _personalRatingBlock(cs, tt, auth, accent),
+          const SizedBox(height: 8),
+        ],
         _personalNoteBlock(cs, tt, auth),
       ],
       if (chapters.isNotEmpty) ...[const SizedBox(height: 16),
@@ -2010,6 +2026,55 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
     } else {
       showOverlayToast(context, l.failedToUpdateCheckConnection, icon: Icons.error_outline_rounded);
     }
+  }
+
+  Widget _personalRatingBlock(ColorScheme cs, TextTheme tt, AuthProvider auth, Color accent) {
+    final l = AppLocalizations.of(context)!;
+    final bo = _item?['bookOrbit'] as Map?;
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      Text(l.libxMyRating, style: tt.titleSmall?.copyWith(color: cs.onSurfaceVariant, fontWeight: FontWeight.w600)),
+      const SizedBox(height: 4),
+      PersonalRatingStars(
+        rating: (bo?['personalRating'] as num?)?.toDouble(),
+        color: accent,
+        onChanged: _savingRating
+            ? null
+            : (value) {
+                if (bo?['ratingLocked'] == true) {
+                  showOverlayToast(context, l.libxRatingLocked, icon: Icons.lock_outline_rounded);
+                  return;
+                }
+                _saveRating(auth, value);
+              },
+      ),
+    ]);
+  }
+
+  bool _savingRating = false;
+
+  Future<void> _saveRating(AuthProvider auth, double? value) async {
+    final l = AppLocalizations.of(context)!;
+    final api = auth.apiService;
+    if (api == null || _item == null) return;
+    void show(double? stars) {
+      final bo = Map<String, dynamic>.from((_item?['bookOrbit'] as Map?) ?? const {});
+      bo['personalRating'] = stars;
+      _item = {..._item!, 'bookOrbit': bo};
+    }
+
+    final before = ((_item?['bookOrbit'] as Map?)?['personalRating'] as num?)?.toDouble();
+    // The stars answer the tap at once, and go back if the server refuses.
+    setState(() {
+      _savingRating = true;
+      show(value);
+    });
+    final ok = await api.setPersonalRating(widget.itemId, value);
+    if (!mounted) return;
+    setState(() {
+      _savingRating = false;
+      if (!ok) show(before);
+    });
+    if (!ok) showOverlayToast(context, l.libxRatingFailed, icon: Icons.error_outline_rounded);
   }
 
   Widget _personalNoteBlock(ColorScheme cs, TextTheme tt, AuthProvider auth) {
@@ -3149,8 +3214,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
 
   String _fmtDate(int ms) {
     final d = DateTime.fromMillisecondsSinceEpoch(ms);
-    const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-    return '${months[d.month - 1]} ${d.day}, ${d.year}';
+    return AppLocalizations.of(context)!.backupDateFormat(d.month, d.day, d.year);
   }
 
   Future<void> _editProgressDate({
@@ -3571,6 +3635,12 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
     setState(() => _ebookOfflineDownloading = true);
     try {
       await NarrationService.instance.readerFile(api, widget.itemId, ebookFile, title);
+      try {
+        await keepComicPagesOffline(api, widget.itemId, ebookFile);
+      } catch (e) {
+        // The file is here and must still be listed; the pages are retried.
+        debugPrint('[Comic] pages not kept: $e');
+      }
       await DownloadService().registerEbookDownload(
         api: api,
         itemId: widget.itemId,

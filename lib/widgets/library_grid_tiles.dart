@@ -357,7 +357,7 @@ class _GridBookTileState extends State<GridBookTile> {
           // Title
           Text(
             title,
-            maxLines: 1,
+            maxLines: 2,
             overflow: TextOverflow.ellipsis,
             style: tt.labelSmall?.copyWith(
               fontWeight: FontWeight.w600,

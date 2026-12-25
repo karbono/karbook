@@ -15,6 +15,7 @@ import '../services/volume_key_service.dart';
 import 'adaptive_modal.dart';
 import 'open_at_row.dart';
 import 'reader_dock.dart';
+import 'reader_frame.dart';
 import 'tints.dart';
 import '../services/narration_service.dart';
 import '../utils/app_platform.dart';
@@ -137,6 +138,7 @@ class _FoliateReaderViewState extends State<FoliateReaderView> with WidgetsBindi
   String _mimeFor(String ext) {
     switch (ext) {
       case '.mobi':
+      case '.azw':
         return 'application/x-mobipocket-ebook';
       case '.azw3':
       case '.kf8':
@@ -509,6 +511,7 @@ class _FoliateReaderViewState extends State<FoliateReaderView> with WidgetsBindi
                   child: Text(widget.title, maxLines: 1, overflow: TextOverflow.ellipsis,
                       style: tt.titleSmall?.copyWith(color: cs.onSurface)),
                 ),
+                ReaderDisplayButton(color: cs.onSurface),
                 if (_toc.isNotEmpty)
                   IconButton(
                     icon: Icon(Icons.list_rounded, color: cs.onSurface),

@@ -17053,4 +17053,392 @@ class AppLocalizationsPl extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get comicViewSettings => 'View';
+
+  @override
+  String get comicViewSettingsTitle => 'How to read';
+
+  @override
+  String get comicModeTitle => 'Mode';
+
+  @override
+  String get comicModePaged => 'Page by page';
+
+  @override
+  String get comicModeWebtoon => 'Continuous (webtoon)';
+
+  @override
+  String get comicFitTitle => 'Page fit';
+
+  @override
+  String get comicFitPage => 'Screen';
+
+  @override
+  String get comicFitWidth => 'Width';
+
+  @override
+  String get comicFitHeight => 'Height';
+
+  @override
+  String get comicFitOriginal => 'Original';
+
+  @override
+  String get comicDoublePage => 'Two pages';
+
+  @override
+  String get comicDoublePageHint =>
+      'When the screen is sideways. The cover stays alone.';
+
+  @override
+  String get comicShiftPages => 'Shift the pairs';
+
+  @override
+  String get comicShiftPagesHint =>
+      'Use it if the two halves of a spread don\'t match.';
+
+  @override
+  String get comicSaveAsDefault => 'Use for all comics';
+
+  @override
+  String get comicSavedAsDefault => 'Saved as your default';
+
+  @override
+  String get comicResetBook => 'Reset this book';
+
+  @override
+  String get comicNextInSeries => 'Next in the series';
+
+  @override
+  String get comicReadNext => 'Read next';
+
+  @override
+  String get comicNextFailed =>
+      'Couldn\'t open the next book. Check your connection and try again.';
+
+  @override
+  String get comicNextDismiss => 'Close';
+
+  @override
+  String get comicOpenFailed =>
+      'Couldn\'t open this comic. Check your connection, or download it again.';
+
+  @override
+  String pdfxPage(int page) {
+    return 'Page $page';
+  }
+
+  @override
+  String get pdfxSearch => 'Search';
+
+  @override
+  String get pdfxSearchHint => 'Search in the document';
+
+  @override
+  String get pdfxPrevResult => 'Previous result';
+
+  @override
+  String get pdfxNextResult => 'Next result';
+
+  @override
+  String get pdfxNoResults => 'No results';
+
+  @override
+  String get pdfxGoToPage => 'Go to page';
+
+  @override
+  String pdfxPageRange(int count) {
+    return 'Page number (1 to $count)';
+  }
+
+  @override
+  String get pdfxInvalidPage => 'That page does not exist';
+
+  @override
+  String get pdfxView => 'View';
+
+  @override
+  String get pdfxScrolling => 'Scrolling';
+
+  @override
+  String get pdfxContinuous => 'Continuous';
+
+  @override
+  String get pdfxPaged => 'Page by page';
+
+  @override
+  String get pdfxFit => 'Fit';
+
+  @override
+  String get pdfxFitWidth => 'Width';
+
+  @override
+  String get pdfxFitPage => 'Page';
+
+  @override
+  String get pdfxColors => 'Colors';
+
+  @override
+  String get pdfxNormal => 'Normal';
+
+  @override
+  String get pdfxNight => 'Night';
+
+  @override
+  String get pdfxSepia => 'Sepia';
+
+  @override
+  String get pdfxSpread => 'Two pages in landscape';
+
+  @override
+  String get pdfxPasswordTitle => 'Protected PDF';
+
+  @override
+  String get pdfxPasswordPrompt => 'Enter the password to open it';
+
+  @override
+  String get pdfxPasswordWrong => 'Wrong password. Try again';
+
+  @override
+  String get pdfxPasswordLabel => 'Password';
+
+  @override
+  String get pdfxPasswordRequired => 'This PDF needs a password to open';
+
+  @override
+  String get pdfxOpenFailed => 'Could not open this PDF';
+
+  @override
+  String get pdfxRetry => 'Try again';
+
+  @override
+  String get pdfxBookmarkRemoveFailed =>
+      'Couldn\'t remove the bookmark. Check your connection';
+
+  @override
+  String get libxMyRating => 'My rating';
+
+  @override
+  String get libxNotRated => 'Not rated';
+
+  @override
+  String libxStars(String stars) {
+    return '$stars stars';
+  }
+
+  @override
+  String get libxRatingClear => 'Remove my rating';
+
+  @override
+  String get libxRatingFailed => 'Couldn\'t save your rating';
+
+  @override
+  String get libxRatingLocked => 'The rating is locked on this book';
+
+  @override
+  String get libxAddBooks => 'Add books';
+
+  @override
+  String get libxScanTitle => 'Scan ISBN';
+
+  @override
+  String get libxIsbnLabel => 'Or type the ISBN';
+
+  @override
+  String get libxIsbnSearch => 'Search the library';
+
+  @override
+  String get libxIsbnInvalid => 'That isn\'t a valid ISBN. Check the number.';
+
+  @override
+  String libxIsbnNotFound(String isbn) {
+    return 'No book with ISBN $isbn in your library';
+  }
+
+  @override
+  String get libxIsbnLookupFailed =>
+      'Couldn\'t search the library. Check your connection and try again.';
+
+  @override
+  String libxIsbnChip(String isbn) {
+    return 'ISBN $isbn';
+  }
+
+  @override
+  String get libxCameraDenied =>
+      'Camera access is off. You can type the ISBN instead.';
+
+  @override
+  String get libxCameraUnavailable =>
+      'No camera available. Type the ISBN instead.';
+
+  @override
+  String get libxCameraSettings => 'Open settings';
+
+  @override
+  String get libxUploadTitle => 'Upload a book';
+
+  @override
+  String get libxUploadLibrary => 'Library';
+
+  @override
+  String get libxUploadFolder => 'Folder';
+
+  @override
+  String get libxUploadChoose => 'Choose file';
+
+  @override
+  String libxUploadFormats(String formats) {
+    return 'Accepted formats: $formats';
+  }
+
+  @override
+  String get libxUploadSend => 'Upload';
+
+  @override
+  String libxUploadProgress(int percent) {
+    return 'Uploading… $percent%';
+  }
+
+  @override
+  String get libxUploadProcessing => 'Adding to the library…';
+
+  @override
+  String get libxUploadDone => 'Book uploaded';
+
+  @override
+  String get libxUploadOpenBook => 'Open the book';
+
+  @override
+  String get libxUploadNoPermission =>
+      'Your account can\'t upload to this library.';
+
+  @override
+  String get libxUploadReadOnlyKey => 'This API key is read only.';
+
+  @override
+  String get libxUploadTooLarge => 'The file is larger than the server allows.';
+
+  @override
+  String get libxUploadEmpty => 'The file is empty.';
+
+  @override
+  String get libxUploadFormat => 'This library doesn\'t accept that format.';
+
+  @override
+  String get libxUploadContent =>
+      'The file looks damaged or isn\'t what its extension says.';
+
+  @override
+  String get libxUploadDuplicate =>
+      'A file with that name or content is already there.';
+
+  @override
+  String get libxUploadStorageFull => 'The server is out of space.';
+
+  @override
+  String get libxUploadTarget => 'That library or folder can\'t receive files.';
+
+  @override
+  String get libxUploadUnreadable =>
+      'Couldn\'t read the file. Choose it again.';
+
+  @override
+  String get libxUploadNetwork => 'Connection lost. Try again.';
+
+  @override
+  String get libxUploadServer => 'The server couldn\'t add the file.';
+
+  @override
+  String get rdxScreenTitle => 'Screen';
+
+  @override
+  String get rdxOrientation => 'Orientation';
+
+  @override
+  String get rdxOrientationAuto => 'Auto';
+
+  @override
+  String get rdxOrientationPortrait => 'Portrait';
+
+  @override
+  String get rdxOrientationLandscape => 'Landscape';
+
+  @override
+  String get rdxBrightness => 'Brightness';
+
+  @override
+  String get rdxBrightnessSystem => 'Use system brightness';
+
+  @override
+  String get rdxTtsTitle => 'Read aloud';
+
+  @override
+  String get rdxTtsShort => 'Aloud';
+
+  @override
+  String get rdxTtsPlay => 'Resume reading aloud';
+
+  @override
+  String get rdxTtsPause => 'Pause reading aloud';
+
+  @override
+  String get rdxTtsStop => 'Stop reading aloud';
+
+  @override
+  String get rdxTtsPrevious => 'Previous sentence';
+
+  @override
+  String get rdxTtsNext => 'Next sentence';
+
+  @override
+  String get rdxTtsSettings => 'Voice and speed';
+
+  @override
+  String get rdxTtsSpeed => 'Speed';
+
+  @override
+  String get rdxTtsLanguage => 'Language';
+
+  @override
+  String rdxTtsBookLanguage(String language) {
+    return '$language (book)';
+  }
+
+  @override
+  String get rdxTtsVoice => 'Voice';
+
+  @override
+  String get rdxTtsVoiceDefault => 'Default voice';
+
+  @override
+  String rdxTtsNoLanguage(String language) {
+    return 'Your device has no voice for $language. Install one or pick another language.';
+  }
+
+  @override
+  String get rdxTtsBookEnd => 'End of the book';
+
+  @override
+  String get rdxTtsNoText => 'There is no text to read here';
+
+  @override
+  String get rdxTtsFailed =>
+      'Couldn\'t read aloud. Check your device\'s text-to-speech settings.';
+
+  @override
+  String get readerBarAutoScroll => 'Auto-scroll';
+
+  @override
+  String bookDetailOtherFormat(String format) {
+    return 'Open as $format';
+  }
+
+  @override
+  String get updateNotesTitle => 'What\'s new';
+
+  @override
+  String get updateCheckFailed =>
+      'Couldn\'t check for updates. Try again later.';
 }

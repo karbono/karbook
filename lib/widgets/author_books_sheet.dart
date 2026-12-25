@@ -426,7 +426,7 @@ class _AuthorBooksSheetState extends State<AuthorBooksSheet> {
             sliver: SliverGrid(
               gridDelegate: sheetBookGridDelegate(
                 context,
-                childAspectRatio: 0.65,
+                childAspectRatio: 0.59,
               ),
               delegate: SliverChildBuilderDelegate((_, i) {
                 final item = collapsed[i];
@@ -452,7 +452,7 @@ class _AuthorBooksSheetState extends State<AuthorBooksSheet> {
             sliver: SliverGrid(
               gridDelegate: sheetBookGridDelegate(
                 context,
-                childAspectRatio: 0.65,
+                childAspectRatio: 0.59,
               ),
               delegate: SliverChildBuilderDelegate(
                 (_, i) => GridBookTile(item: section.books[i], sequenceBadge: _sequenceFor(section.books[i], section.label)?.replaceFirst('#', '')),

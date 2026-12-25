@@ -145,7 +145,7 @@
 		<key>NSPhotoLibraryUsageDescription</key>
 		<string>Absorb needs access to your photo library to save or select images.</string>
 		<key>NSCameraUsageDescription</key>
-		<string>Absorb does not use the camera. This entry is required because a third-party library Absorb depends on references the camera API.</string>
+		<string>Absorb uses the camera to scan the ISBN barcode on a book.</string>
 		<key>NSLocationWhenInUseUsageDescription</key>
 		<string>Absorb does not use your location. This entry is required because a third-party library Absorb depends on references the location API.</string>
 		<key>ITSAppUsesNonExemptEncryption</key>

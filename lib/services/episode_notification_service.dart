@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'dart:async';
+import 'dart:ui';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -23,6 +24,9 @@ import 'scoped_prefs.dart';
 import 'user_account_service.dart';
 import 'package:provider/provider.dart';
 import '../utils/app_platform.dart';
+import 'update_checker_service.dart';
+import 'release_notes.dart';
+import '../widgets/update_dialog.dart';
 
 /// Background new-episode notifications. On Android a WorkManager periodic job
 /// polls the subscribed shows and notifies about episodes it hasn't notified
@@ -129,6 +133,20 @@ class EpisodeNotificationService {
     }
   }
 
+  static Future<void> _openUpdate() async {
+    for (var i = 0; i < 60; i++) {
+      final ctx = rootNavigatorKey.currentContext;
+      if (ctx != null && ctx.mounted) {
+        final info = await UpdateCheckerService.check(
+            force: true, includePreReleases: await PlayerSettings.getIncludePreReleases());
+        final ctx2 = rootNavigatorKey.currentContext;
+        if (info != null && ctx2 != null && ctx2.mounted) await UpdateDialog.show(ctx2, info);
+        return;
+      }
+      await Future.delayed(const Duration(milliseconds: 500));
+    }
+  }
+
   /// Foreground notification-tap wiring. Safe to call once at startup; also
   /// resolves a cold start launched from a notification.
   static Future<void> initTapHandling() async {
@@ -229,6 +247,10 @@ class EpisodeNotificationService {
       }
       return;
     }
+    if (payload == _updatePayload) {
+      await _openUpdate();
+      return;
+    }
     if (payload == null || !payload.startsWith('show:')) return;
     final showId = payload.substring(5);
     for (var i = 0; i < 60; i++) {
@@ -258,13 +280,75 @@ class EpisodeNotificationService {
 void episodeNotifDispatcher() {
   Workmanager().executeTask((task, inputData) async {
     try {
-      await _checkAndNotify();
+      if (task == updateCheckTask) {
+        await _notifyUpdate();
+      } else {
+        await _checkAndNotify();
+      }
     } catch (e) {
       debugPrint('[EpisodeNotif] background check failed: $e');
     }
     // Never ask WorkManager to retry: the next periodic run covers it.
     return true;
   });
+}
+
+/// Tarea periódica propia: avisa de una versión nueva con la app cerrada.
+const updateCheckTask = 'karbookUpdateCheck';
+const _updatePayload = 'update';
+
+/// Workmanager solo admite un dispatcher, así que comparte el de arriba.
+Future<void> registerUpdateCheck() async {
+  if (!AppPlatform.isAndroid || !UpdateCheckerService.updatesFromGitHub) return;
+  try {
+    await Workmanager().initialize(episodeNotifDispatcher);
+    await Workmanager().registerPeriodicTask(
+      updateCheckTask,
+      updateCheckTask,
+      frequency: const Duration(hours: 12),
+      existingWorkPolicy: ExistingPeriodicWorkPolicy.keep,
+      constraints: Constraints(networkType: NetworkType.connected),
+    );
+    await FlutterLocalNotificationsPlugin()
+        .resolvePlatformSpecificImplementation<AndroidFlutterLocalNotificationsPlugin>()
+        ?.requestNotificationsPermission();
+  } catch (e) {
+    debugPrint('[Update] no se pudo programar la comprobación: $e');
+  }
+}
+
+Future<void> _notifyUpdate() async {
+  await EpisodeNotificationService.prepareBackgroundPreferences();
+  final info = await UpdateCheckerService.pendingNotification();
+  if (info == null) return;
+  final language = await UpdateCheckerService.appLanguageCode();
+  final spanish = language == 'es';
+  final notes = localizedNotes(info.releaseNotes, language);
+  final version = info.latestVersion.split('+').first;
+  final plugin = FlutterLocalNotificationsPlugin();
+  await plugin.initialize(const InitializationSettings(
+      android: AndroidInitializationSettings('drawable/ic_notification')));
+  await plugin.show(
+    7301,
+    spanish ? 'Actualización de Karbook' : 'Karbook update',
+    spanish
+        ? 'Versión $version disponible. Toca para instalarla.'
+        : 'Version $version is available. Tap to install it.',
+    NotificationDetails(
+      android: AndroidNotificationDetails(
+        'karbook_updates',
+        spanish ? 'Actualizaciones' : 'Updates',
+        // Al desplegar la notificación se leen las novedades.
+        styleInformation: BigTextStyleInformation(
+            '${spanish ? 'Versión $version disponible.' : 'Version $version is available.'}\n$notes'),
+        importance: Importance.high,
+        priority: Priority.high,
+        icon: 'drawable/ic_notification',
+      ),
+    ),
+    payload: _updatePayload,
+  );
+  await UpdateCheckerService.markNotified(info.latestVersion);
 }
 
 /// [inApp] runs it in the app's own engine (iOS), where the preferences and

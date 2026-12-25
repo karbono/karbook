@@ -76,6 +76,11 @@ dependencies:
   # In-app APK install (GitHub flavor updater)
   open_filex: ^4.5.0
   
+  # ISBN barcode scanning: the camera preview, and ZXing in Dart for the
+  # reading, so the F-Droid build stays free of Google's ML Kit.
+  camera: ^0.11.0
+  zxing_lib: ^1.1.4
+
   # Shake detection for sleep timer
   sensors_plus: ^6.1.1
 
@@ -137,6 +142,9 @@ dependencies:
   # the app with OOM on a 322MB illustrated epub
   flutter_epub_viewer:
     path: packages/flutter_epub_viewer
+
+  # Read aloud in the EPUB reader, with the device's own speech engine.
+  flutter_tts: ^4.2.0
 
   # PDF reader (non-EPUB ebooks route here)
   pdfrx: ^2.4.7

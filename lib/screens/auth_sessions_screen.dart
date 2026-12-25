@@ -225,7 +225,7 @@ class AuthSessionTile extends StatelessWidget {
   String _title() {
     final userAgent = session.userAgent ?? '';
     if (userAgent.startsWith('AbsorbWear/')) return 'AbsorbWear';
-    if (userAgent.startsWith('Absorb/')) return 'Absorb';
+    if (userAgent.startsWith('Karbook/') || userAgent.startsWith('Absorb/')) return 'Karbook';
     return session.deviceInfo?.deviceLabel ??
         session.deviceInfo?.browserName ??
         unknownDeviceLabel;
