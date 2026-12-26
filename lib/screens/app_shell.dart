@@ -1040,6 +1040,8 @@ class _AppShellState extends State<AppShell>
   }
 
   void _checkForUpdate() async {
+    // Aquí ya hay sesión: con BookOrbit deja programados los avisos de peticiones.
+    unawaited(EpisodeNotificationService.startServerNotifications());
     if (!UpdateCheckerService.updatesFromGitHub) return;
     unawaited(registerUpdateCheck());
     final includePreReleases = await PlayerSettings.getIncludePreReleases();

@@ -26,6 +26,7 @@ import 'package:provider/provider.dart';
 import '../utils/app_platform.dart';
 import 'update_checker_service.dart';
 import 'release_notes.dart';
+import 'request_notify_policy.dart';
 import '../widgets/update_dialog.dart';
 
 /// Background new-episode notifications. On Android a WorkManager periodic job
@@ -99,6 +100,27 @@ class EpisodeNotificationService {
 
   /// Register/cancel the periodic job to match the setting. Called on app
   /// start (self-healing after OEM kills) and when the setting changes.
+  /// Fija «desde ahora» al registrar la tarea: lo que se complete antes de su
+  /// primera ejecución también debe avisarse.
+  static Future<void> startServerNotifications() async {
+    if (!AppPlatform.isAndroid ||
+        !ServerBackend.loadActive(await SharedPreferences.getInstance()).isBookOrbit) {
+      return;
+    }
+    if (await ScopedPrefs.getInt(_notifiedThroughKey) == null) {
+      await ScopedPrefs.setInt(_notifiedThroughKey, DateTime.now().millisecondsSinceEpoch);
+    }
+    try {
+      // Sin el permiso (Android 13+) la tarea correría sin poder avisar.
+      await FlutterLocalNotificationsPlugin()
+          .resolvePlatformSpecificImplementation<AndroidFlutterLocalNotificationsPlugin>()
+          ?.requestNotificationsPermission();
+    } catch (e) {
+      debugPrint('[EpisodeNotif] permission request failed: $e');
+    }
+    await syncRegistration();
+  }
+
   static Future<void> syncRegistration() async {
     if (AppPlatform.isIOS) {
       try {
@@ -113,7 +135,8 @@ class EpisodeNotificationService {
     }
     if (!AppPlatform.isAndroid) return;
     try {
-      final minutes = await PlayerSettings.getEpisodeNotifIntervalMinutes();
+      final minutes = effectiveNotifMinutes(await PlayerSettings.getEpisodeNotifIntervalMinutes(),
+          bookOrbit: ServerBackend.loadActive(await SharedPreferences.getInstance()).isBookOrbit);
       if (minutes <= 0) {
         await Workmanager().cancelByUniqueName(_uniqueName);
         return;
@@ -296,6 +319,7 @@ void episodeNotifDispatcher() {
 /// Tarea periódica propia: avisa de una versión nueva con la app cerrada.
 const updateCheckTask = 'karbookUpdateCheck';
 const _updatePayload = 'update';
+const _notifiedThroughKey = 'bookorbit_notified_through';
 
 /// Workmanager solo admite un dispatcher, así que comparte el de arriba.
 Future<void> registerUpdateCheck() async {
@@ -475,12 +499,17 @@ Future<void> _checkAndNotify({bool inApp = false}) async {
 /// check only notes the time, so an old backlog never floods the phone, and
 /// anything already read on the server stays quiet.
 Future<void> _checkServerNotifications(ApiService api, FlutterLocalNotificationsPlugin plugin) async {
-  const key = 'bookorbit_notified_through';
+  const key = _notifiedThroughKey;
   try {
     if (!await api.hasServerNotifications()) {
       debugPrint('[EpisodeNotif] BookOrbit notifications: none for this account');
       return;
     }
+    // Sin permiso no se avanza la marca: al concederlo saldrán los pendientes.
+    final enabled = await plugin
+        .resolvePlatformSpecificImplementation<AndroidFlutterLocalNotificationsPlugin>()
+        ?.areNotificationsEnabled();
+    if (enabled == false) return;
     final page = await api.serverNotifications(limit: 30);
     if (page == null) {
       debugPrint('[EpisodeNotif] BookOrbit notifications: list not read');
@@ -493,11 +522,19 @@ Future<void> _checkServerNotifications(ApiService api, FlutterLocalNotifications
       return;
     }
     int at(ServerNotification n) => n.when?.millisecondsSinceEpoch ?? 0;
-    final fresh = page.items.where((n) => !n.read && at(n) > through).toList()
-      ..sort((a, b) => at(a).compareTo(at(b)));
+    final requestsOnly = await PlayerSettings.getEpisodeNotifIntervalMinutes() <= 0;
+    final fresh = notificationsToShow(page.items, through: through, requestsOnly: requestsOnly);
+    final spanish = await UpdateCheckerService.appLanguageCode() == 'es';
     debugPrint('[EpisodeNotif] BookOrbit notifications: ${page.items.length} listed, '
         '${fresh.length} new since ${DateTime.fromMillisecondsSinceEpoch(through)}');
-    if (fresh.isEmpty) return;
+    var newest = through;
+    for (final n in page.items) {
+      if (at(n) > newest) newest = at(n);
+    }
+    if (fresh.isEmpty) {
+      if (newest > through) await ScopedPrefs.setInt(key, newest);
+      return;
+    }
 
     const channelName = 'BookOrbit notifications';
     const channelDescription = 'What your BookOrbit server tells you about: requests, imports and more';
@@ -528,18 +565,16 @@ Future<void> _checkServerNotifications(ApiService api, FlutterLocalNotifications
       final body = n.message ?? '';
       await plugin.show(
         0x424F0000 | (n.id & 0xFFFF),
-        n.title.isEmpty ? 'BookOrbit' : n.title,
+        n.type == 'book_request_available'
+            ? (spanish ? 'Tu petición ya está disponible' : 'Your request is ready')
+            : (n.title.isEmpty ? 'BookOrbit' : n.title),
         n.count > 1 ? '$body (${n.count}x)'.trim() : body,
         details,
         payload: 'bonotif',
       );
     }
     if (folded > 0) {
-      await plugin.show(0x424FFFFF, 'BookOrbit', '$folded more notifications', details, payload: 'bonotif');
-    }
-    var newest = through;
-    for (final n in fresh) {
-      if (at(n) > newest) newest = at(n);
+      await plugin.show(0x424FFFFF, 'BookOrbit', spanish ? '$folded avisos más' : '$folded more notifications', details, payload: 'bonotif');
     }
     await ScopedPrefs.setInt(key, newest);
     debugPrint('[EpisodeNotif] BookOrbit notifications: shown ${shown.length}, folded $folded, '
