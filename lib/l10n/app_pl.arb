@@ -4635,5 +4635,9 @@
   "expressiveShapesOffSubtitle": "Standardowe przyciski i kształty",
   "backgroundPlain": "Jednolite",
   "appColorCover": "Okładka",
-  "appColorCoverDescription": "Podąża za okładką odtwarzanej książki. Intensywność koloru określa, ile jej koloru widać"
+  "appColorCoverDescription": "Podąża za okładką odtwarzanej książki. Intensywność koloru określa, ile jej koloru widać",
+  "highlightsExport": "Eksportuj zakreślenia",
+  "highlightsExportNote": "Notatka",
+  "highlightsExportUnknownBook": "Książka bez tytułu",
+  "highlightsExportFailed": "Nie udało się wyeksportować zakreśleń"
 }

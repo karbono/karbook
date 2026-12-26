@@ -9107,5 +9107,9 @@
   "expressiveShapesOffSubtitle": "標準のボタンとシェイプ",
   "backgroundPlain": "無地",
   "appColorCover": "カバー",
-  "appColorCoverDescription": "再生中のブックのカバーに合わせます。トーナルの強さで色の反映度合いを調整します"
+  "appColorCoverDescription": "再生中のブックのカバーに合わせます。トーナルの強さで色の反映度合いを調整します",
+  "highlightsExport": "ハイライトを書き出す",
+  "highlightsExportNote": "メモ",
+  "highlightsExportUnknownBook": "タイトルのない本",
+  "highlightsExportFailed": "ハイライトを書き出せませんでした"
 }

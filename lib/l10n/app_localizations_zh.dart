@@ -16421,4 +16421,16 @@ class AppLocalizationsZh extends AppLocalizations {
   @override
   String get updateCheckFailed =>
       'Couldn\'t check for updates. Try again later.';
+
+  @override
+  String get highlightsExport => '导出标注';
+
+  @override
+  String get highlightsExportNote => '笔记';
+
+  @override
+  String get highlightsExportUnknownBook => '未命名图书';
+
+  @override
+  String get highlightsExportFailed => '无法导出标注';
 }

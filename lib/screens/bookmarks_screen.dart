@@ -1,3 +1,7 @@
+import '../utils/share_origin.dart';
+import '../services/highlights_export.dart';
+import 'package:share_plus/share_plus.dart';
+import 'package:path_provider/path_provider.dart';
 import 'dart:async';
 import '../widgets/expressive.dart';
 import 'dart:convert';
@@ -422,6 +426,40 @@ class _BookmarksScreenState extends State<BookmarksScreen>
       _selecting = true;
       _selectedHighlights.add(_selKey(itemId, annotationId));
     });
+  }
+
+  /// The selected highlights, or all the ones on screen, as a Markdown file.
+  Future<void> _exportHighlights() async {
+    final l = AppLocalizations.of(context)!;
+    final origin = shareOriginFor(context);
+    final books = [
+      for (final entry in _filteredHighlights().entries)
+        ExportBook(
+          _resolveTitle(entry.key) ?? l.highlightsExportUnknownBook,
+          _resolveAuthor(entry.key),
+          [
+            for (final h in entry.value)
+              if (!_selecting ||
+                  _selectedHighlights.contains(_selKey(entry.key, h.id)))
+                h,
+          ],
+        ),
+    ];
+    final markdown = highlightsMarkdown(books, noteLabel: l.highlightsExportNote);
+    if (markdown.isEmpty) return;
+    try {
+      final dir = await getTemporaryDirectory();
+      final file = File('${dir.path}/karbook-highlights.md');
+      await file.writeAsString(markdown);
+      await Share.shareXFiles([XFile(file.path, mimeType: 'text/markdown')],
+          sharePositionOrigin: origin);
+    } catch (e) {
+      debugPrint('[Bookmarks] export failed: $e');
+      if (mounted) {
+        showOverlayToast(context, l.highlightsExportFailed,
+            icon: Icons.error_outline_rounded);
+      }
+    }
   }
 
   Future<void> _deleteSelectedHighlights() async {
@@ -927,6 +965,12 @@ class _BookmarksScreenState extends State<BookmarksScreen>
                       else ...[
                         if (_tabIndex == 1 && _highlights.isNotEmpty)
                           IconButton(
+                            icon: Icon(Icons.ios_share_rounded, color: cs.onSurfaceVariant),
+                            tooltip: l.highlightsExport,
+                            onPressed: _exportHighlights,
+                          ),
+                        if (_tabIndex == 1 && _highlights.isNotEmpty)
+                          IconButton(
                             icon: Icon(Icons.checklist_rounded, color: cs.onSurfaceVariant),
                             tooltip: l.bookmarksSelect,
                             onPressed: () => setState(() => _selecting = true),
@@ -1061,6 +1105,14 @@ class _BookmarksScreenState extends State<BookmarksScreen>
                             style: tt.bodyMedium?.copyWith(color: cs.onSurface),
                           ),
                           const Spacer(),
+                          if (_tabIndex == 1) ...[
+                            IconButton(
+                              icon: const Icon(Icons.ios_share_rounded),
+                              tooltip: l.highlightsExport,
+                              onPressed: _exportHighlights,
+                            ),
+                            const SizedBox(width: 8),
+                          ],
                           FilledButton.tonalIcon(
                             icon: const Icon(Icons.delete_outline_rounded, size: 18),
                             label: Text(l.delete),

@@ -17070,4 +17070,16 @@ class AppLocalizationsNo extends AppLocalizations {
   @override
   String get updateCheckFailed =>
       'Couldn\'t check for updates. Try again later.';
+
+  @override
+  String get highlightsExport => 'Eksporter uthevinger';
+
+  @override
+  String get highlightsExportNote => 'Notat';
+
+  @override
+  String get highlightsExportUnknownBook => 'Bok uten tittel';
+
+  @override
+  String get highlightsExportFailed => 'Kunne ikke eksportere uthevingene';
 }

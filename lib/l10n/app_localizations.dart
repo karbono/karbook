@@ -28858,6 +28858,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Couldn\'t check for updates. Try again later.'**
   String get updateCheckFailed;
+
+  /// No description provided for @highlightsExport.
+  ///
+  /// In en, this message translates to:
+  /// **'Export highlights'**
+  String get highlightsExport;
+
+  /// No description provided for @highlightsExportNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Note'**
+  String get highlightsExportNote;
+
+  /// No description provided for @highlightsExportUnknownBook.
+  ///
+  /// In en, this message translates to:
+  /// **'Untitled book'**
+  String get highlightsExportUnknownBook;
+
+  /// No description provided for @highlightsExportFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t export the highlights'**
+  String get highlightsExportFailed;
 }
 
 class _AppLocalizationsDelegate

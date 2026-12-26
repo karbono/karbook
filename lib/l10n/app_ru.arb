@@ -6365,5 +6365,9 @@
   "expressiveShapesOffSubtitle": "Обычные кнопки и формы",
   "backgroundPlain": "Простой",
   "appColorCover": "Обложка",
-  "appColorCoverDescription": "Следует за обложкой играющей книги. Сила тона задаёт, сколько её цвета видно"
+  "appColorCoverDescription": "Следует за обложкой играющей книги. Сила тона задаёт, сколько её цвета видно",
+  "highlightsExport": "Экспортировать выделения",
+  "highlightsExportNote": "Заметка",
+  "highlightsExportUnknownBook": "Книга без названия",
+  "highlightsExportFailed": "Не удалось экспортировать выделения"
 }

@@ -734,5 +734,9 @@
   "fullBookScrubberOffSubtitle": "Off - solo la barra di avanzamento",
   "cardScrubbers": "Barra di avanzamento",
   "cardScrubbersBoth": "Entrambi",
-  "cardScrubbersChapter": "Capitolo"
+  "cardScrubbersChapter": "Capitolo",
+  "highlightsExport": "Esporta evidenziazioni",
+  "highlightsExportNote": "Nota",
+  "highlightsExportUnknownBook": "Libro senza titolo",
+  "highlightsExportFailed": "Impossibile esportare le evidenziazioni"
 }

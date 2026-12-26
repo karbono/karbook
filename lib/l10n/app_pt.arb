@@ -105,5 +105,9 @@
   "libraryNoBooks": "Nenhum livro encontrado",
   "libraryNoAuthorsFound": "Nenhum autor encontrado",
   "libraryNoNarratorsFound": "Nenhum narrador encontrado",
-  "libraryNoResults": "Nenhum resultado encontrado"
+  "libraryNoResults": "Nenhum resultado encontrado",
+  "highlightsExport": "Exportar destaques",
+  "highlightsExportNote": "Nota",
+  "highlightsExportUnknownBook": "Livro sem título",
+  "highlightsExportFailed": "Não foi possível exportar os destaques"
 }

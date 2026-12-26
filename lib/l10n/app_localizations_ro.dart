@@ -17070,4 +17070,16 @@ class AppLocalizationsRo extends AppLocalizations {
   @override
   String get updateCheckFailed =>
       'Couldn\'t check for updates. Try again later.';
+
+  @override
+  String get highlightsExport => 'Exportă evidențierile';
+
+  @override
+  String get highlightsExportNote => 'Notă';
+
+  @override
+  String get highlightsExportUnknownBook => 'Carte fără titlu';
+
+  @override
+  String get highlightsExportFailed => 'Evidențierile nu au putut fi exportate';
 }

@@ -17384,4 +17384,16 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get updateCheckFailed =>
       'Couldn\'t check for updates. Try again later.';
+
+  @override
+  String get highlightsExport => 'Экспортировать выделения';
+
+  @override
+  String get highlightsExportNote => 'Заметка';
+
+  @override
+  String get highlightsExportUnknownBook => 'Книга без названия';
+
+  @override
+  String get highlightsExportFailed => 'Не удалось экспортировать выделения';
 }

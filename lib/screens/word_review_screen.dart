@@ -36,7 +36,8 @@ class _WordReviewScreenState extends State<WordReviewScreen> {
     // Words defined by the phone's own dictionary were saved without a
     // meaning, so it is looked up the first time it is needed.
     setState(() => _looking = true);
-    final result = await DictionaryService.lookup(word.word);
+    final result = await DictionaryService.lookup(word.word,
+        language: Localizations.localeOf(context).languageCode);
     if (!mounted || _deck.isEmpty || _word.key != word.key) return;
     final first = result.meanings.firstOrNull;
     final meaning = first?.definitions.firstOrNull?.definition;

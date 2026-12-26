@@ -8734,5 +8734,9 @@
   "bookDetailOtherFormat": "Open as {format}",
   "@bookDetailOtherFormat": {"placeholders": {"format": {"type": "String"}}},
   "updateNotesTitle": "What's new",
-  "updateCheckFailed": "Couldn't check for updates. Try again later."
+  "updateCheckFailed": "Couldn't check for updates. Try again later.",
+  "highlightsExport": "Export highlights",
+  "highlightsExportNote": "Note",
+  "highlightsExportUnknownBook": "Untitled book",
+  "highlightsExportFailed": "Couldn't export the highlights"
 }

@@ -1,3 +1,7 @@
 {
-  "@@locale": "ro"
+  "@@locale": "ro",
+  "highlightsExport": "Exportă evidențierile",
+  "highlightsExportNote": "Notă",
+  "highlightsExportUnknownBook": "Carte fără titlu",
+  "highlightsExportFailed": "Evidențierile nu au putut fi exportate"
 }

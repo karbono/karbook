@@ -54,12 +54,17 @@ class _DictionarySheetState extends State<_DictionarySheet> {
   late Future<DictionaryResult> _lookup;
   late String _word;
   bool _saved = false;
+  bool _started = false;
+
+  String get _language => Localizations.localeOf(context).languageCode;
 
   @override
-  void initState() {
-    super.initState();
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (_started) return;
+    _started = true;
     _word = widget.word;
-    _lookup = DictionaryService.lookup(_word);
+    _lookup = DictionaryService.lookup(_word, language: _language);
     _afterLookup(_lookup, keep: widget.source != null);
   }
 
@@ -67,7 +72,7 @@ class _DictionarySheetState extends State<_DictionarySheet> {
     setState(() {
       _word = word;
       _saved = false;
-      _lookup = DictionaryService.lookup(word);
+      _lookup = DictionaryService.lookup(word, language: _language);
     });
     _afterLookup(_lookup, keep: keep);
   }
@@ -108,7 +113,8 @@ class _DictionarySheetState extends State<_DictionarySheet> {
   }
 
   void _searchWeb() {
-    final query = Uri.encodeComponent('define $_word');
+    final query = Uri.encodeComponent(
+        '${_language == 'es' ? 'definición' : 'define'} $_word');
     launchUrl(Uri.parse('https://www.google.com/search?q=$query'),
         mode: LaunchMode.externalApplication);
   }

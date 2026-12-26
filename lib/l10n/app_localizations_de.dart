@@ -17293,4 +17293,17 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get updateCheckFailed =>
       'Couldn\'t check for updates. Try again later.';
+
+  @override
+  String get highlightsExport => 'Markierungen exportieren';
+
+  @override
+  String get highlightsExportNote => 'Notiz';
+
+  @override
+  String get highlightsExportUnknownBook => 'Buch ohne Titel';
+
+  @override
+  String get highlightsExportFailed =>
+      'Markierungen konnten nicht exportiert werden';
 }

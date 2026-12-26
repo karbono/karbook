@@ -5334,5 +5334,9 @@
   "expressiveShapesOffSubtitle": "标准的按钮和形状",
   "backgroundPlain": "纯色",
   "appColorCover": "封面",
-  "appColorCoverDescription": "跟随正在播放的书的封面。色调强度决定显示多少它的颜色"
+  "appColorCoverDescription": "跟随正在播放的书的封面。色调强度决定显示多少它的颜色",
+  "highlightsExport": "导出标注",
+  "highlightsExportNote": "笔记",
+  "highlightsExportUnknownBook": "未命名图书",
+  "highlightsExportFailed": "无法导出标注"
 }

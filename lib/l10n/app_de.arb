@@ -7976,5 +7976,9 @@
   "expressiveShapesOffSubtitle": "Standard-Buttons und -Formen",
   "backgroundPlain": "Schlicht",
   "appColorCover": "Cover",
-  "appColorCoverDescription": "Folgt dem Cover des laufenden Buchs. Die Tonal-Stärke bestimmt, wie viel seiner Farbe sichtbar ist"
+  "appColorCoverDescription": "Folgt dem Cover des laufenden Buchs. Die Tonal-Stärke bestimmt, wie viel seiner Farbe sichtbar ist",
+  "highlightsExport": "Markierungen exportieren",
+  "highlightsExportNote": "Notiz",
+  "highlightsExportUnknownBook": "Buch ohne Titel",
+  "highlightsExportFailed": "Markierungen konnten nicht exportiert werden"
 }

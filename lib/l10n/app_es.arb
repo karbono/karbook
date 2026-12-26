@@ -4996,5 +4996,9 @@
   "bookDetailOtherFormat": "Abrir en {format}",
   "@bookDetailOtherFormat": {"placeholders": {"format": {"type": "String"}}},
   "updateNotesTitle": "Novedades",
-  "updateCheckFailed": "No se ha podido buscar actualizaciones. Inténtalo más tarde."
+  "updateCheckFailed": "No se ha podido buscar actualizaciones. Inténtalo más tarde.",
+  "highlightsExport": "Exportar subrayados",
+  "highlightsExportNote": "Nota",
+  "highlightsExportUnknownBook": "Libro sin título",
+  "highlightsExportFailed": "No se pudieron exportar los subrayados"
 }

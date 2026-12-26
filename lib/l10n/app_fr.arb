@@ -6202,5 +6202,9 @@
   "expressiveShapesOffSubtitle": "Boutons et formes standard",
   "backgroundPlain": "Uni",
   "appColorCover": "Couverture",
-  "appColorCoverDescription": "Suit la couverture du livre en cours de lecture. L'intensité du tonal règle la part de sa couleur affichée"
+  "appColorCoverDescription": "Suit la couverture du livre en cours de lecture. L'intensité du tonal règle la part de sa couleur affichée",
+  "highlightsExport": "Exporter les surlignages",
+  "highlightsExportNote": "Note",
+  "highlightsExportUnknownBook": "Livre sans titre",
+  "highlightsExportFailed": "Impossible d'exporter les surlignages"
 }

@@ -17070,4 +17070,16 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get updateCheckFailed =>
       'Couldn\'t check for updates. Try again later.';
+
+  @override
+  String get highlightsExport => 'Exportar destaques';
+
+  @override
+  String get highlightsExportNote => 'Nota';
+
+  @override
+  String get highlightsExportUnknownBook => 'Livro sem título';
+
+  @override
+  String get highlightsExportFailed => 'Não foi possível exportar os destaques';
 }

@@ -17234,4 +17234,16 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get updateCheckFailed =>
       'No se ha podido buscar actualizaciones. Inténtalo más tarde.';
+
+  @override
+  String get highlightsExport => 'Exportar subrayados';
+
+  @override
+  String get highlightsExportNote => 'Nota';
+
+  @override
+  String get highlightsExportUnknownBook => 'Libro sin título';
+
+  @override
+  String get highlightsExportFailed => 'No se pudieron exportar los subrayados';
 }

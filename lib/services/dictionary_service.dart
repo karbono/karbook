@@ -54,18 +54,163 @@ class DictionaryResult {
 
 /// Word lookups against Wiktionary's definition API, so a definition opens in
 /// an in-app sheet instead of bouncing to a browser or the Google app. Covers
-/// words in most languages (definitions written in English); the exact
-/// capitalization is tried first (German nouns), lowercase second.
+/// words in most languages; definitions are written in Spanish when the app is
+/// in Spanish (es.wiktionary), in English otherwise or when the Spanish one
+/// lacks the word. The exact capitalization is tried first (German nouns),
+/// lowercase second.
 class DictionaryService {
-  static Future<DictionaryResult> lookup(String word) async {
+  static Future<DictionaryResult> lookup(String word,
+      {String language = 'en'}) async {
     final clean = word.trim();
-    final result = await _fetch(clean);
+    if (language == 'es') {
+      final spanish = await _bothCases(clean, _fetchSpanish);
+      if (spanish.status == DictionaryStatus.found) return spanish;
+      final english = await _bothCases(clean, _fetch);
+      // a failed Spanish request is worth a retry, not a "no such word"
+      return english.status == DictionaryStatus.found ? english : spanish;
+    }
+    return _bothCases(clean, _fetch);
+  }
+
+  static Future<DictionaryResult> _bothCases(String clean,
+      Future<DictionaryResult> Function(String) fetch) async {
+    final result = await fetch(clean);
     if (result.status == DictionaryStatus.notFound &&
         clean != clean.toLowerCase()) {
-      final lower = await _fetch(clean.toLowerCase());
+      final lower = await fetch(clean.toLowerCase());
       if (lower.status == DictionaryStatus.found) return lower;
     }
     return result;
+  }
+
+  static Future<DictionaryResult> _fetchSpanish(String word) async {
+    try {
+      final resp = await http.get(
+        Uri.https('es.wiktionary.org', '/w/api.php', {
+          'action': 'query',
+          'format': 'json',
+          'formatversion': '2',
+          'prop': 'extracts',
+          'explaintext': '1',
+          'redirects': '1',
+          'titles': word,
+        }),
+        headers: const {'User-Agent': 'Karbook audiobook app'},
+      ).timeout(const Duration(seconds: 8));
+      if (resp.statusCode != 200) {
+        return DictionaryResult(DictionaryStatus.error, word);
+      }
+      final data = jsonDecode(utf8.decode(resp.bodyBytes));
+      final query = data is Map<String, dynamic> ? data['query'] : null;
+      final pages = query is Map<String, dynamic> ? query['pages'] : null;
+      final extract = pages is List && pages.isNotEmpty
+          ? (pages.first as Map)['extract'] as String?
+          : null;
+      final meanings = parseSpanishExtract(extract ?? '');
+      if (meanings.isEmpty) {
+        return DictionaryResult(DictionaryStatus.notFound, word);
+      }
+      return DictionaryResult(DictionaryStatus.found, word,
+          meanings: meanings);
+    } catch (e) {
+      debugPrint('[Dictionary] Spanish lookup failed for "$word": $e');
+      return DictionaryResult(DictionaryStatus.error, word);
+    }
+  }
+
+  static final _heading = RegExp(r'^(={2,})\s*(.*?)\s*={2,}$');
+  static final _sense = RegExp(r'^\d+(?:\s+(.+))?$');
+  static final _detail = RegExp(
+      r'^(Uso|Ámbito|Sinónimos?|Antónimos?|Ejemplos?|Hipónimos?|Hiperónimos?|Relacionados?|Derivados?|Nota):\s*(.*)$');
+  static const _notWords = [
+    'Etimología', 'Pronunciación', 'Locuciones', 'Refranes', 'Conjugación',
+    'Declinación', 'Traducciones', 'Véase', 'Información', 'Referencias',
+    'Compuestos', 'Derivad',
+  ];
+
+  /// Reads the plain-text extract of an es.wiktionary page: `== language ==`,
+  /// a heading per part of speech and numbered senses under it. The Spanish
+  /// section goes first; other languages keep their name as a label.
+  @visibleForTesting
+  static List<DictionaryMeaning> parseSpanishExtract(String extract) {
+    final spanish = <DictionaryMeaning>[];
+    final others = <DictionaryMeaning>[];
+    String? language;
+    String? part;
+    var definitions = <DictionaryDefinition>[];
+    var synonyms = <String>[];
+    var text = <String>[];
+    var notes = <String>[];
+    String? topic;
+    var open = false;
+
+    void closeSense() {
+      if (open && text.isNotEmpty) {
+        var definition = text.join(' ');
+        if (topic != null) definition = '($topic) $definition';
+        if (notes.isNotEmpty) definition = '$definition [${notes.join('; ')}]';
+        definitions.add(DictionaryDefinition(definition, null));
+      }
+      open = false;
+      text = [];
+      notes = [];
+      topic = null;
+    }
+
+    void closePart() {
+      closeSense();
+      if (part != null && definitions.isNotEmpty) {
+        final isSpanish = language == 'Español';
+        (isSpanish ? spanish : others).add(DictionaryMeaning(
+            part!, definitions, synonyms.toSet().take(8).toList(),
+            language: isSpanish ? null : language));
+      }
+      part = null;
+      definitions = [];
+      synonyms = [];
+    }
+
+    for (final raw in extract.split('\n')) {
+      final line = raw.trim();
+      if (line.isEmpty) continue;
+      final heading = _heading.firstMatch(line);
+      if (heading != null) {
+        closePart();
+        final title = heading.group(2)!;
+        if (heading.group(1)!.length == 2) {
+          language = title;
+        } else if (!_notWords.any(title.startsWith)) {
+          part = title;
+        }
+        continue;
+      }
+      if (part == null) continue;
+      final sense = _sense.firstMatch(line);
+      if (sense != null) {
+        closeSense();
+        open = true;
+        topic = sense.group(1);
+        continue;
+      }
+      if (!open) continue;
+      final detail = _detail.firstMatch(line);
+      if (detail == null) {
+        text.add(line);
+        continue;
+      }
+      final label = detail.group(1)!;
+      final value = detail.group(2)!.replaceFirst(RegExp(r'\.$'), '');
+      if (label == 'Uso' || label == 'Ámbito') {
+        if (value.isNotEmpty) notes.add(value);
+      } else if (label.startsWith('Sinónimo')) {
+        synonyms.addAll(value
+            .split(RegExp(r'[,;]'))
+            .map((s) => s.trim())
+            .where((s) => s.isNotEmpty));
+      }
+    }
+    closePart();
+    return [...spanish, ...others];
   }
 
   static Future<DictionaryResult> _fetch(String word) async {

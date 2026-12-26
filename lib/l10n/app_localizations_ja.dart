@@ -16698,4 +16698,16 @@ class AppLocalizationsJa extends AppLocalizations {
   @override
   String get updateCheckFailed =>
       'Couldn\'t check for updates. Try again later.';
+
+  @override
+  String get highlightsExport => 'ハイライトを書き出す';
+
+  @override
+  String get highlightsExportNote => 'メモ';
+
+  @override
+  String get highlightsExportUnknownBook => 'タイトルのない本';
+
+  @override
+  String get highlightsExportFailed => 'ハイライトを書き出せませんでした';
 }

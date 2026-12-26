@@ -1,3 +1,7 @@
 {
-  "@@locale": "no"
+  "@@locale": "no",
+  "highlightsExport": "Eksporter uthevinger",
+  "highlightsExportNote": "Notat",
+  "highlightsExportUnknownBook": "Bok uten tittel",
+  "highlightsExportFailed": "Kunne ikke eksportere uthevingene"
 }

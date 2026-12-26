@@ -17316,4 +17316,16 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get updateCheckFailed =>
       'Couldn\'t check for updates. Try again later.';
+
+  @override
+  String get highlightsExport => 'Exporter les surlignages';
+
+  @override
+  String get highlightsExportNote => 'Note';
+
+  @override
+  String get highlightsExportUnknownBook => 'Livre sans titre';
+
+  @override
+  String get highlightsExportFailed => 'Impossible d\'exporter les surlignages';
 }

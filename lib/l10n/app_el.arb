@@ -1,3 +1,7 @@
 {
-  "@@locale": "el"
+  "@@locale": "el",
+  "highlightsExport": "Εξαγωγή επισημάνσεων",
+  "highlightsExportNote": "Σημείωση",
+  "highlightsExportUnknownBook": "Βιβλίο χωρίς τίτλο",
+  "highlightsExportFailed": "Δεν ήταν δυνατή η εξαγωγή των επισημάνσεων"
 }
