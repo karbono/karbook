@@ -21,3 +21,27 @@ List<ServerNotification> notificationsToShow(
       .toList()
     ..sort((a, b) => at(a).compareTo(at(b)));
 }
+
+/// Los avisos hasta llegar a [through], página a página (el servidor los da del
+/// más nuevo al más antiguo): tras muchos escaneos, una petición puede quedar
+/// detrás de la primera. Null si alguna página falla, para no avanzar la marca.
+Future<List<ServerNotification>?> notificationsSince(
+  Future<List<ServerNotification>?> Function(int offset, int limit) fetch, {
+  required int? through,
+  int pageSize = 50,
+  int maxPages = 20,
+}) async {
+  final byId = <int, ServerNotification>{};
+  for (var page = 0; page < maxPages; page++) {
+    final items = await fetch(page * pageSize, pageSize);
+    if (items == null) return null;
+    for (final n in items) {
+      byId[n.id] = n;
+    }
+    // Sin marca (primera vez) no hay nada que buscar más atrás.
+    if (through == null || items.length < pageSize) break;
+    final last = items.last.when;
+    if (last != null && last.millisecondsSinceEpoch <= through) break;
+  }
+  return byId.values.toList();
+}

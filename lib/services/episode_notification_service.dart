@@ -510,25 +510,28 @@ Future<void> _checkServerNotifications(ApiService api, FlutterLocalNotifications
         .resolvePlatformSpecificImplementation<AndroidFlutterLocalNotificationsPlugin>()
         ?.areNotificationsEnabled();
     if (enabled == false) return;
-    final page = await api.serverNotifications(limit: 30);
-    if (page == null) {
+    final through = await ScopedPrefs.getInt(key);
+    final items = await notificationsSince(
+      (offset, limit) async => (await api.serverNotifications(limit: limit, offset: offset))?.items,
+      through: through,
+    );
+    if (items == null) {
       debugPrint('[EpisodeNotif] BookOrbit notifications: list not read');
       return;
     }
-    final through = await ScopedPrefs.getInt(key);
     if (through == null) {
       await ScopedPrefs.setInt(key, DateTime.now().millisecondsSinceEpoch);
-      debugPrint('[EpisodeNotif] BookOrbit notifications: first check, ${page.items.length} listed, noting the time');
+      debugPrint('[EpisodeNotif] BookOrbit notifications: first check, ${items.length} listed, noting the time');
       return;
     }
     int at(ServerNotification n) => n.when?.millisecondsSinceEpoch ?? 0;
     final requestsOnly = await PlayerSettings.getEpisodeNotifIntervalMinutes() <= 0;
-    final fresh = notificationsToShow(page.items, through: through, requestsOnly: requestsOnly);
+    final fresh = notificationsToShow(items, through: through, requestsOnly: requestsOnly);
     final spanish = await UpdateCheckerService.appLanguageCode() == 'es';
-    debugPrint('[EpisodeNotif] BookOrbit notifications: ${page.items.length} listed, '
+    debugPrint('[EpisodeNotif] BookOrbit notifications: ${items.length} listed, '
         '${fresh.length} new since ${DateTime.fromMillisecondsSinceEpoch(through)}');
     var newest = through;
-    for (final n in page.items) {
+    for (final n in items) {
       if (at(n) > newest) newest = at(n);
     }
     if (fresh.isEmpty) {
