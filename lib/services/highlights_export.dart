@@ -21,8 +21,14 @@ String highlightsMarkdown(List<ExportBook> books, {required String noteLabel}) {
     out.writeln();
     final ordered = [...book.highlights]
       ..sort((a, b) => a.createdAt.compareTo(b.createdAt));
-    String? chapter;
+    // grouped by chapter in order of first highlight; those without a chapter
+    // go first, so they never end up under somebody else's heading
+    final byChapter = <String, List<EbookAnnotation>>{'': []};
     for (final h in ordered) {
+      byChapter.putIfAbsent(h.chapter ?? '', () => []).add(h);
+    }
+    String? chapter;
+    for (final h in byChapter.values.expand((list) => list)) {
       final quote = h.selectedText?.trim() ?? '';
       final note = h.note?.trim() ?? '';
       if (quote.isEmpty && note.isEmpty) continue;

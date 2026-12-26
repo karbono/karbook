@@ -2153,6 +2153,21 @@ mixin _CoreMixin on ChangeNotifier, _StateMixin {
     }
   }
 
+  void _registerCovers(List<dynamic> sections) {
+    for (final section in sections) {
+      for (final e in (section['entities'] as List<dynamic>? ?? [])) {
+        if (e is Map<String, dynamic>) {
+          final id = e['id'] as String?;
+          if (id == null) continue;
+          final ts = e['updatedAt'] as num?;
+          if (ts != null) registerUpdatedAt(id, ts.toInt());
+          final coverPath = (e['media'] as Map<String, dynamic>?)?['coverPath'] as String?;
+          registerHasCover(id, coverPath != null && coverPath.isNotEmpty);
+        }
+      }
+    }
+  }
+
   Future<void> _doLoadPersonalizedView() async {
     if (_api == null || _selectedLibraryId == null) return;
 
@@ -2167,26 +2182,35 @@ mixin _CoreMixin on ChangeNotifier, _StateMixin {
       notifyListeners();
     }
 
+    final requested = _selectedLibraryId!;
+    final self = this as LibraryProvider;
+    final generation = self._accountLoadGeneration;
     try {
+      // Side by side: the BookOrbit client shares the progress read between
+      // the two, and Home waits for the slower one instead of for both.
+      final libraryId = requested;
+      final shelves = _api!.getPersonalizedView(
+        libraryId,
+        include: const ['numEpisodesIncomplete'],
+      );
+      // Its error is picked up by the await below.
+      shelves.ignore();
       await _refreshProgress();
-      _personalizedSections = _withoutJustHidden(await _api!.getPersonalizedView(
-            _selectedLibraryId!,
-            include: const ['numEpisodesIncomplete'],
-          ) ??
-          []);
-      for (final section in _personalizedSections) {
-        for (final e in (section['entities'] as List<dynamic>? ?? [])) {
-          if (e is Map<String, dynamic>) {
-            final id = e['id'] as String?;
-            final ts = e['updatedAt'] as num?;
-            if (id != null && ts != null) registerUpdatedAt(id, ts.toInt());
-            if (id != null) {
-              final coverPath = (e['media'] as Map<String, dynamic>?)?['coverPath'] as String?;
-              registerHasCover(id, coverPath != null && coverPath.isNotEmpty);
-            }
-          }
-        }
+      final fetched = await shelves;
+      // An answer for another account is dropped. After a library switch the
+      // caller of the new one is waiting on this load, so load that one.
+      if (generation != self._accountLoadGeneration) return;
+      if (libraryId != _selectedLibraryId) return await _doLoadPersonalizedView();
+      // A failed read keeps the last shelves of this library.
+      final loaded = fetched ??
+          _sectionsByLibrary[libraryId] ??
+          await HomeCache.load(libraryId);
+      if (generation != self._accountLoadGeneration) return;
+      if (libraryId != _selectedLibraryId) {
+        return await _doLoadPersonalizedView();
       }
+      _personalizedSections = _withoutJustHidden(loaded);
+      _registerCovers(_personalizedSections);
       // Playlists and collections load straight away: they came last, and a
       // podcast-only step below that threw skipped them (GH #413).
       loadPlaylists();
@@ -2196,15 +2220,36 @@ mixin _CoreMixin on ChangeNotifier, _StateMixin {
 
       _injectDownloadedSection();
 
+      // Switched while the shelves were being completed: load what is shown.
+      if (generation != self._accountLoadGeneration) return;
+      if (libraryId != _selectedLibraryId) {
+        return await _doLoadPersonalizedView();
+      }
+
       // Snapshot after injection so a tab flip restores the full shelf set.
-      _sectionsByLibrary[_selectedLibraryId!] = _personalizedSections;
-      _sectionsFetchedAt[_selectedLibraryId!] = DateTime.now();
+      _sectionsByLibrary[libraryId] = _personalizedSections;
+      // A failed or partial read isn't fresh: the next visit asks again.
+      if (fetched != null &&
+          !fetched.any((s) => s is Map && s['partial'] == true)) {
+        _sectionsFetchedAt[libraryId] = DateTime.now();
+      }
+      // An empty answer is saved too, so shelves that are gone don't come
+      // back.
+      if (fetched != null) {
+        unawaited(HomeCache.save(libraryId, _personalizedSections));
+      }
       SiriService().scheduleCatalogUpdate();
 
       if (isPodcastLibrary) {
         _hydrateRssFeedFieldsDeferred();
       }
     } catch (e) {
+      // The failed load was for a library no longer on screen; the one that
+      // is has a caller waiting on this.
+      if (generation != self._accountLoadGeneration) return;
+      if (requested != _selectedLibraryId) {
+        return await _doLoadPersonalizedView();
+      }
       if (_isLikelyNetworkError(e)) {
         _goOffline();
       } else {

@@ -48,6 +48,20 @@ void main() {
     expect(DictionaryService.parseSpanishExtract(''), isEmpty);
   });
 
+  test('a highlight without chapter does not hang from another one', () {
+    EbookAnnotation h(String text, int ts, String? chapter) => EbookAnnotation(
+        id: '$ts',
+        type: AnnotationType.highlight,
+        cfi: 'c',
+        selectedText: text,
+        chapter: chapter,
+        createdAt: DateTime.fromMillisecondsSinceEpoch(ts));
+    final md = highlightsMarkdown([
+      ExportBook('L', null, [h('a', 1, 'Uno'), h('suelta', 2, null)]),
+    ], noteLabel: 'Nota');
+    expect(md, '# L\n\n> suelta\n\n## Uno\n\n> a\n\n');
+  });
+
   test('exports quotes oldest first with chapter and note', () {
     EbookAnnotation h(String text, int ts, {String? note, String? chapter}) =>
         EbookAnnotation(

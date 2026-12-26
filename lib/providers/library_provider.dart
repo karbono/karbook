@@ -15,6 +15,7 @@ import '../services/local_session_service.dart';
 import '../services/download_service.dart';
 import '../services/episode_notification_service.dart';
 import '../services/library_cache.dart';
+import '../services/home_cache.dart';
 import '../services/android_auto_service.dart';
 import '../services/carplay_service.dart';
 import '../services/chromecast_service.dart';
@@ -238,6 +239,9 @@ class LibraryProvider extends ChangeNotifier
         AudioPlayerService.drainPendingBookFinished();
 
         _buildProgressMap(auth);
+        if (auth.serverReachable && !isOffline) {
+          await _restoreCachedHome(accountLoadGeneration);
+        }
 
         if (!AppPlatform.lacksDownloads && !auth.serverReachable) {
           debugPrint(
@@ -393,7 +397,8 @@ class LibraryProvider extends ChangeNotifier
       return;
     }
 
-    _isLoading = true;
+    // Shelves already on screen stay there while the fresh ones load.
+    _isLoading = _personalizedSections.isEmpty;
     _errorMessage = null;
     notifyListeners();
 
@@ -457,6 +462,29 @@ class LibraryProvider extends ChangeNotifier
     await _restoreSelectedLibrary();
     debugPrint(
         '[Library] Restored ${_libraries.length} cached libraries for offline use');
+  }
+
+  /// Paint the shelves of the last run; the server's answer replaces them.
+  Future<void> _restoreCachedHome(int generation) async {
+    final libraryId = _selectedLibraryId;
+    if (libraryId == null) return;
+    final cached = await HomeCache.load(libraryId);
+    if (cached.isEmpty ||
+        generation != _accountLoadGeneration ||
+        libraryId != _selectedLibraryId ||
+        _personalizedSections.isNotEmpty) {
+      return;
+    }
+    try {
+      _registerCovers(cached);
+    } catch (e) {
+      debugPrint('[Library] Ignoring unusable Home cache: $e');
+      return;
+    }
+    _personalizedSections = cached;
+    _isLoading = false;
+    debugPrint('[Library] Restored ${cached.length} cached Home shelves');
+    notifyListeners();
   }
 
   Future<void> _restoreSelectedLibrary() async {

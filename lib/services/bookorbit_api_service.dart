@@ -2084,15 +2084,17 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
       };
     }
 
-    final shelves = <Map<String, dynamic>>[];
-    Future<void> add(String id, Future<Map<String, dynamic>> Function() build) async {
-      if (!want(id)) return;
+    Object? failure;
+    Future<Map<String, dynamic>?> add(String id, Future<Map<String, dynamic>> Function() build) async {
+      if (!want(id)) return null;
       try {
         final s = await build();
-        if ((s['entities'] as List).isNotEmpty) shelves.add(s);
+        if ((s['entities'] as List).isNotEmpty) return s;
       } catch (e) {
         debugPrint('[BookOrbit] Shelf $id failed: $e');
+        failure ??= e;
       }
+      return null;
     }
 
     // BookOrbit's dashboard keeps listening and reading apart, and so do the
@@ -2180,7 +2182,9 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
       return [...out, ...audio.skip(a), ...rest.skip(r)];
     }
 
-    await add('continue-listening', () async {
+    // The two Continue shelves share one read of what is in progress, so they
+    // go one after the other; the rest go alongside them.
+    final listening = add('continue-listening', () async {
       final cards = (await newestFirst((await progressCards()).where(listened).toList())).take(limit).toList();
       // A play checks the server's spot for a moment only, and placing a
       // narrated book's spot needs its timings: read them now, not then.
@@ -2190,12 +2194,12 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
       }
       return shelf('continue-listening', 'Continue Listening', cards);
     });
-    await add('continue-reading', () async {
+    final reading = listening.then((_) => add('continue-reading', () async {
       final cards = (await progressCards()).where(read).take(limit).toList();
       debugPrint('[BookOrbit] Continue Reading: ${cards.length} of ${readIds.length} reading cards');
       return shelf('continue-reading', 'Continue Reading', cards);
-    });
-    await add('continue-series', () async {
+    }));
+    final series = add('continue-series', () async {
       final cards = await _hasOneLibrary()
           ? await _shelfCards('up-next-in-series', limit)
           : await _libraryQueryCards(
@@ -2206,11 +2210,11 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
             );
       return shelf('continue-series', 'Continue Series', cards.take(limit).toList(), seriesEntity: true);
     });
-    await add('recently-added', () async {
+    final added = add('recently-added', () async {
       final cards = await _libraryQueryCards(libId, sort: [{'field': 'addedAt', 'dir': 'desc'}], size: limit);
       return shelf('recently-added', 'Recently Added', cards);
     });
-    await add('listen-again', () async {
+    final again = add('listen-again', () async {
       final cards = await _libraryQueryCards(
         libId,
         // Skimmed counts as finished everywhere else, here too.
@@ -2220,7 +2224,7 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
       );
       return shelf('listen-again', 'Listen Again', cards);
     });
-    await add('discover', () async {
+    final discover = add('discover', () async {
       final cards = await _libraryQueryCards(
         libId,
         rules: [_rule('readStatus', 'includesAny', ['unread'])],
@@ -2229,7 +2233,13 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
       );
       return shelf('discover', 'Discover', cards);
     });
-    return shelves;
+    final shelves = await Future.wait([listening, reading, series, added, again, discover]);
+    // Nothing at all because of errors is not an empty Home.
+    if (failure != null && shelves.nonNulls.isEmpty) throw failure!;
+    return [
+      for (final s in shelves.nonNulls)
+        if (failure != null) {...s, 'partial': true} else s,
+    ];
   }
 
   /// When a book was last listened to or read, on any device. A narrated
@@ -5329,8 +5339,10 @@ class BookOrbitApiService extends ApiService implements BookOrbitTokenSource {
       }
     }
 
-    await collect(['reading', 'rereading', 'on_hold'], 'startedAt', 5);
-    await collect(['read', 'skimmed'], 'finishedAt', 2);
+    await Future.wait([
+      collect(['reading', 'rereading', 'on_hold'], 'startedAt', 5),
+      collect(['read', 'skimmed'], 'finishedAt', 2),
+    ]);
     // Real positions for what is being listened to right now, so another
     // device's place carries over.
     try {

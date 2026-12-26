@@ -733,12 +733,34 @@ class ApiService {
 
   String get _cleanBaseUrl => normalizeServerUrl(baseUrl);
 
-  Future<http.Response> _get(Uri url, {Map<String, String>? headers}) {
-    return _httpClient?.get(url, headers: headers) ?? http.get(url, headers: headers);
+  // http.get opens a connection, TLS handshake included, for every request;
+  // loading Home makes dozens.
+  static http.Client? _keepAlive;
+  http.Client get _pooled => _httpClient ?? (_keepAlive ??= http.Client());
+
+  Future<http.Response> _get(Uri url, {Map<String, String>? headers}) async {
+    try {
+      return await _pooled.get(url, headers: headers);
+    } on http.ClientException {
+      // A kept connection can die unnoticed (server restart, Wi-Fi to mobile
+      // data). Reading again is safe.
+      return _pooled.get(url, headers: headers);
+    }
   }
 
   Future<http.Response> _post(Uri url, {Map<String, String>? headers, Object? body}) {
-    return _httpClient?.post(url, headers: headers, body: body) ??
+    // Only book queries, which just read. Anything that changes something
+    // keeps its own connection, as it can't be sent twice.
+    final query = url.path.endsWith('/books/query') ||
+        (url.path.contains('/libraries/') && url.path.endsWith('/books'));
+    if (query) {
+      return _pooled
+          .post(url, headers: headers, body: body)
+          .onError<http.ClientException>(
+              (_, __) => _pooled.post(url, headers: headers, body: body));
+    }
+    final client = _httpClient;
+    return client?.post(url, headers: headers, body: body) ??
         http.post(url, headers: headers, body: body);
   }
 

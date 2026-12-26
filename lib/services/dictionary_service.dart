@@ -66,8 +66,9 @@ class DictionaryService {
       final spanish = await _bothCases(clean, _fetchSpanish);
       if (spanish.status == DictionaryStatus.found) return spanish;
       final english = await _bothCases(clean, _fetch);
-      // a failed Spanish request is worth a retry, not a "no such word"
-      return english.status == DictionaryStatus.found ? english : spanish;
+      // a failed request is worth a retry, not a "no such word"
+      if (english.status == DictionaryStatus.found) return english;
+      return english.status == DictionaryStatus.error ? english : spanish;
     }
     return _bothCases(clean, _fetch);
   }
